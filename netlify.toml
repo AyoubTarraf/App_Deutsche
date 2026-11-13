@@ -1,0 +1,33 @@
+[build]
+  command = "mkdir -p netlify_functions && cp vocab.js Data.json Users.json netlify_functions/"
+  publish = "."
+  functions = "netlify_functions"
+
+[functions]
+  directory = "netlify_functions"
+  included_files = ["Data.json", "Users.json"]
+
+# Redirige l'appel sécurisé de l'application vers la fonction serveur
+[[redirects]]
+  from = "/api/vocab"
+  to = "/.netlify/functions/vocab"
+  status = 200
+
+# BLOQUE le téléchargement direct de Users.json et vocab.js par un visiteur
+[[redirects]]
+  from = "/Users.json"
+  to = "/404.html"
+  status = 403
+  force = true
+
+[[redirects]]
+  from = "/users.json"
+  to = "/404.html"
+  status = 403
+  force = true
+
+[[redirects]]
+  from = "/vocab.js"
+  to = "/404.html"
+  status = 403
+  force = true
