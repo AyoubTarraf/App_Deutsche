@@ -1,0 +1,43 @@
+[build]
+  command = "mkdir -p netlify_functions && cp vocab.js netlify_functions/vocab.js"
+  publish = "."
+  functions = "netlify_functions"
+  # Empêche Netlify de consommer des crédits de Build quand Data.json ou Users.json sont modifiés chaque jour
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':!Data.json' ':!Users.json'"
+
+# Redirige l'appel sécurisé de l'application vers la fonction serveur
+[[redirects]]
+  from = "/api/vocab"
+  to = "/.netlify/functions/vocab"
+  status = 200
+
+# BLOQUE totalement le téléchargement direct de Data.json, Users.json et vocab.js par un visiteur
+[[redirects]]
+  from = "/Data.json"
+  to = "/404.html"
+  status = 403
+  force = true
+
+[[redirects]]
+  from = "/data.json"
+  to = "/404.html"
+  status = 403
+  force = true
+
+[[redirects]]
+  from = "/Users.json"
+  to = "/404.html"
+  status = 403
+  force = true
+
+[[redirects]]
+  from = "/users.json"
+  to = "/404.html"
+  status = 403
+  force = true
+
+[[redirects]]
+  from = "/vocab.js"
+  to = "/404.html"
+  status = 403
+  force = true

@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="referrer" content="no-referrer">
+    <title>Deutsch Lernen - Application Privée & Sécurisée</title>
+    <style>
+        :root {
+            --der: #2563eb;
+            --die: #dc2626;
+            --das: #16a34a;
+            --other: #7c3aed;
+            --bg: #f1f5f9;
+        }
+        * { box-sizing: border-box; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+        input, textarea { user-select: text; -webkit-user-select: text; }
+        body { background: var(--bg); margin: 0; padding: 15px; display: flex; justify-content: center; color: #1e293b; }
+        .app { width: 100%; max-width: 650px; background: white; border-radius: 20px; padding: 20px; box-shadow: 0 10px 35px rgba(0,0,0,0.08); display: none; }
+        .app.unlocked { display: block; }
+
+        /* Écran de verrouillage privé */
+        .auth-screen { width: 100%; max-width: 430px; background: white; border-radius: 20px; padding: 30px 24px; box-shadow: 0 12px 40px rgba(0,0,0,0.12); text-align: center; margin-top: 40px; border-top: 8px solid #1e293b; }
+        .auth-screen h2 { margin: 0 0 10px 0; color: #0f172a; }
+        .auth-screen p { font-size: 0.9rem; color: #64748b; margin-bottom: 16px; line-height: 1.45; }
+        .device-pill { display: inline-block; background: #f1f5f9; color: #475569; font-size: 0.76rem; font-weight: bold; padding: 6px 12px; border-radius: 12px; margin-bottom: 14px; border: 1px solid #cbd5e1; }
+        .auth-error { display: none; background: #fee2e2; color: #991b1b; border: 1px solid #f87171; padding: 10px 12px; border-radius: 10px; font-size: 0.85rem; font-weight: bold; margin-bottom: 14px; line-height: 1.4; }
+
+        button * { pointer-events: none; }
+        button { cursor: pointer; touch-action: manipulation; }
+
+        .header { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 15px; border-bottom: 2px solid #f1f5f9; padding-bottom: 12px; flex-wrap: wrap; }
+        .header h1 { font-size: 1.25rem; margin: 0; color: #0f172a; }
+        .header-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+        .admin-toggle-btn, .quiz-toggle-btn, .autoplay-btn { background: #1e293b; color: white; border: none; padding: 9px 12px; border-radius: 10px; font-weight: bold; font-size: 0.82rem; transition: background 0.2s; }
+        .quiz-toggle-btn { background: #0284c7; }
+        .autoplay-btn { background: #7c3aed; }
+        .autoplay-btn.playing { background: #dc2626; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.82; } }
+
+        .status-bar { display: flex; justify-content: space-between; align-items: center; background: #f8fafc; padding: 12px 16px; border-radius: 12px; font-weight: bold; color: #475569; margin-bottom: 15px; border: 1px solid #e2e8f0; flex-wrap: wrap; gap: 8px; }
+        .sync-badge { font-size: 0.8rem; padding: 4px 10px; border-radius: 20px; background: #dcfce7; color: #15803d; }
+
+        .search-input { width: 100%; padding: 12px 15px; border: 2px solid #cbd5e1; border-radius: 12px; font-size: 1rem; margin-bottom: 12px; outline: none; }
+        .search-input:focus { border-color: #2563eb; }
+
+        .filters { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 15px; }
+        .filter-btn { padding: 8px 14px; border: none; border-radius: 8px; background: #e2e8f0; color: #334155; font-weight: bold; white-space: nowrap; font-size: 0.85rem; }
+        .filter-btn.active { background: #0f172a; color: white; }
+
+        .card { border-radius: 16px; padding: 25px 20px; text-align: center; background: #ffffff; border: 2px solid #e2e8f0; border-top: 10px solid var(--der); box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 20px; }
+        .badge { display: inline-block; padding: 6px 16px; border-radius: 20px; color: white; font-weight: bold; font-size: 0.9rem; margin-bottom: 10px; direction: ltr; }
+        .word-main { font-size: 2.1rem; font-weight: 800; color: #0f172a; margin: 10px 0; display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+        .audio-btn { background: #eff6ff; border: 2px solid #bfdbfe; border-radius: 50%; width: 44px; height: 44px; font-size: 1.2rem; display: inline-flex; align-items: center; justify-content: center; }
+
+        .toggle-details-btn { background: #f8fafc; color: #334155; border: 2px dashed #cbd5e1; width: 100%; padding: 14px; border-radius: 12px; font-weight: bold; font-size: 1rem; margin-top: 10px; display: block; }
+        .details-box { display: none; margin-top: 18px; background: #f8fafc; padding: 15px; border-radius: 12px; border: 1px solid #e2e8f0; }
+        .details-box.show { display: block; }
+        .detail-item { padding: 10px 0; border-bottom: 1px solid #e2e8f0; font-size: 1.05rem; display: flex; justify-content: space-between; align-items: center; direction: rtl; gap: 10px; }
+        .detail-item:last-child { border-bottom: none; }
+        .detail-label { font-weight: bold; color: #475569; }
+        .detail-val { font-weight: 700; color: #0f172a; }
+        .de-text { direction: ltr; font-weight: 700; color: #2563eb; }
+
+        .nav-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 15px; }
+        .btn { padding: 14px 10px; border: none; border-radius: 12px; font-size: 0.95rem; font-weight: bold; color: white; width: 100%; display: flex; align-items: center; justify-content: center; }
+        .btn-nav { background: #2563eb; }
+        .btn-rand { background: #64748b; }
+
+        .quiz-container { display: none; margin-top: 10px; }
+        .quiz-container.active { display: block; }
+        .quiz-badges-row { display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+        .quiz-badges-row .badge { margin-bottom: 0; }
+        .quiz-options { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 18px; direction: rtl; }
+        .quiz-option-btn { background: #f8fafc; border: 2px solid #cbd5e1; color: #0f172a; padding: 14px 16px; border-radius: 12px; font-size: 1.05rem; font-weight: bold; text-align: right; }
+        .quiz-option-btn.correct { background: #dcfce7 !important; border-color: #16a34a !important; color: #15803d !important; }
+        .quiz-option-btn.wrong { background: #fee2e2 !important; border-color: #dc2626 !important; color: #dc2626 !important; }
+
+        .admin-panel { display: none; margin-top: 20px; padding: 20px; background: #f8fafc; border-radius: 16px; border: 2px solid #cbd5e1; }
+        .admin-panel.open { display: block; }
+        .admin-section-box { background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 15px; margin-bottom: 16px; }
+        .admin-section-box h4 { margin: 0 0 12px 0; color: #0f172a; font-size: 0.98rem; border-bottom: 1px solid #f1f5f9; padding-bottom: 8px; }
+        .form-group { margin-bottom: 10px; text-align: left; }
+        .form-group label { display: block; font-size: 0.85rem; font-weight: bold; margin-bottom: 4px; color: #475569; }
+        .form-input { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; outline: none; }
+        .admin-actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+
+        .user-row { display: flex; justify-content: space-between; align-items: center; padding: 10px; border: 1px solid #e2e8f0; border-radius: 10px; margin-bottom: 8px; background: #f8fafc; flex-wrap: wrap; gap: 8px; }
+        .user-meta { text-align: left; font-size: 0.85rem; }
+        .user-lock-badge { display: inline-block; padding: 3px 8px; border-radius: 8px; font-size: 0.75rem; font-weight: bold; margin-top: 4px; }
+        .user-lock-badge.locked { background: #dbeafe; color: #1e40af; }
+        .user-lock-badge.free { background: #dcfce7; color: #166534; }
+        .small-btn { padding: 6px 10px; border: none; border-radius: 6px; font-size: 0.78rem; font-weight: bold; color: white; }
+
+        .list-container { max-height: 300px; overflow-y: auto; margin-top: 10px; border: 1px solid #e2e8f0; border-radius: 10px; padding: 5px; display: none; }
+        .list-container.open { display: block; }
+        .list-item { padding: 12px; border-bottom: 1px solid #f1f5f9; display: flex; justify-content: space-between; align-items: center; cursor: pointer; font-size: 0.95rem; gap: 8px; }
+        .list-type-pill { font-size: 0.75rem; padding: 2px 8px; border-radius: 12px; color: white; font-weight: bold; white-space: nowrap; }
+        .del-btn { background: #fee2e2; color: #dc2626; border: none; border-radius: 6px; padding: 6px 10px; font-weight: bold; display: none; }
+        .is-admin .del-btn { display: inline-block; }
+
+        .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #0f172a; color: white; padding: 12px 20px; border-radius: 10px; font-weight: bold; font-size: 0.9rem; display: none; z-index: 10000; text-align: center; max-width: 90%; }
+    </style>
+</head>
+<body>
+
+<div class="toast" id="toastMsg">Message</div>
+
+<!-- Écran de connexion obligatoire avec verrouillage par appareil -->
+<div class="auth-screen" id="authScreen">
+    <h2>🔒 Accès Privé & Protégé</h2>
+    <p>Saisis ton mot de passe personnel.<br><b>Note de sécurité :</b> chaque mot de passe invité est verrouillé automatiquement sur le <b>1er appareil</b> utilisé et ne fonctionnera sur aucun autre appareil.</p>
+    <div class="device-pill" id="devicePreviewPill">📱 Appareil détecté : vérification...</div>
+    <div class="auth-error" id="authErrorBox"></div>
+    <input type="password" id="accessCodeInput" class="form-input" placeholder="Mot de passe d'accès..." style="text-align:center;font-weight:bold;margin-bottom:14px;" onkeydown="if(event.key==='Enter') loginWithCode()">
+    <button type="button" class="btn btn-nav" onclick="loginWithCode()">Déverrouiller l'application</button>
+</div>
+
+<!-- Application Principale -->
+<div class="app" id="appRoot">
+    <div class="header">
+        <h1>🇩🇪 Deutsch Vocabulaire</h1>
+        <div class="header-actions">
+            <button type="button" class="autoplay-btn" id="autoPlayBtn" onclick="toggleContinuousListen()">🎧 Écouter Tout Non-Stop</button>
+            <button type="button" class="quiz-toggle-btn" id="quizBtn" onclick="toggleQuizMode()">🎮 Quiz</button>
+            <button type="button" class="admin-toggle-btn" id="adminBtn" style="display:none;" onclick="toggleAdminPanel()">🛠️ Admin</button>
+            <button type="button" class="admin-toggle-btn" style="background:#64748b;" onclick="logoutApp()" title="Déconnexion">🚪</button>
+        </div>
+    </div>
+
+    <div class="status-bar">
+        <span id="counterText">Chargement...</span>
+        <span class="sync-badge" id="syncBadge">🔒 Session Verrouillée</span>
+    </div>
+
+    <div id="learningModeSection">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 Rechercher un mot en Allemand ou en Arabe..." oninput="applySearchAndFilter()">
+
+        <div class="filters">
+            <button type="button" class="filter-btn active" id="f-all" onclick="setFilter('all')">Tous</button>
+            <button type="button" class="filter-btn" id="f-der" onclick="setFilter('der')" style="color:#2563eb">🔵 der</button>
+            <button type="button" class="filter-btn" id="f-die" onclick="setFilter('die')" style="color:#dc2626">🔴 die</button>
+            <button type="button" class="filter-btn" id="f-das" onclick="setFilter('das')" style="color:#16a34a">🟢 das</button>
+            <button type="button" class="filter-btn" id="f-other" onclick="setFilter('other')" style="color:#7c3aed">🟣 Verbes / Autres</button>
+        </div>
+
+        <div class="card" id="mainCard">
+            <span class="badge" id="badgeType">...</span>
+            <div class="word-main">
+                <span id="wordDe">...</span>
+                <button type="button" class="audio-btn" onclick="speakWord()" title="Écouter">🔊</button>
+            </div>
+            <button type="button" class="toggle-details-btn" onclick="toggleDetailsBox()">👁️ Afficher / Masquer l'explication (إظهار الشرح)</button>
+
+            <div class="details-box" id="detailsBox">
+                <div class="detail-item">
+                    <span class="detail-label">الترجمة (Traduction) :</span>
+                    <span class="detail-val" id="wordAr">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">النوع (Type de mot) :</span>
+                    <span class="detail-val de-text" id="wordTypeDetail">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">الجمع / الصيغة (Pluriel) :</span>
+                    <span class="detail-val de-text" id="wordPl">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">المرادف (Synonyme) :</span>
+                    <span class="detail-val de-text" id="wordSyn">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">العكس (Contraire) :</span>
+                    <span class="detail-val de-text" id="wordAnt">-</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-grid">
+            <button type="button" class="btn btn-nav" onclick="goPrev()">⬅️ Précédent</button>
+            <button type="button" class="btn btn-rand" onclick="goRandom()">🎲 Aléatoire</button>
+            <button type="button" class="btn btn-nav" onclick="goNext()">Suivant ➡️</button>
+        </div>
+    </div>
+
+    <!-- Mode Quiz -->
+    <div class="quiz-container" id="quizModeSection">
+        <div class="card" id="quizCard">
+            <div id="quizQuestionView">
+                <div class="quiz-badges-row">
+                    <span class="badge" id="quizScoreBadge" style="background:#0284c7;">Score : 0 / 0</span>
+                    <span class="badge" id="quizWordTypeBadge" style="background:#7c3aed;">...</span>
+                </div>
+                <div class="word-main" style="margin: 15px 0;">
+                    <span id="quizWordDe">...</span>
+                    <button type="button" class="audio-btn" onclick="speakQuizWord()">🔊</button>
+                </div>
+                <div class="quiz-options" id="quizOptionsContainer"></div>
+                <div id="quizNextBox" style="margin-top: 18px; display: none;">
+                    <button type="button" class="btn btn-nav" style="background: #16a34a;" onclick="nextQuizQuestion()">Question Suivante ➡️</button>
+                </div>
+            </div>
+            <div id="quizResultView" style="display: none;">
+                <span class="badge" style="background:#16a34a;">🏆 Test Terminé !</span>
+                <h2 id="quizFinalTitle">Ton Score : 0 / 0</h2>
+                <button type="button" class="btn btn-nav" onclick="startQuiz()">🔄 Recommencer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Panneau Admin (Visible uniquement pour Ayoub) -->
+    <div class="admin-panel" id="adminPanel">
+        <!-- Section 1 : Ajout et modification quotidienne des mots sans consommer de Build Netlify -->
+        <div class="admin-section-box">
+            <h4>📚 1. Ajouter / Modifier un mot dans Data.json (0 crédit Netlify consommé)</h4>
+            <input type="hidden" id="editOriginalDe" value="">
+            <div class="form-group">
+                <label>Mot en Allemand + Article (der / die / das) :</label>
+                <input type="text" id="inDe" class="form-input" placeholder="Ex: der Tisch">
+            </div>
+            <div class="form-group">
+                <label>Traduction en Arabe (الترجمة) :</label>
+                <input type="text" id="inAr" class="form-input" dir="rtl" placeholder="Ex: الطاولة / المائدة">
+            </div>
+            <div class="form-group">
+                <label>Pluriel ou Type grammatical (الجمع / النوع) :</label>
+                <input type="text" id="inPl" class="form-input" placeholder="Ex: die Tische ou Verbe (فعل)">
+            </div>
+            <div class="form-group">
+                <label>Synonyme (المرادف) :</label>
+                <input type="text" id="inSyn" class="form-input" placeholder="Ex: -">
+            </div>
+            <div class="form-group">
+                <label>Contraire (العكس) :</label>
+                <input type="text" id="inAnt" class="form-input" placeholder="Ex: der Stuhl">
+            </div>
+            <button type="button" class="btn btn-nav" id="saveWordBtn" style="background:#10b981;" onclick="addOrUpdateWord()">➕ Enregistrer dans Data.json</button>
+            <div class="admin-actions">
+                <button type="button" class="btn btn-rand" style="flex:1;font-size:0.82rem;" onclick="editCurrentWord()">✏️ Modifier le mot affiché</button>
+                <button type="button" class="btn btn-rand" style="flex:1;font-size:0.82rem;background:#7c3aed;" onclick="deduplicateVocabulary()">🧹 Nettoyer Doublons</button>
+            </div>
+        </div>
+
+        <!-- Section 2 : Gestion des mots de passe invités avec verrouillage automatique sur 1 seul appareil -->
+        <div class="admin-section-box" style="margin-bottom:0;">
+            <h4>🔐 2. Accès Utilisateurs (1 Mot de passe = 1 Seul Appareil autorisé)</h4>
+            <p style="font-size:0.8rem;color:#475569;margin-top:0;margin-bottom:10px;">
+                Crée un mot de passe pour une personne. Dès qu'elle se connecte, le mot de passe se verrouille sur son téléphone/PC : si elle le partage à quelqu'un d'autre, il sera bloqué automatiquement.
+            </p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;">
+                <input type="text" id="newUserName" class="form-input" placeholder="Nom (ex: Mohammed)" style="font-size:0.85rem;">
+                <input type="text" id="newUserCode" class="form-input" placeholder="Mot de passe (ex: MED-2026)" style="font-size:0.85rem;">
+            </div>
+            <button type="button" class="btn btn-nav" style="padding:10px;font-size:0.85rem;background:#0284c7;margin-bottom:12px;" onclick="createNewUserAccess()">➕ Créer cet accès personnel</button>
+
+            <div id="usersListContainer"></div>
+        </div>
+    </div>
+
+    <div style="margin-top: 15px;" id="listViewWrapper">
+        <button type="button" class="filter-btn" style="width:100%; padding:14px;" onclick="toggleWordList()">📋 Afficher / Masquer la liste complète</button>
+        <div class="list-container" id="wordListContainer"></div>
+    </div>
+</div>
+
+<script>
+// 1. PROTECTION ANTI-INSPECTION ET ANTI-TÉLÉCHARGEMENT
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+    const k = (e.key || '').toLowerCase();
+    if (
+        e.key === 'F12' ||
+        (e.ctrlKey && (k === 'u' || k === 's' || k === 'p')) ||
+        (e.ctrlKey && e.shiftKey && (k === 'i' || k === 'j' || k === 'c'))
+    ) {
+        e.preventDefault();
+        return false;
+    }
+});
+
+// 2. EMPREINTE MATÉRIELLE + IDENTIFIANT UNIQUE D'APPAREIL (ANTI-PARTAGE DE MOT DE PASSE)
+function getDeviceDescription() {
+    const ua = navigator.userAgent || '';
+    let os = 'Appareil';
+    if (/android/i.test(ua)) os = 'Android';
+    else if (/iphone|ipad|ipod/i.test(ua)) os = 'iPhone/iOS';
+    else if (/windows/i.test(ua)) os = 'PC Windows';
+    else if (/macintosh|mac os/i.test(ua)) os = 'Mac';
+    else if (/linux/i.test(ua)) os = 'Linux';
+
+    let browser = 'Navigateur';
+    if (/edg/i.test(ua)) browser = 'Edge';
+    else if (/chrome|crios/i.test(ua)) browser = 'Chrome';
+    else if (/firefox/i.test(ua)) browser = 'Firefox';
+    else if (/safari/i.test(ua)) browser = 'Safari';
+
+    return `${os} (${browser} - ${window.screen.width}x${window.screen.height})`;
+}
+
+function getOrCreateDeviceId() {
+    const storageKey = 'tarraf_device_lock_id_v1';
+    let devId = localStorage.getItem(storageKey);
+    if (!devId) {
+        const hwTraits = [
+            navigator.platform || '',
+            window.screen.width + 'x' + window.screen.height,
+            window.screen.colorDepth || '',
+            Intl.DateTimeFormat().resolvedOptions().timeZone || ''
+        ].join('|');
+        let hash = 0;
+        for (let i = 0; i < hwTraits.length; i++) {
+            hash = ((hash << 5) - hash) + hwTraits.charCodeAt(i);
+            hash |= 0;
+        }
+        const randPart = (window.crypto && crypto.randomUUID)
+            ? crypto.randomUUID()
+            : (Math.random().toString(36).slice(2) + Date.now().toString(36));
+        devId = `DEV-${Math.abs(hash).toString(16).toUpperCase()}-${randPart}`;
+        try { localStorage.setItem(storageKey, devId); } catch (e) {}
+    }
+    return devId;
+}
+
+const CURRENT_DEVICE_ID = getOrCreateDeviceId();
+const CURRENT_DEVICE_INFO = getDeviceDescription();
+document.getElementById('devicePreviewPill').textContent = `📱 Cet appareil : ${CURRENT_DEVICE_INFO}`;
+
+let sessionCode = sessionStorage.getItem('vocab_access_code') || '';
+let isAdmin = false;
+let vocabulary = [];
+let usersList = [];
+let activeList = [];
+let index = 0;
+let currentFilter = 'all';
+
+let isQuizActive = false;
+let quizPool = [];
+let quizCurrentIndex = 0;
+let quizScore = 0;
+let quizTotalAnswered = 0;
+
+let isContinuousPlaying = false;
+let continuousTimer = null;
+
+// Moteur Audio Allemand Hybride (Cloud Allemand MP3 + Fallback Voix Allemande stricte)
+let cachedGermanVoice = null;
+window._germanAudioPlayer = new Audio();
+window._germanAudioPlayer.preload = 'auto';
+
+function isStrictGermanVoice(v) {
+    if (!v) return false;
+    const lang = String(v.lang || '').toLowerCase().replace('_', '-');
+    const name = String(v.name || '').toLowerCase();
+    if (lang.startsWith('fr') || name.includes('french') || name.includes('français') || name.includes('hortense') || name.includes('paul') || name.includes('julie')) {
+        return false;
+    }
+    return lang.startsWith('de') || name.includes('deutsch') || name.includes('german') || name.includes('katja') || name.includes('conrad');
+}
+
+function findBestGermanVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    const deVoices = (window.speechSynthesis.getVoices() || []).filter(isStrictGermanVoice);
+    if (!deVoices.length) return null;
+    return deVoices.find(v => /google\s*deutsch/i.test(v.name)) || deVoices.find(v => /natural/i.test(v.name)) || deVoices[0];
+}
+
+if ('speechSynthesis' in window) {
+    cachedGermanVoice = findBestGermanVoice();
+    if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+        window.speechSynthesis.onvoiceschanged = () => { cachedGermanVoice = findBestGermanVoice(); };
+    }
+}
+
+function showToast(msg) {
+    const t = document.getElementById('toastMsg');
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 3200);
+}
+
+// 3. CONNEXION SÉCURISÉE ET VÉRIFICATION DU VERROUILLAGE D'APPAREIL
+async function loginWithCode(autoCode) {
+    const code = (autoCode || document.getElementById('accessCodeInput').value || '').trim();
+    const errBox = document.getElementById('authErrorBox');
+    errBox.style.display = 'none';
+
+    if (!code) {
+        showToast('⚠️ Entre ton mot de passe.');
+        return;
+    }
+
+    try {
+        const res = await fetch('/api/vocab?_=' + Date.now(), {
+            method: 'GET',
+            headers: {
+                'x-access-code': code,
+                'x-device-id': CURRENT_DEVICE_ID,
+                'x-device-info': CURRENT_DEVICE_INFO
+            }
+        });
+
+        const data = await res.json().catch(() => ({}));
+
+        if (!res.ok) {
+            sessionStorage.removeItem('vocab_access_code');
+            errBox.textContent = data.error || '❌ Mot de passe refusé.';
+            errBox.style.display = 'block';
+            showToast(data.error || '❌ Accès refusé.');
+            return;
+        }
+
+        sessionCode = code;
+        sessionStorage.setItem('vocab_access_code', code);
+        isAdmin = (data.role === 'admin');
+        vocabulary = Array.isArray(data.vocabulary) ? data.vocabulary : [];
+        usersList = Array.isArray(data.users) ? data.users : [];
+
+        document.getElementById('authScreen').style.display = 'none';
+        document.getElementById('appRoot').classList.add('unlocked');
+
+        if (isAdmin) {
+            document.getElementById('adminBtn').style.display = 'inline-block';
+            document.getElementById('appRoot').classList.add('is-admin');
+            document.getElementById('syncBadge').textContent = '👑 Mode Administrateur';
+            renderUsersAdminList();
+        } else {
+            document.getElementById('adminBtn').style.display = 'none';
+            document.getElementById('appRoot').classList.remove('is-admin');
+            document.getElementById('syncBadge').textContent = '🔒 Appareil Vérifié & Autorisé';
+        }
+
+        applySearchAndFilter();
+        showToast('✅ Connexion réussie !');
+    } catch (err) {
+        errBox.textContent = '⚠️ Serveur de sécurité inaccessible. Vérifie que le site est déployé sur Netlify.';
+        errBox.style.display = 'block';
+    }
+}
+
+function logoutApp() {
+    stopContinuousListen();
+    sessionStorage.removeItem('vocab_access_code');
+    location.reload();
+}
+
+// 4. GESTION DES UTILISATEURS ET DU VERROUILLAGE PAR APPAREIL (ADMIN)
+function renderUsersAdminList() {
+    const container = document.getElementById('usersListContainer');
+    if (!container) return;
+    container.replaceChildren();
+
+    if (!usersList.length) {
+        container.innerHTML = '<p style="font-size:0.85rem;color:#64748b;">Aucun utilisateur invité configuré.</p>';
+        return;
+    }
+
+    usersList.forEach((u, idx) => {
+        const row = document.createElement('div');
+        row.className = 'user-row';
+
+        const isLocked = Boolean(u.deviceId);
+        const lockHtml = isLocked
+            ? `<span class="user-lock-badge locked">🔒 Verrouillé sur : ${u.deviceInfo || '1 appareil'} (${u.lockedAt || ''})</span>`
+            : `<span class="user-lock-badge free">🟢 Libre (se verrouillera au 1er appareil connecté)</span>`;
+
+        const meta = document.createElement('div');
+        meta.className = 'user-meta';
+        meta.innerHTML = `<div><b>👤 ${u.label || 'Utilisateur'}</b> — Mot de passe : <code style="background:#e2e8f0;padding:2px 6px;border-radius:4px;font-weight:bold;">${u.code}</code></div>${lockHtml}`;
+
+        const actions = document.createElement('div');
+        actions.style.cssText = 'display:flex;gap:6px;';
+
+        if (isLocked) {
+            const resetBtn = document.createElement('button');
+            resetBtn.type = 'button';
+            resetBtn.className = 'small-btn';
+            resetBtn.style.background = '#f59e0b';
+            resetBtn.textContent = '🔄 Changer appareil';
+            resetBtn.onclick = () => resetUserDeviceLock(idx);
+            actions.appendChild(resetBtn);
+        }
+
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'small-btn';
+        delBtn.style.background = '#ef4444';
+        delBtn.textContent = '🗑️ Bloquer';
+        delBtn.onclick = () => deleteUserAccess(idx);
+        actions.appendChild(delBtn);
+
+        row.append(meta, actions);
+        container.appendChild(row);
+    });
+}
+
+async function saveUsersListToServer(commitMsg) {
+    if (!isAdmin) return;
+    try {
+        document.getElementById('syncBadge').textContent = '⏳ Mise à jour des accès...';
+        const res = await fetch('/api/vocab', {
+            method: 'PUT',
+            headers: {
+                'Content-Type': 'application/json',
+                'x-access-code': sessionCode,
+                'x-device-id': CURRENT_DEVICE_ID
+            },
+            body: JSON.stringify({ action: 'update_users', users: usersList, commitMsg })
+        });
+        if (!res.ok) throw new Error('Erreur sauvegarde accès');
+        const data = await res.json();
+        usersList = data.users || usersList;
+        renderUsersAdminList();
+        document.getElementById('syncBadge').textContent = '✅ Accès mis à jour (0 crédit Build)';
+        showToast('✅ ' + commitMsg);
+    } catch (e) {
+        showToast('❌ Erreur lors de la mise à jour des utilisateurs.');
+    }
+}
+
+async function createNewUserAccess() {
+    if (!isAdmin) return;
+    const label = document.getElementById('newUserName').value.trim() || 'Invité';
+    const code = document.getElementById('newUserCode').value.trim();
+    if (!code) {
+        showToast('⚠️ Choisis un mot de passe pour cette personne.');
+        return;
+    }
+    if (usersList.some(u => u.code.toLowerCase() === code.toLowerCase())) {
+        showToast('⚠️ Ce mot de passe existe déjà.');
+        return;
+    }
+    usersList.push({
+        code: code,
+        label: label,
+        deviceId: null,
+        deviceInfo: null,
+        lockedAt: null,
+        active: true
+    });
+    document.getElementById('newUserName').value = '';
+    document.getElementById('newUserCode').value = '';
+    await saveUsersListToServer(`Ajout accès personnel pour ${label}`);
+}
+
+async function resetUserDeviceLock(idx) {
+    if (!isAdmin || !usersList[idx]) return;
+    usersList[idx].deviceId = null;
+    usersList[idx].deviceInfo = null;
+    usersList[idx].lockedAt = null;
+    await saveUsersListToServer(`Réinitialisation appareil pour ${usersList[idx].label}`);
+}
+
+async function deleteUserAccess(idx) {
+    if (!isAdmin || !usersList[idx]) return;
+    const removed = usersList.splice(idx, 1)[0];
+    await saveUsersListToServer(`Révocation accès de ${removed.label}`);
+}
+
+// 5. SAUVEGARDE QUOTIDIENNE DE DATA.JSON (AVEC [skip ci] CÔTÉ SERVEUR = 0 BUILD NETLIFY)
+async function saveVocabularyToServer(commitMsg) {
+    if (!isAdmin) return;
+    try {
+        document.getElementById('syncBadge').textContent = '⏳ Sauvegarde en cours...';
+        const res = await fetch('/api/vocab', {
+            method: 'PUT',
+            headers: {
+                'Content-Type': 'application/json',
+                'x-access-code': sessionCode,
+                'x-device-id': CURRENT_DEVICE_ID
+            },
+            body: JSON.stringify({ vocabulary, commitMsg })
+        });
+        if (!res.ok) throw new Error('Erreur serveur');
+        document.getElementById('syncBadge').textContent = '✅ Data.json mis à jour (0 crédit Build)';
+        showToast('✅ ' + commitMsg);
+    } catch (err) {
+        document.getElementById('syncBadge').textContent = '⚠️ Erreur sauvegarde';
+        showToast('❌ Impossible de sauvegarder sur le serveur.');
+    }
+}
+
+// 6. MODE RADIO / ÉCOUTE CONTINUE TOUTE LA JOURNÉE SANS STOP
+function toggleContinuousListen() {
+    if (isContinuousPlaying) {
+        stopContinuousListen();
+    } else {
+        startContinuousListen();
+    }
+}
+
+function startContinuousListen() {
+    if (!activeList.length) return;
+    isContinuousPlaying = true;
+    const btn = document.getElementById('autoPlayBtn');
+    btn.textContent = '⏹️ Stop Écoute Continue';
+    btn.classList.add('playing');
+    document.getElementById('detailsBox').classList.add('show');
+    playCurrentAndScheduleNext();
+}
+
+function stopContinuousListen() {
+    isContinuousPlaying = false;
+    clearTimeout(continuousTimer);
+    window._germanAudioPlayer.pause();
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    const btn = document.getElementById('autoPlayBtn');
+    if (btn) {
+        btn.textContent = '🎧 Écouter Tout Non-Stop';
+        btn.classList.remove('playing');
+    }
+}
+
+function playCurrentAndScheduleNext() {
+    if (!isContinuousPlaying || !activeList.length) return;
+    renderCard();
+    const item = activeList[index];
+
+    playGermanAudio(item.de, () => {
+        if (!isContinuousPlaying) return;
+        const hasGermanPlural = item.pl && (item.pl.startsWith('die ') || item.pl.startsWith('der ') || item.pl.startsWith('das '));
+        if (hasGermanPlural) {
+            continuousTimer = setTimeout(() => {
+                if (!isContinuousPlaying) return;
+                playGermanAudio(item.pl, () => {
+                    scheduleNextWordInLoop(2200);
+                });
+            }, 900);
+        } else {
+            scheduleNextWordInLoop(2500);
+        }
+    });
+}
+
+function scheduleNextWordInLoop(delayMs) {
+    if (!isContinuousPlaying) return;
+    continuousTimer = setTimeout(() => {
+        if (!isContinuousPlaying) return;
+        index = (index + 1) % activeList.length;
+        playCurrentAndScheduleNext();
+    }, delayMs);
+}
+
+// 7. MOTEUR AUDIO ALLEMAND UNIVERSEL (QUELLE QUE SOIT LA LANGUE DE LA MACHINE)
+function playGermanAudio(rawWord, onEndedCallback) {
+    const cleanWord = String(rawWord || '').split('/')[0].replace(/\(.*?\)/g, '').trim();
+    if (!cleanWord) {
+        if (onEndedCallback) onEndedCallback();
+        return;
+    }
+
+    const encoded = encodeURIComponent(cleanWord);
+    const urls = [
+        `https://translate.googleapis.com/translate_tts?ie=UTF-8&tl=de&client=tw-ob&q=${encoded}`,
+        `https://translate.googleapis.com/translate_tts?ie=UTF-8&tl=de&client=gtx&q=${encoded}`,
+        `https://dict.youdao.com/dictvoice?le=de&audio=${encoded}`
+    ];
+
+    let urlIdx = 0;
+    const player = window._germanAudioPlayer;
+
+    const fallbackLocalGermanSpeech = () => {
+        const deVoice = findBestGermanVoice() || cachedGermanVoice;
+        if (deVoice && 'speechSynthesis' in window) {
+            const u = new SpeechSynthesisUtterance(cleanWord);
+            u.voice = deVoice;
+            u.lang = deVoice.lang || 'de-DE';
+            u.rate = 0.9;
+            u.onend = () => { if (onEndedCallback) onEndedCallback(); };
+            u.onerror = () => { if (onEndedCallback) onEndedCallback(); };
+            window.speechSynthesis.speak(u);
+        } else if (onEndedCallback) {
+            setTimeout(onEndedCallback, 1200);
+        }
+    };
+
+    const tryNext = () => {
+        if (urlIdx >= urls.length) {
+            fallbackLocalGermanSpeech();
+            return;
+        }
+        player.pause();
+        player.src = urls[urlIdx++];
+        player.onended = () => { if (onEndedCallback) onEndedCallback(); };
+        player.onerror = () => tryNext();
+        player.play().catch(() => tryNext());
+    };
+    tryNext();
+}
+
+function speakWord() {
+    if (!activeList.length) return;
+    playGermanAudio(activeList[index].de);
+}
+
+function speakQuizWord() {
+    if (!quizPool.length) return;
+    playGermanAudio(quizPool[quizCurrentIndex].de);
+}
+
+// 8. DÉTECTION DU TYPE DE MOT (EN HAUT DE CHAQUE CARTE : VERBE, ADJECTIF, NOM...)
+function getWordTypeMeta(item) {
+    const de = String(item?.de || '').trim();
+    const pl = String(item?.pl || '').trim();
+    const plLower = pl.toLowerCase();
+
+    if (de.startsWith('das ') && plLower.includes('verbe')) {
+        return { badge: '🟢 Nom (اسم) / Verbe (فعل)', shortLabel: 'Nom / Verbe (اسم / فعل)', color: '#16a34a' };
+    }
+    if (de.startsWith('der ')) {
+        return { badge: '🔵 Nom Masculin - der (اسم مذكر)', shortLabel: 'Nom - der (اسم مذكر)', color: '#2563eb' };
+    }
+    if (de.startsWith('die ')) {
+        if (plLower.includes('pluriel')) {
+            return { badge: '🔴 Nom Pluriel - die (اسم جمع)', shortLabel: 'Nom Pluriel - die (اسم جمع)', color: '#dc2626' };
+        }
+        return { badge: '🔴 Nom Féminin - die (اسم مؤنث)', shortLabel: 'Nom - die (اسم مؤنث)', color: '#dc2626' };
+    }
+    if (de.startsWith('das ')) {
+        return { badge: '🟢 Nom Neutre - das (اسم محايد)', shortLabel: 'Nom - das (اسم محايد)', color: '#16a34a' };
+    }
+
+    let label = pl;
+    if (!label || label === '-') {
+        label = 'Expression / Autre (تعبير / أخرى)';
+    } else if (!/[\u0600-\u06FF]/.test(label)) {
+        if (plLower.includes('adjectif') && plLower.includes('adverbe')) label = `${pl} (صفة / ظرف)`;
+        else if (plLower.includes('adjectif')) label = `${pl} (صفة)`;
+        else if (plLower.includes('adverbe') && plLower.includes('conjonction')) label = `${pl} (ظرف / أداة ربط)`;
+        else if (plLower.includes('particule') && plLower.includes('conjonction')) label = `${pl} (حرف / أداة ربط)`;
+        else if (plLower.includes('adverbe')) label = `${pl} (ظرف)`;
+        else if (plLower.includes('verbe')) label = `${pl} (فعل)`;
+        else if (plLower.includes('préposition') || plLower.includes('preposition')) label = `${pl} (حرف جر)`;
+        else if (plLower.includes('conjonction')) label = `${pl} (أداة ربط)`;
+        else if (plLower.includes('pronom')) label = `${pl} (ضمير)`;
+        else if (plLower.includes('expression')) label = `${pl} (تعبير)`;
+        else if (plLower.includes('sans pluriel')) label = 'Nom sans pluriel (اسم لا جمع له)';
+        else if (plLower.includes('question')) label = `${pl} (أداة استفهام)`;
+    } else if (plLower.startsWith('sans pluriel')) {
+        label = `Nom - ${pl}`;
+    }
+
+    let color = '#7c3aed';
+    if (plLower.includes('verbe')) color = '#7c3aed';
+    else if (plLower.includes('adjectif')) color = '#d97706';
+    else if (plLower.includes('adverbe')) color = '#0d9488';
+    else if (plLower.includes('expression') || plLower.includes('salutation')) color = '#db2777';
+    else if (plLower.includes('préposition') || plLower.includes('conjonction') || plLower.includes('pronom') || plLower.includes('question')) color = '#4f46e5';
+
+    return { badge: label, shortLabel: label, color };
+}
+
+function renderCard() {
+    if (!activeList.length) return;
+    if (index >= activeList.length) index = 0;
+    if (index < 0) index = activeList.length - 1;
+
+    const item = activeList[index];
+    const typeMeta = getWordTypeMeta(item);
+
+    document.getElementById('wordDe').textContent = item.de;
+    document.getElementById('wordAr').textContent = item.ar;
+    document.getElementById('wordTypeDetail').textContent = typeMeta.shortLabel;
+    document.getElementById('wordPl').textContent = item.pl;
+    document.getElementById('wordSyn').textContent = item.syn;
+    document.getElementById('wordAnt').textContent = item.ant;
+
+    const badge = document.getElementById('badgeType');
+    badge.style.backgroundColor = typeMeta.color;
+    badge.textContent = typeMeta.badge;
+    document.getElementById('mainCard').style.borderTopColor = typeMeta.color;
+    document.getElementById('counterText').textContent = `Mot : ${index + 1} / ${activeList.length} (Total : ${vocabulary.length})`;
+}
+
+function goNext() { if (activeList.length) { index = (index + 1) % activeList.length; renderCard(); } }
+function goPrev() { if (activeList.length) { index = (index - 1 + activeList.length) % activeList.length; renderCard(); } }
+function goRandom() { if (activeList.length > 1) { index = Math.floor(Math.random() * activeList.length); renderCard(); } }
+function toggleDetailsBox() { document.getElementById('detailsBox').classList.toggle('show'); }
+function toggleWordList() { document.getElementById('wordListContainer').classList.toggle('open'); }
+function toggleAdminPanel() { if (isAdmin) document.getElementById('adminPanel').classList.toggle('open'); }
+
+function setFilter(cat) {
+    currentFilter = cat;
+    document.querySelectorAll('.filters .filter-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('f-' + cat)?.classList.add('active');
+    applySearchAndFilter();
+}
+
+function applySearchAndFilter() {
+    const q = document.getElementById('searchInput').value.trim().toLowerCase();
+    activeList = vocabulary.filter(w => {
+        const matchQ = !q || w.de.toLowerCase().includes(q) || w.ar.toLowerCase().includes(q);
+        if (!matchQ) return false;
+        if (currentFilter === 'der') return w.de.startsWith('der ');
+        if (currentFilter === 'die') return w.de.startsWith('die ');
+        if (currentFilter === 'das') return w.de.startsWith('das ');
+        if (currentFilter === 'other') return !w.de.startsWith('der ') && !w.de.startsWith('die ') && !w.de.startsWith('das ');
+        return true;
+    });
+    index = 0;
+    renderCard();
+    buildList();
+}
+
+function buildList() {
+    const container = document.getElementById('wordListContainer');
+    container.replaceChildren();
+    activeList.forEach((item, idx) => {
+        const div = document.createElement('div');
+        div.className = 'list-item';
+        div.onclick = () => { index = idx; document.getElementById('detailsBox').classList.add('show'); renderCard(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
+        const typeMeta = getWordTypeMeta(item);
+        div.innerHTML = `<div><b>${idx + 1}. ${item.de}</b> <span class="list-type-pill" style="background:${typeMeta.color}">${typeMeta.shortLabel}</span></div><span style="color:#64748b">${item.ar}</span>`;
+        container.appendChild(div);
+    });
+}
+
+// 9. AJOUT, MODIFICATION ET NETTOYAGE QUOTIDIEN DE DATA.JSON (ADMIN)
+function smartLocalFormat(rawDe) {
+    let w = rawDe.trim();
+    if (!w) return "";
+    const parts = w.split(/\s+/);
+    if (parts.length === 2 && ['der', 'die', 'das'].includes(parts[0].toLowerCase())) {
+        return parts[0].toLowerCase() + " " + parts[1].charAt(0).toUpperCase() + parts[1].slice(1);
+    }
+    return w;
+}
+
+async function addOrUpdateWord() {
+    if (!isAdmin) return;
+    const de = smartLocalFormat(document.getElementById('inDe').value);
+    const ar = document.getElementById('inAr').value.trim();
+    const pl = document.getElementById('inPl').value.trim() || '-';
+    const syn = document.getElementById('inSyn').value.trim() || '-';
+    const ant = document.getElementById('inAnt').value.trim() || '-';
+    const editOrig = document.getElementById('editOriginalDe').value.trim();
+
+    if (!de || !ar) {
+        showToast('⚠️ Remplis le mot allemand et la traduction arabe.');
+        return;
+    }
+
+    if (editOrig) {
+        const tIdx = vocabulary.findIndex(w => w.de.toLowerCase() === editOrig.toLowerCase());
+        if (tIdx > -1) vocabulary[tIdx] = { de, ar, pl, syn, ant };
+    } else {
+        if (vocabulary.some(w => w.de.toLowerCase() === de.toLowerCase())) {
+            showToast(`⚠️ Le mot « ${de} » existe déjà !`);
+            return;
+        }
+        vocabulary.unshift({ de, ar, pl, syn, ant });
+    }
+
+    ['inDe', 'inAr', 'inPl', 'inSyn', 'inAnt', 'editOriginalDe'].forEach(id => document.getElementById(id).value = '');
+    applySearchAndFilter();
+    await saveVocabularyToServer(`Mise à jour du mot ${de}`);
+}
+
+function editCurrentWord() {
+    if (!isAdmin || !activeList.length) return;
+    const item = activeList[index];
+    document.getElementById('editOriginalDe').value = item.de;
+    document.getElementById('inDe').value = item.de;
+    document.getElementById('inAr').value = item.ar;
+    document.getElementById('inPl').value = item.pl;
+    document.getElementById('inSyn').value = item.syn;
+    document.getElementById('inAnt').value = item.ant;
+    showToast('✏️ Modifie les champs puis clique sur Enregistrer.');
+}
+
+async function deduplicateVocabulary() {
+    if (!isAdmin) return;
+    const before = vocabulary.length;
+    const seen = new Map();
+    for (const item of vocabulary) {
+        const k = smartLocalFormat(item.de).toLowerCase();
+        if (!seen.has(k)) {
+            seen.set(k, {
+                de: smartLocalFormat(item.de),
+                ar: item.ar.trim(),
+                pl: item.pl.trim() || '-',
+                syn: item.syn.trim() || '-',
+                ant: item.ant.trim() || '-'
+            });
+        }
+    }
+    vocabulary = Array.from(seen.values());
+    const removed = before - vocabulary.length;
+    applySearchAndFilter();
+    await saveVocabularyToServer(`Nettoyage doublons (${removed} supprimé(s))`);
+}
+
+// 10. QUIZ INTERACTIF
+function toggleQuizMode() {
+    stopContinuousListen();
+    isQuizActive = !isQuizActive;
+    document.getElementById('learningModeSection').style.display = isQuizActive ? 'none' : 'block';
+    document.getElementById('listViewWrapper').style.display = isQuizActive ? 'none' : 'block';
+    document.getElementById('quizModeSection').classList.toggle('active', isQuizActive);
+    if (isQuizActive) startQuiz();
+}
+
+function startQuiz() {
+    quizPool = [...vocabulary].sort(() => Math.random() - 0.5);
+    quizCurrentIndex = 0;
+    quizScore = 0;
+    quizTotalAnswered = 0;
+    document.getElementById('quizResultView').style.display = 'none';
+    document.getElementById('quizQuestionView').style.display = 'block';
+    renderQuizQuestion();
+}
+
+function renderQuizQuestion() {
+    if (quizCurrentIndex >= quizPool.length) {
+        document.getElementById('quizQuestionView').style.display = 'none';
+        document.getElementById('quizResultView').style.display = 'block';
+        document.getElementById('quizFinalTitle').textContent = `Score : ${quizScore} / ${quizPool.length}`;
+        return;
+    }
+    const currentWord = quizPool[quizCurrentIndex];
+    const typeMeta = getWordTypeMeta(currentWord);
+    document.getElementById('quizScoreBadge').textContent = `Score : ${quizScore} / ${quizTotalAnswered}`;
+    document.getElementById('quizWordTypeBadge').textContent = typeMeta.badge;
+    document.getElementById('quizWordTypeBadge').style.backgroundColor = typeMeta.color;
+    document.getElementById('quizWordDe').textContent = currentWord.de;
+    document.getElementById('quizNextBox').style.display = 'none';
+
+    const wrongPool = vocabulary.filter(w => w.ar !== currentWord.ar).sort(() => Math.random() - 0.5).slice(0, 3);
+    const options = [...wrongPool, currentWord].sort(() => Math.random() - 0.5);
+    const container = document.getElementById('quizOptionsContainer');
+    container.replaceChildren();
+    options.forEach(opt => {
+        const b = document.createElement('button');
+        b.className = 'quiz-option-btn';
+        b.textContent = opt.ar;
+        b.onclick = () => {
+            quizTotalAnswered++;
+            document.querySelectorAll('.quiz-option-btn').forEach(btn => {
+                btn.disabled = true;
+                if (btn.textContent === currentWord.ar) btn.classList.add('correct');
+            });
+            if (opt.ar === currentWord.ar) quizScore++;
+            else b.classList.add('wrong');
+            document.getElementById('quizNextBox').style.display = 'block';
+        };
+        container.appendChild(b);
+    });
+}
+
+function nextQuizQuestion() {
+    quizCurrentIndex++;
+    renderQuizQuestion();
+}
+
+if (sessionCode) {
+    loginWithCode(sessionCode);
+}
+</script>
+</body>
+</html>
