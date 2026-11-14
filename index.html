@@ -649,7 +649,7 @@
             </div>
             <button type="button" class="toggle-details-btn" onclick="toggleDetailsBox()">👁️ Afficher / Masquer l'explication (إظهار الشرح)</button>
 
-            <!-- Détails des mots : Catégorie supprimée ici comme demandé -->
+            <!-- Détails des mots -->
             <div class="details-box" id="detailsBox">
                 <div class="detail-item">
                     <span class="detail-label">الترجمة (Traduction) :</span>
@@ -706,7 +706,6 @@
 
         <div class="card" id="quizCard">
             <div id="quizQuestionView">
-                <!-- Affichage des catégories supprimé dans le Test des connaissances -->
                 <div class="badges-header">
                     <span class="badge" id="quizScoreBadge" style="background:#0284c7;">Score : 0 / 0</span>
                 </div>
@@ -745,12 +744,11 @@
                 <div>
                     <label class="field-label" for="listenTypeSelect">🏷️ Type grammatical</label>
                     <select id="listenTypeSelect" class="select-input" onchange="applyListenFilters()">
-                        <option value="all">Tous les types (Noms, Verbes, Adverbes...)</option>
+                        <option value="all">Tous les types (Noms, Verbes, Adverbes / Autres)</option>
                         <option value="nom">Noms (der / die / das)</option>
                         <option value="verbe">Verbes (فعل)</option>
                         <option value="adjectif">Adjectifs (صفة)</option>
-                        <option value="adverbe">Adverbes (ظرف)</option>
-                        <option value="expression">Expressions & Autres</option>
+                        <option value="adverbe">Adverbes / Autres (ظرف / أخرى)</option>
                     </select>
                 </div>
             </div>
@@ -1103,7 +1101,7 @@ function getWordTypeMeta(item) {
     let label = pl;
     if (!label || label === '-') {
         label = 'Expression / Autre (تعبير / أخرى)';
-    } else if (!/[؀-ۿ]/.test(label)) {
+    } else if (!/[\u0600-\u06FF]/.test(label)) {
         if (plLower.includes('adjectif') && plLower.includes('adverbe')) label = `${pl} (صفة / ظرف)`;
         else if (plLower.includes('adjectif')) label = `${pl} (صفة)`;
         else if (plLower.includes('adverbe') && plLower.includes('conjonction')) label = `${pl} (ظرف / أداة ربط)`;
@@ -1120,8 +1118,9 @@ function getWordTypeMeta(item) {
         label = `Nom - ${pl}`;
     }
 
+    // Fusion de Adverbes et Expressions / Autres sous le même filtrage ('adverbe')
     let key = 'adverbe';
-    let generalType = 'expression';
+    let generalType = 'adverbe';
     let color = '#7c3aed';
 
     if (plLower.includes('verbe')) {
@@ -1138,7 +1137,7 @@ function getWordTypeMeta(item) {
         color = '#0d9488';
     } else {
         key = 'adverbe';
-        generalType = 'expression';
+        generalType = 'adverbe';
         color = '#db2777';
     }
 
@@ -1285,7 +1284,6 @@ function buildStudyList() {
         return;
     }
 
-    // Regroupe les mots déjà triés par catégorie
     const groups = new Map();
     studyFilteredList.forEach((item, globalIdx) => {
         if (!groups.has(item.cat)) {
@@ -1334,7 +1332,6 @@ function rebuildTestPool() {
         ? [...vocabulary]
         : vocabulary.filter(w => w.cat === selectedCat);
 
-    // Toujours 100 % aléatoire (avec toutes les catégories ou par catégorie)
     testPool = shuffleArray(baseScope);
     testIndex = 0;
     testScore = 0;
@@ -2023,7 +2020,7 @@ async function saveUsersListToServer(commitMsg) {
                 const data = await res.json();
                 usersList = data.users || usersList;
                 renderUsersAdminList();
-                document.getElementById('syncBadge').textContent = '✅ Accès mis à jour (0 crédit Build)';
+                document.getElementById('syncBadge').textContent = '✅ Accès mis à jour';
                 showToast('✅ ' + commitMsg);
                 return;
             }
