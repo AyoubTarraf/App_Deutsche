@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#ffffff">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="referrer" content="no-referrer">
-    <title>Deutsch Lernen - Étude, Test & Écoute</title>
+    <title>Deutsch Lernen - Développé par Ayoub Tarraf</title>
     <style>
         :root {
             --der: #2563eb;
@@ -68,14 +68,27 @@
         .app.unlocked { display: block; }
 
         /* ==================================================================
-           ÉCRAN DE VERROUILLAGE PRIVÉ (DEVICE LOCK) - MOBILE FIRST
+           LOGO APK SUR FOND BLANC & SIGNATURE DÉVELOPPEUR
+           ================================================================== */
+        .apk-logo-white {
+            background: #ffffff !important;
+            border: 1.5px solid #cbd5e1;
+            box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        /* ==================================================================
+           ÉCRAN DE VERROUILLAGE PRIVÉ (DEVICE LOCK)
            ================================================================== */
         .auth-screen {
             width: 100%;
             max-width: 420px;
             background: #ffffff;
             border-radius: 24px;
-            padding: 32px 22px;
+            padding: 28px 22px;
             box-shadow: 0 18px 45px rgba(15, 23, 42, 0.14);
             text-align: center;
             margin: auto;
@@ -84,27 +97,31 @@
         .auth-icon-circle {
             width: 64px;
             height: 64px;
-            border-radius: 20px;
-            background: linear-gradient(135deg, #1e3a8a, #2563eb);
-            color: #ffffff;
-            font-size: 1.8rem;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 14px;
-            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+            border-radius: 18px;
+            margin-bottom: 12px;
+        }
+        .auth-dev-tag {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #1e3a8a;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 3px 10px;
+            border-radius: 99px;
+            margin-bottom: 10px;
         }
         .auth-screen h2 {
             margin: 0 0 8px 0;
             color: #0f172a;
-            font-size: 1.35rem;
+            font-size: 1.3rem;
             font-weight: 800;
         }
         .auth-screen p {
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             color: #475569;
-            margin: 0 0 16px 0;
-            line-height: 1.5;
+            margin: 0 0 14px 0;
+            line-height: 1.48;
         }
         .device-pill {
             display: inline-flex;
@@ -113,11 +130,11 @@
             gap: 6px;
             background: #f1f5f9;
             color: #334155;
-            font-size: 0.76rem;
+            font-size: 0.75rem;
             font-weight: 700;
-            padding: 7px 12px;
+            padding: 6px 12px;
             border-radius: 12px;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
             border: 1px solid #cbd5e1;
             max-width: 100%;
         }
@@ -128,7 +145,7 @@
             border: 1px solid #f87171;
             padding: 10px 12px;
             border-radius: 12px;
-            font-size: 0.84rem;
+            font-size: 0.83rem;
             font-weight: 700;
             margin-bottom: 14px;
             line-height: 1.4;
@@ -138,7 +155,7 @@
         button { cursor: pointer; touch-action: manipulation; }
 
         /* ==================================================================
-           EN-TÊTE APP NATIVE (STICKY TOP BAR)
+           EN-TÊTE APP AVEC LOGO BLANC & "DÉVELOPPÉ PAR AYOUB TARRAF"
            ================================================================== */
         .header {
             display: flex;
@@ -146,29 +163,28 @@
             align-items: center;
             gap: 8px;
             margin-bottom: 14px;
-            padding-bottom: 12px;
+            padding-bottom: 11px;
             border-bottom: 1.5px solid #f1f5f9;
         }
         .header-brand {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 9px;
             min-width: 0;
         }
         .brand-logo {
-            width: 34px;
-            height: 34px;
-            border-radius: 10px;
-            background: linear-gradient(135deg, #0f172a, #1e3a8a);
-            color: #fff;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.05rem;
-            flex-shrink: 0;
+            width: 38px;
+            height: 38px;
+            border-radius: 11px;
+        }
+        .brand-titles {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            text-align: left;
         }
         .header h1 {
-            font-size: 1.12rem;
+            font-size: 1.04rem;
             font-weight: 800;
             margin: 0;
             color: #0f172a;
@@ -176,17 +192,28 @@
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
+            line-height: 1.15;
+        }
+        .dev-credit {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #2563eb;
+            margin-top: 2px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            letter-spacing: 0.01em;
         }
         .header-right {
             display: flex;
             align-items: center;
-            gap: 6px;
+            gap: 5px;
             flex-shrink: 0;
         }
         .sync-badge {
-            font-size: 0.72rem;
+            font-size: 0.69rem;
             font-weight: 700;
-            padding: 5px 10px;
+            padding: 4px 8px;
             border-radius: 20px;
             background: #dcfce7;
             color: #15803d;
@@ -197,19 +224,19 @@
             background: #f8fafc;
             color: #334155;
             border: 1px solid #cbd5e1;
-            padding: 6px 10px;
+            padding: 5px 9px;
             border-radius: 10px;
             font-weight: 700;
-            font-size: 0.78rem;
+            font-size: 0.75rem;
             display: inline-flex;
             align-items: center;
-            gap: 4px;
+            gap: 3px;
             transition: all 0.15s;
         }
         .logout-btn:active { background: #fee2e2; color: #dc2626; border-color: #fca5a5; }
 
         /* ==================================================================
-           BARRE DE NAVIGATION (ONGLETS DESKTOP -> BOTTOM TAB BAR SUR TÉLÉPHONE)
+           BARRE DE NAVIGATION
            ================================================================== */
         .main-nav {
             display: grid;
@@ -218,7 +245,7 @@
             background: #f1f5f9;
             padding: 5px;
             border-radius: 14px;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
             border: 1px solid #e2e8f0;
         }
         .main-nav.has-admin {
@@ -228,18 +255,18 @@
             border: none;
             background: transparent;
             color: #64748b;
-            padding: 10px 6px;
+            padding: 9px 6px;
             border-radius: 10px;
             font-weight: 700;
-            font-size: 0.84rem;
+            font-size: 0.82rem;
             transition: all 0.18s;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 6px;
+            gap: 5px;
             text-align: center;
         }
-        .nav-tab .tab-ico { font-size: 1.05rem; line-height: 1; }
+        .nav-tab .tab-ico { font-size: 1rem; line-height: 1; }
         .nav-tab .tab-lbl { line-height: 1.15; }
         .nav-tab.active {
             background: #ffffff;
@@ -250,37 +277,115 @@
         .nav-tab.active.test-tab { color: #0369a1; }
 
         /* ==================================================================
-           PANNEAU DE CONTRÔLE COMPACT & CHAMPS ANTI-ZOOM iOS (16px)
+           PANNEAU DE CONTRÔLE & SÉLECTEUR MINI DE CATÉGORIES (NON PLEIN ÉCRAN)
            ================================================================== */
         .control-panel {
             background: #f8fafc;
             border: 1px solid #e2e8f0;
-            border-radius: 16px;
-            padding: 12px;
-            margin-bottom: 12px;
+            border-radius: 15px;
+            padding: 10px 12px;
+            margin-bottom: 11px;
         }
-        .control-grid-2 {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
+        .compact-toolbar {
+            display: flex;
+            align-items: center;
             gap: 8px;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
+            flex-wrap: nowrap;
         }
         .field-label {
             display: block;
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             font-weight: 800;
             color: #64748b;
             margin-bottom: 4px;
             text-transform: uppercase;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.03em;
         }
+
+        /* Sélecteur Mini Catégorie (Popover flottant compact, jamais plein écran) */
+        .mini-cat-dropdown {
+            position: relative;
+            flex: 0 0 auto;
+            max-width: 46%;
+        }
+        .mini-cat-trigger {
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            width: 100%;
+            height: 36px;
+            padding: 0 10px;
+            background: #eff6ff;
+            color: #1e3a8a;
+            border: 1.5px solid #93c5fd;
+            border-radius: 10px;
+            font-size: 0.76rem;
+            font-weight: 800;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            transition: all 0.15s;
+        }
+        .mini-cat-trigger:active {
+            background: #dbeafe;
+            transform: scale(0.98);
+        }
+        .mini-cat-trigger-txt {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .mini-cat-menu {
+            display: none;
+            position: absolute;
+            top: calc(100% + 5px);
+            left: 0;
+            z-index: 350;
+            width: 235px;
+            max-width: 82vw;
+            max-height: 225px;
+            overflow-y: auto;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+        }
+        .mini-cat-menu.open {
+            display: block;
+        }
+        .mini-cat-option {
+            display: block;
+            width: 100%;
+            text-align: left;
+            padding: 7px 10px;
+            border: none;
+            border-radius: 8px;
+            background: transparent;
+            color: #1e293b;
+            font-size: 0.76rem;
+            font-weight: 600;
+            line-height: 1.25;
+            margin-bottom: 2px;
+        }
+        .mini-cat-option:hover, .mini-cat-option:active {
+            background: #f1f5f9;
+        }
+        .mini-cat-option.selected {
+            background: #eff6ff;
+            color: #1d4ed8;
+            font-weight: 800;
+        }
+
         .select-input, .search-input, .form-input {
             width: 100%;
-            height: 42px;
-            padding: 8px 12px;
+            height: 36px;
+            padding: 6px 10px;
             border: 1.5px solid #cbd5e1;
-            border-radius: 11px;
-            font-size: 16px; /* Empêche le zoom automatique sur iPhone/Safari */
+            border-radius: 10px;
+            font-size: 16px; /* Évite le zoom automatique iOS */
             background: #ffffff;
             color: #0f172a;
             outline: none;
@@ -290,35 +395,45 @@
             border-color: #2563eb;
             box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
         }
+        .mini-type-select {
+            height: 36px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 4px 8px;
+            border-radius: 10px;
+        }
 
         .search-wrap {
             position: relative;
             display: flex;
             align-items: center;
+            flex: 1 1 auto;
+            min-width: 0;
         }
         .search-wrap .search-input {
-            padding-right: 34px;
+            padding-right: 30px;
+            font-size: 16px;
         }
         .search-clear-btn {
             position: absolute;
-            right: 8px;
-            width: 24px;
-            height: 24px;
+            right: 6px;
+            width: 22px;
+            height: 22px;
             border: none;
             border-radius: 50%;
             background: #e2e8f0;
             color: #475569;
-            font-size: 0.75rem;
+            font-size: 0.7rem;
             font-weight: 800;
             display: inline-flex;
             align-items: center;
             justify-content: center;
         }
 
-        /* Filtres horizontaux fluides sans barre de défilement moche */
+        /* Filtres horizontaux compacts */
         .filters {
             display: flex;
-            gap: 6px;
+            gap: 5px;
             overflow-x: auto;
             padding: 2px 0;
             scrollbar-width: none;
@@ -326,14 +441,14 @@
         }
         .filters::-webkit-scrollbar { display: none; }
         .filter-btn {
-            padding: 7px 12px;
+            padding: 5px 10px;
             border: 1.5px solid #cbd5e1;
             border-radius: 20px;
             background: #ffffff;
             color: #334155;
             font-weight: 700;
             white-space: nowrap;
-            font-size: 0.78rem;
+            font-size: 0.74rem;
             transition: all 0.15s;
             flex-shrink: 0;
         }
@@ -341,7 +456,6 @@
             background: #0f172a;
             color: #ffffff;
             border-color: #0f172a;
-            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
         }
 
         /* Barre de progression & compteur */
@@ -349,20 +463,20 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            font-size: 0.8rem;
+            font-size: 0.76rem;
             font-weight: 700;
             color: #475569;
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             padding: 0 2px;
             gap: 6px;
         }
         .progress-track {
             width: 100%;
-            height: 5px;
+            height: 4px;
             background: #e2e8f0;
             border-radius: 99px;
             overflow: hidden;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
         .progress-fill {
             height: 100%;
@@ -373,17 +487,17 @@
         }
 
         /* ==================================================================
-           CARTE D'ÉTUDE PRINCIPALE (SWIPEABLE & LISIBLE SUR MOBILE)
+           CARTE PRINCIPALE (POLICE ADAPTÉE AUX PHRASES LONGUES)
            ================================================================== */
         .card {
-            border-radius: 20px;
-            padding: 20px 16px;
+            border-radius: 18px;
+            padding: 16px 14px;
             text-align: center;
             background: #ffffff;
             border: 1.5px solid #e2e8f0;
-            border-top: 8px solid var(--der);
-            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
-            margin-bottom: 14px;
+            border-top: 7px solid var(--der);
+            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+            margin-bottom: 12px;
             position: relative;
         }
         .badges-header {
@@ -392,61 +506,72 @@
             align-items: center;
             gap: 6px;
             flex-wrap: wrap;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
         .badge {
             display: inline-block;
-            padding: 4px 11px;
+            padding: 3px 10px;
             border-radius: 20px;
             color: white;
             font-weight: 700;
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             direction: ltr;
         }
         .mini-cat-badge {
             display: inline-block;
-            padding: 4px 10px;
+            padding: 3px 9px;
             border-radius: 20px;
             background: #eff6ff;
             color: #1d4ed8;
             border: 1px solid #bfdbfe;
             font-weight: 700;
-            font-size: 0.72rem;
+            font-size: 0.68rem;
         }
+
+        /* Police réduite et fluide pour afficher intégralement les phrases longues */
         .word-main {
-            font-size: clamp(1.55rem, 6.2vw, 2.15rem);
+            font-size: clamp(1.22rem, 4.7vw, 1.72rem);
             font-weight: 800;
             color: #0f172a;
-            margin: 12px 0;
+            margin: 10px 0;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 12px;
+            gap: 10px;
             flex-wrap: wrap;
-            line-height: 1.25;
-            overflow-wrap: break-word;
+            line-height: 1.32;
+            overflow-wrap: anywhere;
             word-break: break-word;
         }
+        .phrase-long {
+            font-size: clamp(1.06rem, 4.1vw, 1.42rem) !important;
+            line-height: 1.35 !important;
+        }
+        .phrase-xlong {
+            font-size: clamp(0.95rem, 3.6vw, 1.22rem) !important;
+            line-height: 1.38 !important;
+        }
+
         .audio-btn {
             background: linear-gradient(135deg, #eff6ff, #dbeafe);
             border: 2px solid #93c5fd;
             border-radius: 50%;
-            width: 48px;
-            height: 48px;
-            font-size: 1.25rem;
+            width: 42px;
+            height: 42px;
+            font-size: 1.12rem;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
-            box-shadow: 0 3px 10px rgba(37, 99, 235, 0.15);
+            box-shadow: 0 3px 8px rgba(37, 99, 235, 0.14);
             transition: transform 0.12s;
         }
         .audio-btn:active { transform: scale(0.92); }
 
         .swipe-hint {
-            font-size: 0.72rem;
+            font-size: 0.68rem;
             color: #94a3b8;
-            margin-bottom: 8px;
+            margin-bottom: 6px;
             font-weight: 600;
         }
 
@@ -455,10 +580,10 @@
             color: #1e293b;
             border: 1.5px dashed #94a3b8;
             width: 100%;
-            padding: 12px;
-            border-radius: 12px;
+            padding: 10px;
+            border-radius: 11px;
             font-weight: 700;
-            font-size: 0.9rem;
+            font-size: 0.86rem;
             margin-top: 6px;
             display: block;
         }
@@ -466,34 +591,37 @@
 
         .details-box {
             display: none;
-            margin-top: 14px;
+            margin-top: 12px;
             background: #f8fafc;
-            padding: 12px 14px;
-            border-radius: 14px;
+            padding: 10px 12px;
+            border-radius: 12px;
             border: 1px solid #e2e8f0;
         }
         .details-box.show { display: block; }
         .detail-item {
-            padding: 9px 0;
+            padding: 7px 0;
             border-bottom: 1px solid #e2e8f0;
-            font-size: 0.98rem;
+            font-size: 0.86rem;
             display: flex;
             justify-content: space-between;
-            align-items: center;
+            align-items: flex-start;
             direction: rtl;
-            gap: 10px;
+            gap: 8px;
             text-align: right;
+            line-height: 1.4;
         }
         .detail-item:last-child { border-bottom: none; }
         .detail-label {
             font-weight: 700;
             color: #64748b;
-            font-size: 0.85rem;
+            font-size: 0.78rem;
             white-space: nowrap;
+            flex-shrink: 0;
         }
         .detail-val {
             font-weight: 800;
             color: #0f172a;
+            overflow-wrap: anywhere;
             word-break: break-word;
         }
         .de-text {
@@ -501,21 +629,22 @@
             font-weight: 700;
             color: #2563eb;
             text-align: left;
+            font-size: 0.84rem;
         }
 
-        /* Boutons de navigation larges adaptés au pouce */
+        /* Boutons de navigation */
         .nav-grid {
             display: grid;
             grid-template-columns: 1fr 1fr 1fr;
             gap: 8px;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
         .btn {
-            min-height: 46px;
-            padding: 11px 8px;
+            min-height: 44px;
+            padding: 10px 8px;
             border: none;
-            border-radius: 13px;
-            font-size: 0.88rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
             font-weight: 800;
             color: white;
             width: 100%;
@@ -536,29 +665,25 @@
         /* ==================================================================
            VUE 2 : TEST DES CONNAISSANCES
            ================================================================== */
-        .test-top-bar {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
         .quiz-options {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 9px;
-            margin-top: 14px;
+            gap: 8px;
+            margin-top: 12px;
             direction: rtl;
         }
         .quiz-option-btn {
-            min-height: 50px;
+            min-height: 44px;
             background: #f8fafc;
-            border: 2px solid #cbd5e1;
+            border: 1.5px solid #cbd5e1;
             color: #0f172a;
-            padding: 12px 15px;
-            border-radius: 13px;
-            font-size: 1.02rem;
+            padding: 10px 13px;
+            border-radius: 12px;
+            font-size: 0.88rem;
             font-weight: 700;
             text-align: right;
-            line-height: 1.35;
+            line-height: 1.38;
+            overflow-wrap: anywhere;
             transition: all 0.15s;
         }
         .quiz-option-btn:active:not(:disabled) { transform: scale(0.98); border-color: #0284c7; }
@@ -566,19 +691,19 @@
         .quiz-option-btn.wrong { background: #fee2e2 !important; border-color: #dc2626 !important; color: #dc2626 !important; }
 
         /* ==================================================================
-           VUE 3 : LECTEUR AUDIO CONTINUE (STYLE SPOTIFY / PODCAST)
+           VUE 3 : LECTEUR AUDIO CONTINUE
            ================================================================== */
         .listen-steps {
             display: flex;
             justify-content: center;
-            gap: 6px;
-            margin: 12px 0;
+            gap: 5px;
+            margin: 10px 0;
             flex-wrap: wrap;
         }
         .step-chip {
-            padding: 5px 10px;
+            padding: 4px 9px;
             border-radius: 20px;
-            font-size: 0.74rem;
+            font-size: 0.72rem;
             font-weight: 700;
             background: #f1f5f9;
             color: #64748b;
@@ -594,28 +719,53 @@
         .listen-preview-box {
             background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
             border: 1.5px solid #e2e8f0;
-            border-radius: 16px;
-            padding: 18px 14px;
-            margin: 12px 0;
+            border-radius: 14px;
+            padding: 14px 12px;
+            margin: 10px 0;
+        }
+        .listen-de-text {
+            font-size: clamp(1.18rem, 4.6vw, 1.65rem);
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.32;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+        .listen-pl-text {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #2563eb;
+            margin-top: 6px;
+            line-height: 1.35;
+            overflow-wrap: anywhere;
+        }
+        .listen-ar-text {
+            font-size: 1.02rem;
+            font-weight: 800;
+            color: #15803d;
+            margin-top: 8px;
+            direction: rtl;
+            line-height: 1.42;
+            overflow-wrap: anywhere;
         }
         .listen-options-row {
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
             flex-wrap: wrap;
-            margin-top: 8px;
-            font-size: 0.8rem;
+            margin-top: 6px;
+            font-size: 0.76rem;
             font-weight: 700;
             color: #334155;
         }
         .listen-options-row label {
             display: inline-flex;
             align-items: center;
-            gap: 5px;
+            gap: 4px;
             background: #ffffff;
-            padding: 6px 10px;
-            border-radius: 10px;
+            padding: 5px 9px;
+            border-radius: 9px;
             border: 1px solid #cbd5e1;
             cursor: pointer;
         }
@@ -626,9 +776,9 @@
            LISTE COMPLÈTE TRIÉE PAR CATÉGORIE
            ================================================================== */
         .list-container {
-            max-height: 400px;
+            max-height: 380px;
             overflow-y: auto;
-            margin-top: 10px;
+            margin-top: 8px;
             border: 1.5px solid #cbd5e1;
             border-radius: 14px;
             padding: 0;
@@ -642,8 +792,8 @@
             z-index: 2;
             background: #1e3a8a;
             color: #ffffff;
-            padding: 9px 12px;
-            font-size: 0.8rem;
+            padding: 8px 12px;
+            font-size: 0.78rem;
             font-weight: 800;
             display: flex;
             justify-content: space-between;
@@ -654,23 +804,24 @@
             background: rgba(255, 255, 255, 0.22);
             padding: 2px 8px;
             border-radius: 12px;
-            font-size: 0.72rem;
+            font-size: 0.7rem;
         }
         .list-item {
-            padding: 11px 12px;
+            padding: 9px 12px;
             border-bottom: 1px solid #f1f5f9;
             display: flex;
             justify-content: space-between;
             align-items: center;
             cursor: pointer;
-            font-size: 0.88rem;
+            font-size: 0.82rem;
             gap: 8px;
+            line-height: 1.35;
         }
         .list-item:active { background: #eff6ff; }
         .list-pill {
-            font-size: 0.68rem;
-            padding: 2px 7px;
-            border-radius: 10px;
+            font-size: 0.65rem;
+            padding: 2px 6px;
+            border-radius: 9px;
             color: white;
             font-weight: 700;
             white-space: nowrap;
@@ -688,7 +839,7 @@
         .admin-section-box h4 {
             margin: 0 0 8px 0;
             color: #0f172a;
-            font-size: 0.98rem;
+            font-size: 0.96rem;
             border-bottom: 1px solid #e2e8f0;
             padding-bottom: 8px;
         }
@@ -702,21 +853,21 @@
             display: flex;
             flex-direction: column;
             align-items: stretch;
-            padding: 12px;
+            padding: 11px;
             border: 1px solid #cbd5e1;
             border-radius: 12px;
             margin-bottom: 8px;
             background: #ffffff;
             gap: 8px;
         }
-        .user-meta { text-align: left; font-size: 0.85rem; }
+        .user-meta { text-align: left; font-size: 0.84rem; }
         .user-lock-badge {
             display: inline-block;
-            padding: 4px 8px;
+            padding: 3px 8px;
             border-radius: 8px;
-            font-size: 0.73rem;
+            font-size: 0.72rem;
             font-weight: 700;
-            margin-top: 5px;
+            margin-top: 4px;
         }
         .user-lock-badge.locked { background: #dbeafe; color: #1e40af; }
         .user-lock-badge.free { background: #dcfce7; color: #166534; }
@@ -725,7 +876,7 @@
             padding: 8px 10px;
             border: none;
             border-radius: 8px;
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             font-weight: 700;
             color: white;
             text-align: center;
@@ -733,15 +884,15 @@
 
         .toast {
             position: fixed;
-            bottom: 82px;
+            bottom: 80px;
             left: 50%;
             transform: translateX(-50%);
             background: #0f172a;
             color: white;
-            padding: 11px 18px;
+            padding: 10px 16px;
             border-radius: 12px;
             font-weight: 700;
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             display: none;
             z-index: 10000;
             text-align: center;
@@ -759,7 +910,7 @@
             }
             .auth-screen {
                 margin: 24px 14px;
-                padding: 28px 18px;
+                padding: 26px 18px;
                 border-radius: 22px;
             }
             .app {
@@ -768,23 +919,23 @@
                 border-radius: 0;
                 border: none;
                 box-shadow: none;
-                padding: 0 12px calc(84px + var(--safe-bottom)) 12px;
+                padding: 0 11px calc(82px + var(--safe-bottom)) 11px;
                 background: #f8fafc;
             }
-            /* Barre supérieure fixe façon iOS / Android */
             .header {
                 position: sticky;
                 top: 0;
                 z-index: 90;
-                margin: 0 -12px 12px -12px;
-                padding: calc(10px + var(--safe-top)) 14px 10px 14px;
-                background: rgba(255, 255, 255, 0.94);
+                margin: 0 -11px 10px -11px;
+                padding: calc(9px + var(--safe-top)) 12px 9px 12px;
+                background: rgba(255, 255, 255, 0.96);
                 backdrop-filter: blur(12px);
                 -webkit-backdrop-filter: blur(12px);
                 border-bottom: 1px solid #e2e8f0;
             }
-            .header h1 { font-size: 1.05rem; }
-            .sync-badge { font-size: 0.7rem; padding: 4px 8px; }
+            .header h1 { font-size: 0.98rem; }
+            .dev-credit { font-size: 0.66rem; }
+            .sync-badge { font-size: 0.66rem; padding: 3px 7px; }
 
             /* Barre de navigation fixée en bas de l'écran du téléphone */
             .main-nav {
@@ -797,10 +948,10 @@
                 border-radius: 0;
                 border: none;
                 border-top: 1px solid #cbd5e1;
-                background: rgba(255, 255, 255, 0.97);
+                background: rgba(255, 255, 255, 0.98);
                 backdrop-filter: blur(14px);
                 -webkit-backdrop-filter: blur(14px);
-                padding: 6px 6px calc(6px + var(--safe-bottom)) 6px;
+                padding: 5px 5px calc(5px + var(--safe-bottom)) 5px;
                 box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.08);
             }
             .main-nav.has-admin {
@@ -808,12 +959,12 @@
             }
             .nav-tab {
                 flex-direction: column;
-                gap: 3px;
-                padding: 6px 2px;
-                font-size: 0.72rem;
+                gap: 2px;
+                padding: 5px 2px;
+                font-size: 0.7rem;
                 border-radius: 10px;
             }
-            .nav-tab .tab-ico { font-size: 1.25rem; }
+            .nav-tab .tab-ico { font-size: 1.2rem; }
             .nav-tab.active {
                 background: #eff6ff;
                 box-shadow: none;
@@ -821,24 +972,24 @@
             .nav-tab.active.listen-tab { background: #f3e8ff; }
             .nav-tab.active.test-tab { background: #e0f2fe; }
 
-            .control-grid-2, .admin-inputs-grid {
+            .admin-inputs-grid {
                 grid-template-columns: 1fr;
                 gap: 8px;
             }
             .control-panel {
-                padding: 10px;
+                padding: 9px 10px;
                 border-radius: 14px;
                 background: #ffffff;
                 box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
             }
             .card {
-                padding: 18px 14px;
-                border-radius: 18px;
+                padding: 15px 12px;
+                border-radius: 16px;
             }
             .btn {
-                min-height: 48px;
-                font-size: 0.86rem;
-                border-radius: 14px;
+                min-height: 45px;
+                font-size: 0.84rem;
+                border-radius: 13px;
             }
         }
     </style>
@@ -849,21 +1000,41 @@
 
 <!-- Écran de connexion obligatoire avec verrouillage par appareil -->
 <div class="auth-screen" id="authScreen">
-    <div class="auth-icon-circle">🇩🇪</div>
+    <div class="auth-icon-circle apk-logo-white">
+        <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo APK Deutsch">
+            <rect x="6" y="8" width="52" height="48" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3"/>
+            <rect x="14" y="16" width="36" height="6" rx="2" fill="#0F172A"/>
+            <rect x="14" y="23" width="36" height="6" rx="2" fill="#DC2626"/>
+            <rect x="14" y="30" width="36" height="6" rx="2" fill="#F59E0B"/>
+            <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="11" fill="#1E3A8A">DE • AR</text>
+        </svg>
+    </div>
+    <div class="auth-dev-tag">✨ Développé par Ayoub Tarraf</div>
     <h2>Accès Privé & Protégé</h2>
     <p>Saisis ton mot de passe personnel.<br><b>Sécurité :</b> chaque mot de passe invité se connecte <b>une seule fois sur un seul appareil</b> et y reste verrouillé automatiquement.</p>
     <div class="device-pill" id="devicePreviewPill">📱 Appareil détecté : vérification...</div>
     <div class="auth-error" id="authErrorBox"></div>
-    <input type="password" id="accessCodeInput" class="form-input" placeholder="Mot de passe d'accès..." style="text-align:center;font-weight:bold;margin-bottom:14px;height:48px;" onkeydown="if(event.key==='Enter') loginWithCode()">
-    <button type="button" class="btn btn-nav" style="height:48px;font-size:0.96rem;" onclick="loginWithCode()">🔓 Déverrouiller l'application</button>
+    <input type="password" id="accessCodeInput" class="form-input" placeholder="Mot de passe d'accès..." style="text-align:center;font-weight:bold;margin-bottom:14px;height:46px;" onkeydown="if(event.key==='Enter') loginWithCode()">
+    <button type="button" class="btn btn-nav" style="height:46px;font-size:0.94rem;" onclick="loginWithCode()">🔓 Déverrouiller l'application</button>
 </div>
 
 <!-- Application Principale -->
 <div class="app" id="appRoot">
     <div class="header">
         <div class="header-brand">
-            <span class="brand-logo">🇩🇪</span>
-            <h1>Deutsch Vocabulaire</h1>
+            <span class="brand-logo apk-logo-white">
+                <svg width="24" height="24" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="6" y="8" width="52" height="48" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.5"/>
+                    <rect x="14" y="17" width="36" height="6" rx="2" fill="#0F172A"/>
+                    <rect x="14" y="24" width="36" height="6" rx="2" fill="#DC2626"/>
+                    <rect x="14" y="31" width="36" height="6" rx="2" fill="#F59E0B"/>
+                    <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="11" fill="#1E3A8A">DE</text>
+                </svg>
+            </span>
+            <div class="brand-titles">
+                <h1>Deutsch Vocabulaire</h1>
+                <div class="dev-credit">Développé par Ayoub Tarraf</div>
+            </div>
         </div>
         <div class="header-right">
             <span class="sync-badge" id="syncBadge">🔒 Vérifié</span>
@@ -896,19 +1067,23 @@
     <!-- ===================================================================== -->
     <div id="view-study">
         <div class="control-panel">
-            <div class="control-grid-2">
-                <div>
-                    <label class="field-label" for="studyCategorySelect">📂 Catégorie</label>
-                    <select id="studyCategorySelect" class="select-input" onchange="applyStudyFilters()">
+            <!-- Barre compacte : Mini sélecteur catégorie (non plein écran) + Recherche sur 1 seule ligne -->
+            <div class="compact-toolbar">
+                <div class="mini-cat-dropdown">
+                    <select id="studyCategorySelect" style="display:none;" onchange="applyStudyFilters()">
                         <option value="all">Toutes les catégories</option>
                     </select>
+                    <button type="button" class="mini-cat-trigger" onclick="toggleMiniCatMenu('studyCatMenu', event)">
+                        <span>📂</span>
+                        <span class="mini-cat-trigger-txt" id="studyCatBtnText">Toutes les catégories</span>
+                        <span>▾</span>
+                    </button>
+                    <div class="mini-cat-menu" id="studyCatMenu"></div>
                 </div>
-                <div>
-                    <label class="field-label" for="studySearchInput">🔍 Recherche (Allemand / Arabe)</label>
-                    <div class="search-wrap">
-                        <input type="text" id="studySearchInput" class="search-input" placeholder="Ex: Land, دولة, fahren..." oninput="applyStudyFilters()">
-                        <button type="button" class="search-clear-btn" onclick="clearStudySearch()" title="Effacer">✕</button>
-                    </div>
+
+                <div class="search-wrap">
+                    <input type="text" id="studySearchInput" class="search-input" placeholder="🔍 Rechercher DE / AR..." oninput="applyStudyFilters()">
+                    <button type="button" class="search-clear-btn" onclick="clearStudySearch()" title="Effacer">✕</button>
                 </div>
             </div>
 
@@ -939,7 +1114,7 @@
                 <span id="wordDe">...</span>
                 <button type="button" class="audio-btn" onclick="speakCurrentStudyWord()" title="Écouter en allemand">🔊</button>
             </div>
-            <div class="swipe-hint">👈 Glisse la carte à gauche ou à droite sur téléphone 👉</div>
+            <div class="swipe-hint">👈 Glisse la carte à gauche ou à droite 👉</div>
             <button type="button" class="toggle-details-btn" onclick="toggleDetailsBox()">👁️ Afficher / Masquer l'explication (إظهار الشرح)</button>
 
             <!-- Détails des mots -->
@@ -973,26 +1148,32 @@
             <button type="button" class="btn btn-nav" onclick="goNext()">Suivant ➡️</button>
         </div>
 
-        <div style="margin-top: 10px;">
-            <button type="button" class="filter-btn" style="width:100%; padding:13px; font-size:0.86rem; border-radius:12px;" onclick="toggleWordList()">📋 Afficher / Masquer la liste complète (triée par catégorie)</button>
+        <div style="margin-top: 8px;">
+            <button type="button" class="filter-btn" style="width:100%; padding:11px; font-size:0.82rem; border-radius:12px;" onclick="toggleWordList()">📋 Afficher / Masquer la liste complète (triée par catégorie)</button>
             <div class="list-container" id="wordListContainer"></div>
         </div>
     </div>
 
     <!-- ===================================================================== -->
-    <!-- VUE 2 : TEST DES CONNAISSANCES (100% ALÉATOIRE - SANS RECHERCHE)      -->
+    <!-- VUE 2 : TEST DES CONNAISSANCES (100% ALÉATOIRE - MINI SÉLECTEUR)      -->
     <!-- ===================================================================== -->
     <div id="view-test" style="display:none;">
         <div class="control-panel">
-            <div class="test-top-bar">
-                <div>
-                    <label class="field-label" for="testCategorySelect">🎯 Périmètre du Test (100 % Aléatoire)</label>
-                    <select id="testCategorySelect" class="select-input" onchange="rebuildTestPool()">
+            <div class="compact-toolbar" style="margin-bottom:0;">
+                <div class="mini-cat-dropdown" style="max-width: 62%;">
+                    <select id="testCategorySelect" style="display:none;" onchange="rebuildTestPool()">
                         <option value="all">🎲 Toutes les catégories (100 % Aléatoire)</option>
                     </select>
+                    <button type="button" class="mini-cat-trigger" onclick="toggleMiniCatMenu('testCatMenu', event)">
+                        <span>🎯</span>
+                        <span class="mini-cat-trigger-txt" id="testCatBtnText">Toutes (100 % Aléatoire)</span>
+                        <span>▾</span>
+                    </button>
+                    <div class="mini-cat-menu" id="testCatMenu"></div>
                 </div>
-                <div>
-                    <button type="button" class="btn btn-nav" style="min-height:42px; font-size:0.86rem;" onclick="rebuildTestPool()">🔀 Nouveau tirage aléatoire</button>
+
+                <div style="flex:1;">
+                    <button type="button" class="btn btn-nav" style="min-height:36px; padding:6px 10px; font-size:0.78rem; border-radius:10px;" onclick="rebuildTestPool()">🔀 Nouveau tirage</button>
                 </div>
             </div>
         </div>
@@ -1002,21 +1183,21 @@
                 <div class="badges-header">
                     <span class="badge" id="quizScoreBadge" style="background:#0284c7;">Score : 0 / 0</span>
                 </div>
-                <div style="font-size:0.86rem; color:#64748b; margin-top:4px; font-weight:600;">Choisis la bonne traduction en arabe :</div>
-                <div class="word-main" style="margin: 14px 0;">
+                <div style="font-size:0.82rem; color:#64748b; margin-top:4px; font-weight:600;">Choisis la bonne traduction en arabe :</div>
+                <div class="word-main" style="margin: 12px 0;">
                     <span id="quizWordDe">...</span>
                     <button type="button" class="audio-btn" onclick="speakQuizWord()" title="Écouter">🔊</button>
                 </div>
                 <div class="quiz-options" id="quizOptionsContainer"></div>
-                <div id="quizNextBox" style="margin-top: 16px; display: none;">
+                <div id="quizNextBox" style="margin-top: 14px; display: none;">
                     <button type="button" class="btn btn-success" onclick="nextQuizQuestion()">Question Suivante ➡️</button>
                 </div>
             </div>
 
             <div id="quizResultView" style="display: none;">
-                <span class="badge" style="background:#16a34a; font-size:0.95rem; padding:7px 16px;">🏆 Test Terminé !</span>
-                <h2 id="quizFinalTitle" style="margin:14px 0; color:#0f172a; font-size:1.35rem;">Ton Score : 0 / 0</h2>
-                <p id="quizFinalSubtitle" style="color:#475569; font-size:0.9rem; margin-bottom:18px;"></p>
+                <span class="badge" style="background:#16a34a; font-size:0.9rem; padding:6px 14px;">🏆 Test Terminé !</span>
+                <h2 id="quizFinalTitle" style="margin:12px 0; color:#0f172a; font-size:1.25rem;">Ton Score : 0 / 0</h2>
+                <p id="quizFinalSubtitle" style="color:#475569; font-size:0.86rem; margin-bottom:16px;"></p>
                 <button type="button" class="btn btn-nav" onclick="rebuildTestPool()">🔄 Recommencer le Test (100 % Aléatoire)</button>
             </div>
         </div>
@@ -1027,17 +1208,23 @@
     <!-- ===================================================================== -->
     <div id="view-listen" style="display:none;">
         <div class="control-panel">
-            <div class="control-grid-2">
-                <div>
-                    <label class="field-label" for="listenCategorySelect">📂 Catégorie à écouter</label>
-                    <select id="listenCategorySelect" class="select-input" onchange="applyListenFilters()">
+            <!-- Barre compacte : Mini sélecteur catégorie + sélecteur type grammatical sur 1 seule ligne -->
+            <div class="compact-toolbar">
+                <div class="mini-cat-dropdown">
+                    <select id="listenCategorySelect" style="display:none;" onchange="applyListenFilters()">
                         <option value="all">Toutes les catégories</option>
                     </select>
+                    <button type="button" class="mini-cat-trigger" onclick="toggleMiniCatMenu('listenCatMenu', event)">
+                        <span>📂</span>
+                        <span class="mini-cat-trigger-txt" id="listenCatBtnText">Toutes les catégories</span>
+                        <span>▾</span>
+                    </button>
+                    <div class="mini-cat-menu" id="listenCatMenu"></div>
                 </div>
-                <div>
-                    <label class="field-label" for="listenTypeSelect">🏷️ Type grammatical</label>
-                    <select id="listenTypeSelect" class="select-input" onchange="applyListenFilters()">
-                        <option value="all">Tous les types (Noms, Verbes, Adverbes / Autres)</option>
+
+                <div style="flex:1; min-width:0;">
+                    <select id="listenTypeSelect" class="select-input mini-type-select" onchange="applyListenFilters()">
+                        <option value="all">🏷️ Tous les types</option>
                         <option value="nom">Noms (der / die / das)</option>
                         <option value="verbe">Verbes (فعل)</option>
                         <option value="adjectif">Adjectifs (صفة)</option>
@@ -1050,7 +1237,7 @@
                 <label><input type="checkbox" id="chkSpeakPlural" checked> Pluriel</label>
                 <label><input type="checkbox" id="chkSpeakArabic" checked> Arabe</label>
                 <label>Vitesse :
-                    <select id="listenSpeedSelect" style="padding:2px 6px; border-radius:6px; border:1px solid #cbd5e1; font-weight:bold; font-size:14px;">
+                    <select id="listenSpeedSelect" style="padding:2px 5px; border-radius:6px; border:1px solid #cbd5e1; font-weight:bold; font-size:0.76rem;">
                         <option value="0.85">0.85x</option>
                         <option value="1.0" selected>1.0x</option>
                         <option value="1.15">1.15x</option>
@@ -1078,9 +1265,9 @@
             </div>
 
             <div class="listen-preview-box">
-                <div style="font-size:clamp(1.5rem, 6vw, 2rem); font-weight:800; color:#0f172a; overflow-wrap:break-word;" id="listenWordDe">-</div>
-                <div style="font-size:1rem; font-weight:700; color:#2563eb; margin-top:6px;" id="listenWordPl">-</div>
-                <div style="font-size:1.3rem; font-weight:800; color:#15803d; margin-top:10px; direction:rtl;" id="listenWordAr">-</div>
+                <div class="listen-de-text" id="listenWordDe">-</div>
+                <div class="listen-pl-text" id="listenWordPl">-</div>
+                <div class="listen-ar-text" id="listenWordAr">-</div>
             </div>
 
             <div class="nav-grid" style="margin-bottom:0;">
@@ -1097,7 +1284,7 @@
     <div id="view-admin" style="display:none;">
         <div class="admin-section-box">
             <h4>🔐 1. Accès Utilisateurs (1 Mot de passe = 1 Seul Appareil autorisé)</h4>
-            <p style="font-size:0.83rem;color:#475569;margin-top:0;margin-bottom:12px;line-height:1.45;">
+            <p style="font-size:0.82rem;color:#475569;margin-top:0;margin-bottom:12px;line-height:1.45;">
                 Crée un accès personnel avec un mot de passe. Lors de la première connexion, ce compte est verrouillé définitivement sur <b>cet unique appareil</b> (téléphone ou PC) : il ne pourra plus être utilisé sur un autre appareil.
             </p>
             <div class="admin-inputs-grid">
@@ -1369,6 +1556,7 @@ function syncCategoriesFromData() {
         listenSel.appendChild(opt);
     }
     listenSel.value = (prevListenVal === 'all' || dynamicCategories.includes(prevListenVal)) ? prevListenVal : 'all';
+    refreshAllMiniCategoryDropdowns();
 }
 
 function getWordTypeMeta(item) {
@@ -1523,7 +1711,9 @@ function renderStudyCard() {
     const item = studyFilteredList[studyIndex];
     const meta = getWordTypeMeta(item);
 
-    document.getElementById('wordDe').textContent = item.de;
+    const wordDeEl = document.getElementById('wordDe');
+    wordDeEl.textContent = item.de;
+    applyAdaptivePhraseSize(wordDeEl, item.de);
     document.getElementById('wordAr').textContent = item.ar;
     document.getElementById('wordTypeDetail').textContent = meta.shortLabel;
     document.getElementById('wordPl').textContent = item.pl;
@@ -1676,7 +1866,9 @@ function renderTestQuestion() {
 
     document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (Question ${testIndex + 1}/${testPool.length})`;
     document.getElementById('quizCard').style.borderTopColor = meta.color;
-    document.getElementById('quizWordDe').textContent = currentWord.de;
+    const quizDeEl = document.getElementById('quizWordDe');
+    quizDeEl.textContent = currentWord.de;
+    applyAdaptivePhraseSize(quizDeEl, currentWord.de);
     document.getElementById('quizNextBox').style.display = 'none';
 
     const wrongPool = shuffleArray(vocabulary.filter(w => w.ar !== currentWord.ar)).slice(0, 3);
@@ -1771,7 +1963,9 @@ function renderListenCard() {
     const item = listenFilteredList[listenIndex];
     const meta = getWordTypeMeta(item);
 
-    document.getElementById('listenWordDe').textContent = item.de;
+    const listenDeEl = document.getElementById('listenWordDe');
+    listenDeEl.textContent = item.de;
+    applyAdaptivePhraseSize(listenDeEl, item.de);
     document.getElementById('listenWordPl').textContent = `Pluriel / Forme : ${item.pl}`;
     document.getElementById('listenWordAr').textContent = item.ar;
 
@@ -2437,6 +2631,76 @@ function clearStudySearch() {
     attachHorizontalSwipe(document.getElementById('mainCard'), goNext, goPrev);
     attachHorizontalSwipe(document.getElementById('listenCard'), listenNext, listenPrev);
 })();
+
+// ============================================================================
+// 12. SÉLECTEUR MINI DE CATÉGORIES (POPOVER COMPACT NON PLEIN ÉCRAN) & TAILLE PHRASES LONGUES
+// ============================================================================
+function applyAdaptivePhraseSize(el, text) {
+    if (!el) return;
+    el.classList.remove('phrase-long', 'phrase-xlong');
+    const len = String(text || '').trim().length;
+    if (len > 42) {
+        el.classList.add('phrase-xlong');
+    } else if (len > 22) {
+        el.classList.add('phrase-long');
+    }
+}
+
+function toggleMiniCatMenu(menuId, event) {
+    if (event) event.stopPropagation();
+    const targetMenu = document.getElementById(menuId);
+    if (!targetMenu) return;
+    const isCurrentlyOpen = targetMenu.classList.contains('open');
+    closeAllMiniCatMenus();
+    if (!isCurrentlyOpen) {
+        targetMenu.classList.add('open');
+    }
+}
+
+function closeAllMiniCatMenus() {
+    document.querySelectorAll('.mini-cat-menu.open').forEach(m => m.classList.remove('open'));
+}
+
+document.addEventListener('click', (e) => {
+    if (!e.target.closest('.mini-cat-dropdown')) {
+        closeAllMiniCatMenus();
+    }
+});
+
+function buildSingleMiniCatMenu(selectId, btnLabelId, menuId, shortAllLabel) {
+    const sel = document.getElementById(selectId);
+    const lbl = document.getElementById(btnLabelId);
+    const menu = document.getElementById(menuId);
+    if (!sel || !lbl || !menu) return;
+
+    const currentVal = sel.value;
+    const selectedOpt = Array.from(sel.options).find(o => o.value === currentVal) || sel.options[0];
+    if (selectedOpt) {
+        lbl.textContent = currentVal === 'all' ? shortAllLabel : currentVal;
+    }
+
+    menu.replaceChildren();
+    Array.from(sel.options).forEach(opt => {
+        const itemBtn = document.createElement('button');
+        itemBtn.type = 'button';
+        itemBtn.className = 'mini-cat-option' + (opt.value === currentVal ? ' selected' : '');
+        itemBtn.textContent = opt.textContent;
+        itemBtn.onclick = (e) => {
+            e.stopPropagation();
+            sel.value = opt.value;
+            closeAllMiniCatMenus();
+            sel.dispatchEvent(new Event('change'));
+            refreshAllMiniCategoryDropdowns();
+        };
+        menu.appendChild(itemBtn);
+    });
+}
+
+function refreshAllMiniCategoryDropdowns() {
+    buildSingleMiniCatMenu('studyCategorySelect', 'studyCatBtnText', 'studyCatMenu', 'Toutes les catégories');
+    buildSingleMiniCatMenu('testCategorySelect', 'testCatBtnText', 'testCatMenu', 'Toutes (100 % Aléatoire)');
+    buildSingleMiniCatMenu('listenCategorySelect', 'listenCatBtnText', 'listenCatMenu', 'Toutes les catégories');
+}
 </script>
 </body>
 </html>
