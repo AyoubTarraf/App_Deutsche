@@ -2,7 +2,10 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="referrer" content="no-referrer">
     <title>Deutsch Lernen - Étude, Test & Écoute</title>
     <style>
@@ -18,64 +21,105 @@
             --border: #e2e8f0;
             --text: #0f172a;
             --muted: #64748b;
+            --safe-top: env(safe-area-inset-top, 0px);
+            --safe-bottom: env(safe-area-inset-bottom, 0px);
         }
+
         * {
             box-sizing: border-box;
-            font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
             -webkit-tap-highlight-color: transparent;
             user-select: none;
             -webkit-user-select: none;
         }
+
         input, textarea, select {
             user-select: text;
             -webkit-user-select: text;
         }
-        body {
-            background: linear-gradient(135deg, #e2e8f0 0%, #f8fafc 100%);
-            min-height: 100vh;
+
+        html, body {
             margin: 0;
-            padding: 14px;
+            padding: 0;
+            width: 100%;
+            min-height: 100dvh;
+            background: #eef2f6;
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        body {
             display: flex;
             justify-content: center;
             align-items: flex-start;
-            color: var(--text);
+            padding: 16px;
         }
+
         .app {
             width: 100%;
             max-width: 720px;
             background: var(--card-bg);
-            border-radius: 22px;
+            border-radius: 24px;
             padding: 20px;
-            box-shadow: 0 12px 40px rgba(15, 23, 42, 0.09);
+            box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
             display: none;
             border: 1px solid rgba(226, 232, 240, 0.9);
         }
         .app.unlocked { display: block; }
 
-        /* Écran de verrouillage privé (Device Lock) */
+        /* ==================================================================
+           ÉCRAN DE VERROUILLAGE PRIVÉ (DEVICE LOCK) - MOBILE FIRST
+           ================================================================== */
         .auth-screen {
             width: 100%;
-            max-width: 430px;
-            background: white;
-            border-radius: 22px;
-            padding: 32px 24px;
-            box-shadow: 0 15px 45px rgba(15, 23, 42, 0.14);
+            max-width: 420px;
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 32px 22px;
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.14);
             text-align: center;
-            margin-top: 40px;
-            border-top: 8px solid #1e293b;
+            margin: auto;
+            border-top: 7px solid #1e3a8a;
         }
-        .auth-screen h2 { margin: 0 0 10px 0; color: #0f172a; font-size: 1.4rem; }
-        .auth-screen p { font-size: 0.9rem; color: #64748b; margin-bottom: 16px; line-height: 1.5; }
-        .device-pill {
-            display: inline-block;
-            background: #f1f5f9;
-            color: #475569;
-            font-size: 0.76rem;
-            font-weight: bold;
-            padding: 6px 12px;
-            border-radius: 12px;
+        .auth-icon-circle {
+            width: 64px;
+            height: 64px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: #ffffff;
+            font-size: 1.8rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
             margin-bottom: 14px;
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+        }
+        .auth-screen h2 {
+            margin: 0 0 8px 0;
+            color: #0f172a;
+            font-size: 1.35rem;
+            font-weight: 800;
+        }
+        .auth-screen p {
+            font-size: 0.88rem;
+            color: #475569;
+            margin: 0 0 16px 0;
+            line-height: 1.5;
+        }
+        .device-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: #f1f5f9;
+            color: #334155;
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 7px 12px;
+            border-radius: 12px;
+            margin-bottom: 16px;
             border: 1px solid #cbd5e1;
+            max-width: 100%;
         }
         .auth-error {
             display: none;
@@ -83,9 +127,9 @@
             color: #991b1b;
             border: 1px solid #f87171;
             padding: 10px 12px;
-            border-radius: 10px;
-            font-size: 0.85rem;
-            font-weight: bold;
+            border-radius: 12px;
+            font-size: 0.84rem;
+            font-weight: 700;
             margin-bottom: 14px;
             line-height: 1.4;
         }
@@ -93,48 +137,86 @@
         button * { pointer-events: none; }
         button { cursor: pointer; touch-action: manipulation; }
 
-        /* En-tête Pro */
+        /* ==================================================================
+           EN-TÊTE APP NATIVE (STICKY TOP BAR)
+           ================================================================== */
         .header {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
             margin-bottom: 14px;
-            border-bottom: 2px solid #f1f5f9;
             padding-bottom: 12px;
-            flex-wrap: wrap;
+            border-bottom: 1.5px solid #f1f5f9;
         }
-        .header-brand { display: flex; align-items: center; gap: 10px; }
-        .header h1 { font-size: 1.25rem; margin: 0; color: #0f172a; letter-spacing: -0.02em; }
-        .header-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            min-width: 0;
+        }
+        .brand-logo {
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #0f172a, #1e3a8a);
+            color: #fff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.05rem;
+            flex-shrink: 0;
+        }
+        .header h1 {
+            font-size: 1.12rem;
+            font-weight: 800;
+            margin: 0;
+            color: #0f172a;
+            letter-spacing: -0.02em;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-shrink: 0;
+        }
         .sync-badge {
-            font-size: 0.78rem;
+            font-size: 0.72rem;
             font-weight: 700;
-            padding: 5px 11px;
+            padding: 5px 10px;
             border-radius: 20px;
             background: #dcfce7;
             color: #15803d;
             border: 1px solid #bbf7d0;
+            white-space: nowrap;
         }
         .logout-btn {
-            background: #f1f5f9;
+            background: #f8fafc;
             color: #334155;
             border: 1px solid #cbd5e1;
-            padding: 6px 11px;
+            padding: 6px 10px;
             border-radius: 10px;
-            font-weight: bold;
-            font-size: 0.82rem;
+            font-weight: 700;
+            font-size: 0.78rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
             transition: all 0.15s;
         }
-        .logout-btn:hover { background: #fee2e2; color: #dc2626; border-color: #fca5a5; }
+        .logout-btn:active { background: #fee2e2; color: #dc2626; border-color: #fca5a5; }
 
-        /* Barre d'onglets principale */
+        /* ==================================================================
+           BARRE DE NAVIGATION (ONGLETS DESKTOP -> BOTTOM TAB BAR SUR TÉLÉPHONE)
+           ================================================================== */
         .main-nav {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 8px;
+            gap: 6px;
             background: #f1f5f9;
-            padding: 6px;
+            padding: 5px;
             border-radius: 14px;
             margin-bottom: 16px;
             border: 1px solid #e2e8f0;
@@ -145,60 +227,60 @@
         .nav-tab {
             border: none;
             background: transparent;
-            color: #475569;
-            padding: 11px 8px;
+            color: #64748b;
+            padding: 10px 6px;
             border-radius: 10px;
             font-weight: 700;
-            font-size: 0.86rem;
-            transition: all 0.2s;
+            font-size: 0.84rem;
+            transition: all 0.18s;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 5px;
+            gap: 6px;
             text-align: center;
         }
-        .nav-tab:hover { color: #0f172a; background: rgba(255,255,255,0.6); }
+        .nav-tab .tab-ico { font-size: 1.05rem; line-height: 1; }
+        .nav-tab .tab-lbl { line-height: 1.15; }
         .nav-tab.active {
             background: #ffffff;
             color: #1e3a8a;
-            box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
         }
         .nav-tab.active.listen-tab { color: #6d28d9; }
         .nav-tab.active.test-tab { color: #0369a1; }
 
-        /* Blocs de contrôles et filtres Pro */
+        /* ==================================================================
+           PANNEAU DE CONTRÔLE COMPACT & CHAMPS ANTI-ZOOM iOS (16px)
+           ================================================================== */
         .control-panel {
             background: #f8fafc;
             border: 1px solid #e2e8f0;
-            border-radius: 14px;
-            padding: 14px;
-            margin-bottom: 16px;
+            border-radius: 16px;
+            padding: 12px;
+            margin-bottom: 12px;
         }
         .control-grid-2 {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 10px;
+            gap: 8px;
             margin-bottom: 10px;
-        }
-        @media (max-width: 560px) {
-            .control-grid-2 { grid-template-columns: 1fr; }
-            .main-nav.has-admin { grid-template-columns: repeat(2, 1fr); }
         }
         .field-label {
             display: block;
-            font-size: 0.76rem;
-            font-weight: 700;
-            color: #475569;
-            margin-bottom: 5px;
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: #64748b;
+            margin-bottom: 4px;
             text-transform: uppercase;
-            letter-spacing: 0.03em;
+            letter-spacing: 0.04em;
         }
         .select-input, .search-input, .form-input {
             width: 100%;
-            padding: 10px 13px;
+            height: 42px;
+            padding: 8px 12px;
             border: 1.5px solid #cbd5e1;
-            border-radius: 10px;
-            font-size: 0.94rem;
+            border-radius: 11px;
+            font-size: 16px; /* Empêche le zoom automatique sur iPhone/Safari */
             background: #ffffff;
             color: #0f172a;
             outline: none;
@@ -209,213 +291,294 @@
             box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
         }
 
+        .search-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        .search-wrap .search-input {
+            padding-right: 34px;
+        }
+        .search-clear-btn {
+            position: absolute;
+            right: 8px;
+            width: 24px;
+            height: 24px;
+            border: none;
+            border-radius: 50%;
+            background: #e2e8f0;
+            color: #475569;
+            font-size: 0.75rem;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Filtres horizontaux fluides sans barre de défilement moche */
         .filters {
             display: flex;
             gap: 6px;
             overflow-x: auto;
-            padding-top: 4px;
-            padding-bottom: 2px;
+            padding: 2px 0;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
         }
+        .filters::-webkit-scrollbar { display: none; }
         .filter-btn {
-            padding: 6px 11px;
-            border: 1px solid #cbd5e1;
-            border-radius: 8px;
+            padding: 7px 12px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 20px;
             background: #ffffff;
             color: #334155;
             font-weight: 700;
             white-space: nowrap;
             font-size: 0.78rem;
             transition: all 0.15s;
+            flex-shrink: 0;
         }
         .filter-btn.active {
             background: #0f172a;
             color: #ffffff;
             border-color: #0f172a;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
         }
 
+        /* Barre de progression & compteur */
         .status-strip {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            font-size: 0.84rem;
+            font-size: 0.8rem;
             font-weight: 700;
             color: #475569;
-            margin-bottom: 12px;
-            padding: 0 4px;
-            flex-wrap: wrap;
+            margin-bottom: 8px;
+            padding: 0 2px;
             gap: 6px;
         }
+        .progress-track {
+            width: 100%;
+            height: 5px;
+            background: #e2e8f0;
+            border-radius: 99px;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #2563eb, #0284c7);
+            border-radius: 99px;
+            transition: width 0.25s ease;
+        }
 
-        /* Carte Principale */
+        /* ==================================================================
+           CARTE D'ÉTUDE PRINCIPALE (SWIPEABLE & LISIBLE SUR MOBILE)
+           ================================================================== */
         .card {
-            border-radius: 18px;
-            padding: 22px 20px;
+            border-radius: 20px;
+            padding: 20px 16px;
             text-align: center;
             background: #ffffff;
             border: 1.5px solid #e2e8f0;
-            border-top: 9px solid var(--der);
-            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
-            margin-bottom: 16px;
+            border-top: 8px solid var(--der);
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+            margin-bottom: 14px;
+            position: relative;
         }
         .badges-header {
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 7px;
+            gap: 6px;
             flex-wrap: wrap;
             margin-bottom: 10px;
         }
         .badge {
             display: inline-block;
-            padding: 4px 12px;
+            padding: 4px 11px;
             border-radius: 20px;
             color: white;
             font-weight: 700;
-            font-size: 0.78rem;
+            font-size: 0.75rem;
             direction: ltr;
         }
-        /* Mini badge catégorie en haut du mot */
         .mini-cat-badge {
             display: inline-block;
-            padding: 3px 10px;
-            border-radius: 14px;
+            padding: 4px 10px;
+            border-radius: 20px;
             background: #eff6ff;
             color: #1d4ed8;
             border: 1px solid #bfdbfe;
             font-weight: 700;
             font-size: 0.72rem;
-            letter-spacing: 0.01em;
         }
         .word-main {
-            font-size: 2.05rem;
+            font-size: clamp(1.55rem, 6.2vw, 2.15rem);
             font-weight: 800;
             color: #0f172a;
-            margin: 10px 0;
+            margin: 12px 0;
             display: flex;
             align-items: center;
             justify-content: center;
             gap: 12px;
             flex-wrap: wrap;
+            line-height: 1.25;
+            overflow-wrap: break-word;
+            word-break: break-word;
         }
         .audio-btn {
-            background: #eff6ff;
-            border: 2px solid #bfdbfe;
+            background: linear-gradient(135deg, #eff6ff, #dbeafe);
+            border: 2px solid #93c5fd;
             border-radius: 50%;
-            width: 44px;
-            height: 44px;
-            font-size: 1.2rem;
+            width: 48px;
+            height: 48px;
+            font-size: 1.25rem;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            transition: transform 0.15s, background 0.15s;
+            flex-shrink: 0;
+            box-shadow: 0 3px 10px rgba(37, 99, 235, 0.15);
+            transition: transform 0.12s;
         }
-        .audio-btn:hover { background: #dbeafe; transform: scale(1.06); }
+        .audio-btn:active { transform: scale(0.92); }
+
+        .swipe-hint {
+            font-size: 0.72rem;
+            color: #94a3b8;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
 
         .toggle-details-btn {
             background: #f8fafc;
-            color: #334155;
+            color: #1e293b;
             border: 1.5px dashed #94a3b8;
             width: 100%;
             padding: 12px;
             border-radius: 12px;
             font-weight: 700;
-            font-size: 0.94rem;
-            margin-top: 10px;
+            font-size: 0.9rem;
+            margin-top: 6px;
             display: block;
         }
+        .toggle-details-btn:active { background: #f1f5f9; }
+
         .details-box {
             display: none;
-            margin-top: 16px;
+            margin-top: 14px;
             background: #f8fafc;
-            padding: 14px 16px;
-            border-radius: 12px;
+            padding: 12px 14px;
+            border-radius: 14px;
             border: 1px solid #e2e8f0;
         }
         .details-box.show { display: block; }
         .detail-item {
             padding: 9px 0;
             border-bottom: 1px solid #e2e8f0;
-            font-size: 1.02rem;
+            font-size: 0.98rem;
             display: flex;
             justify-content: space-between;
             align-items: center;
             direction: rtl;
             gap: 10px;
+            text-align: right;
         }
         .detail-item:last-child { border-bottom: none; }
-        .detail-label { font-weight: 700; color: #475569; font-size: 0.92rem; }
-        .detail-val { font-weight: 700; color: #0f172a; }
-        .de-text { direction: ltr; font-weight: 700; color: #2563eb; }
+        .detail-label {
+            font-weight: 700;
+            color: #64748b;
+            font-size: 0.85rem;
+            white-space: nowrap;
+        }
+        .detail-val {
+            font-weight: 800;
+            color: #0f172a;
+            word-break: break-word;
+        }
+        .de-text {
+            direction: ltr;
+            font-weight: 700;
+            color: #2563eb;
+            text-align: left;
+        }
 
+        /* Boutons de navigation larges adaptés au pouce */
         .nav-grid {
             display: grid;
             grid-template-columns: 1fr 1fr 1fr;
-            gap: 10px;
-            margin-bottom: 14px;
+            gap: 8px;
+            margin-bottom: 12px;
         }
         .btn {
-            padding: 13px 10px;
+            min-height: 46px;
+            padding: 11px 8px;
             border: none;
-            border-radius: 12px;
-            font-size: 0.92rem;
-            font-weight: 700;
+            border-radius: 13px;
+            font-size: 0.88rem;
+            font-weight: 800;
             color: white;
             width: 100%;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 6px;
-            transition: opacity 0.15s, transform 0.1s;
+            gap: 5px;
+            transition: transform 0.1s, opacity 0.15s;
+            box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
         }
-        .btn:active { transform: scale(0.98); }
+        .btn:active { transform: scale(0.96); }
         .btn-nav { background: #2563eb; }
-        .btn-rand { background: #64748b; }
+        .btn-rand { background: #475569; }
         .btn-success { background: #16a34a; }
         .btn-danger { background: #dc2626; }
         .btn-purple { background: #7c3aed; }
 
-        /* Interface Test des connaissances */
+        /* ==================================================================
+           VUE 2 : TEST DES CONNAISSANCES
+           ================================================================== */
         .test-top-bar {
             display: flex;
-            gap: 10px;
-            align-items: flex-end;
-            flex-wrap: wrap;
+            flex-direction: column;
+            gap: 8px;
         }
-        .test-top-bar > div { flex: 1; min-width: 210px; }
         .quiz-options {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 10px;
-            margin-top: 16px;
+            gap: 9px;
+            margin-top: 14px;
             direction: rtl;
         }
         .quiz-option-btn {
+            min-height: 50px;
             background: #f8fafc;
             border: 2px solid #cbd5e1;
             color: #0f172a;
-            padding: 13px 16px;
-            border-radius: 12px;
-            font-size: 1.04rem;
+            padding: 12px 15px;
+            border-radius: 13px;
+            font-size: 1.02rem;
             font-weight: 700;
             text-align: right;
+            line-height: 1.35;
             transition: all 0.15s;
         }
-        .quiz-option-btn:hover:not(:disabled) { border-color: #0284c7; background: #f0f9ff; }
+        .quiz-option-btn:active:not(:disabled) { transform: scale(0.98); border-color: #0284c7; }
         .quiz-option-btn.correct { background: #dcfce7 !important; border-color: #16a34a !important; color: #15803d !important; }
         .quiz-option-btn.wrong { background: #fee2e2 !important; border-color: #dc2626 !important; color: #dc2626 !important; }
 
-        /* Interface Écoute Continue */
+        /* ==================================================================
+           VUE 3 : LECTEUR AUDIO CONTINUE (STYLE SPOTIFY / PODCAST)
+           ================================================================== */
         .listen-steps {
             display: flex;
             justify-content: center;
-            gap: 8px;
-            margin: 14px 0;
+            gap: 6px;
+            margin: 12px 0;
             flex-wrap: wrap;
         }
         .step-chip {
-            padding: 6px 12px;
+            padding: 5px 10px;
             border-radius: 20px;
-            font-size: 0.8rem;
+            font-size: 0.74rem;
             font-weight: 700;
             background: #f1f5f9;
             color: #64748b;
@@ -429,30 +592,41 @@
             transform: scale(1.04);
         }
         .listen-preview-box {
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 14px;
-            padding: 16px;
-            margin: 14px 0;
+            background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+            border: 1.5px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 18px 14px;
+            margin: 12px 0;
         }
         .listen-options-row {
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 14px;
+            gap: 10px;
             flex-wrap: wrap;
-            margin-top: 10px;
-            font-size: 0.85rem;
-            font-weight: 600;
+            margin-top: 8px;
+            font-size: 0.8rem;
+            font-weight: 700;
             color: #334155;
         }
-        .listen-options-row label { display: flex; align-items: center; gap: 5px; cursor: pointer; }
+        .listen-options-row label {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: #ffffff;
+            padding: 6px 10px;
+            border-radius: 10px;
+            border: 1px solid #cbd5e1;
+            cursor: pointer;
+        }
         .playing-pulse { animation: pulse 1.5s infinite; }
-        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.82; } }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.84; } }
 
-        /* Liste complète triée par catégorie */
+        /* ==================================================================
+           LISTE COMPLÈTE TRIÉE PAR CATÉGORIE
+           ================================================================== */
         .list-container {
-            max-height: 380px;
+            max-height: 400px;
             overflow-y: auto;
             margin-top: 10px;
             border: 1.5px solid #cbd5e1;
@@ -468,103 +642,204 @@
             z-index: 2;
             background: #1e3a8a;
             color: #ffffff;
-            padding: 9px 14px;
-            font-size: 0.84rem;
-            font-weight: 700;
+            padding: 9px 12px;
+            font-size: 0.8rem;
+            font-weight: 800;
             display: flex;
             justify-content: space-between;
             align-items: center;
             border-bottom: 1px solid #1e40af;
         }
         .list-cat-count {
-            background: rgba(255, 255, 255, 0.2);
-            padding: 2px 9px;
+            background: rgba(255, 255, 255, 0.22);
+            padding: 2px 8px;
             border-radius: 12px;
-            font-size: 0.75rem;
+            font-size: 0.72rem;
         }
         .list-item {
-            padding: 10px 14px;
+            padding: 11px 12px;
             border-bottom: 1px solid #f1f5f9;
             display: flex;
             justify-content: space-between;
             align-items: center;
             cursor: pointer;
-            font-size: 0.92rem;
+            font-size: 0.88rem;
             gap: 8px;
-            transition: background 0.12s;
         }
-        .list-item:hover { background: #eff6ff; }
+        .list-item:active { background: #eff6ff; }
         .list-pill {
-            font-size: 0.7rem;
-            padding: 2px 8px;
+            font-size: 0.68rem;
+            padding: 2px 7px;
             border-radius: 10px;
             color: white;
             font-weight: 700;
             white-space: nowrap;
         }
 
-        /* Panneau Admin (Accès Utilisateurs uniquement) */
+        /* ==================================================================
+           PANNEAU ADMIN (ACCÈS UTILISATEURS)
+           ================================================================== */
         .admin-section-box {
             background: #f8fafc;
             border: 1.5px solid #cbd5e1;
-            border-radius: 14px;
-            padding: 18px;
+            border-radius: 16px;
+            padding: 14px;
         }
         .admin-section-box h4 {
-            margin: 0 0 10px 0;
+            margin: 0 0 8px 0;
             color: #0f172a;
-            font-size: 1.02rem;
+            font-size: 0.98rem;
             border-bottom: 1px solid #e2e8f0;
             padding-bottom: 8px;
         }
+        .admin-inputs-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
         .user-row {
             display: flex;
-            justify-content: space-between;
-            align-items: center;
+            flex-direction: column;
+            align-items: stretch;
             padding: 12px;
             border: 1px solid #cbd5e1;
             border-radius: 12px;
             margin-bottom: 8px;
             background: #ffffff;
-            flex-wrap: wrap;
             gap: 8px;
         }
-        .user-meta { text-align: left; font-size: 0.86rem; }
+        .user-meta { text-align: left; font-size: 0.85rem; }
         .user-lock-badge {
             display: inline-block;
-            padding: 3px 8px;
+            padding: 4px 8px;
             border-radius: 8px;
-            font-size: 0.74rem;
+            font-size: 0.73rem;
             font-weight: 700;
-            margin-top: 4px;
+            margin-top: 5px;
         }
         .user-lock-badge.locked { background: #dbeafe; color: #1e40af; }
         .user-lock-badge.free { background: #dcfce7; color: #166534; }
         .small-btn {
-            padding: 6px 10px;
+            flex: 1;
+            padding: 8px 10px;
             border: none;
-            border-radius: 7px;
+            border-radius: 8px;
             font-size: 0.78rem;
             font-weight: 700;
             color: white;
+            text-align: center;
         }
 
         .toast {
             position: fixed;
-            bottom: 20px;
+            bottom: 82px;
             left: 50%;
             transform: translateX(-50%);
             background: #0f172a;
             color: white;
-            padding: 12px 20px;
+            padding: 11px 18px;
             border-radius: 12px;
             font-weight: 700;
-            font-size: 0.88rem;
+            font-size: 0.85rem;
             display: none;
             z-index: 10000;
             text-align: center;
-            max-width: 92%;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            max-width: 90%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.28);
+        }
+
+        /* ==================================================================
+           LAYOUT MOBILE NATIVE APP (TÉLÉPHONE <= 680px)
+           ================================================================== */
+        @media (max-width: 680px) {
+            body {
+                padding: 0;
+                background: #f8fafc;
+            }
+            .auth-screen {
+                margin: 24px 14px;
+                padding: 28px 18px;
+                border-radius: 22px;
+            }
+            .app {
+                max-width: 100%;
+                min-height: 100dvh;
+                border-radius: 0;
+                border: none;
+                box-shadow: none;
+                padding: 0 12px calc(84px + var(--safe-bottom)) 12px;
+                background: #f8fafc;
+            }
+            /* Barre supérieure fixe façon iOS / Android */
+            .header {
+                position: sticky;
+                top: 0;
+                z-index: 90;
+                margin: 0 -12px 12px -12px;
+                padding: calc(10px + var(--safe-top)) 14px 10px 14px;
+                background: rgba(255, 255, 255, 0.94);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                border-bottom: 1px solid #e2e8f0;
+            }
+            .header h1 { font-size: 1.05rem; }
+            .sync-badge { font-size: 0.7rem; padding: 4px 8px; }
+
+            /* Barre de navigation fixée en bas de l'écran du téléphone */
+            .main-nav {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 200;
+                margin: 0;
+                border-radius: 0;
+                border: none;
+                border-top: 1px solid #cbd5e1;
+                background: rgba(255, 255, 255, 0.97);
+                backdrop-filter: blur(14px);
+                -webkit-backdrop-filter: blur(14px);
+                padding: 6px 6px calc(6px + var(--safe-bottom)) 6px;
+                box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.08);
+            }
+            .main-nav.has-admin {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            .nav-tab {
+                flex-direction: column;
+                gap: 3px;
+                padding: 6px 2px;
+                font-size: 0.72rem;
+                border-radius: 10px;
+            }
+            .nav-tab .tab-ico { font-size: 1.25rem; }
+            .nav-tab.active {
+                background: #eff6ff;
+                box-shadow: none;
+            }
+            .nav-tab.active.listen-tab { background: #f3e8ff; }
+            .nav-tab.active.test-tab { background: #e0f2fe; }
+
+            .control-grid-2, .admin-inputs-grid {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+            .control-panel {
+                padding: 10px;
+                border-radius: 14px;
+                background: #ffffff;
+                box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+            }
+            .card {
+                padding: 18px 14px;
+                border-radius: 18px;
+            }
+            .btn {
+                min-height: 48px;
+                font-size: 0.86rem;
+                border-radius: 14px;
+            }
         }
     </style>
 </head>
@@ -574,33 +849,47 @@
 
 <!-- Écran de connexion obligatoire avec verrouillage par appareil -->
 <div class="auth-screen" id="authScreen">
-    <h2>🔒 Accès Privé & Protégé</h2>
+    <div class="auth-icon-circle">🇩🇪</div>
+    <h2>Accès Privé & Protégé</h2>
     <p>Saisis ton mot de passe personnel.<br><b>Sécurité :</b> chaque mot de passe invité se connecte <b>une seule fois sur un seul appareil</b> et y reste verrouillé automatiquement.</p>
     <div class="device-pill" id="devicePreviewPill">📱 Appareil détecté : vérification...</div>
     <div class="auth-error" id="authErrorBox"></div>
-    <input type="password" id="accessCodeInput" class="form-input" placeholder="Mot de passe d'accès..." style="text-align:center;font-weight:bold;margin-bottom:14px;" onkeydown="if(event.key==='Enter') loginWithCode()">
-    <button type="button" class="btn btn-nav" onclick="loginWithCode()">Déverrouiller l'application</button>
+    <input type="password" id="accessCodeInput" class="form-input" placeholder="Mot de passe d'accès..." style="text-align:center;font-weight:bold;margin-bottom:14px;height:48px;" onkeydown="if(event.key==='Enter') loginWithCode()">
+    <button type="button" class="btn btn-nav" style="height:48px;font-size:0.96rem;" onclick="loginWithCode()">🔓 Déverrouiller l'application</button>
 </div>
 
 <!-- Application Principale -->
 <div class="app" id="appRoot">
     <div class="header">
         <div class="header-brand">
-            <h1>🇩🇪 Deutsch Vocabulaire</h1>
+            <span class="brand-logo">🇩🇪</span>
+            <h1>Deutsch Vocabulaire</h1>
         </div>
         <div class="header-right">
-            <span class="sync-badge" id="syncBadge">🔒 Session Verrouillée</span>
+            <span class="sync-badge" id="syncBadge">🔒 Vérifié</span>
             <button type="button" class="logout-btn" onclick="logoutApp()" title="Déconnexion">🚪 Quitter</button>
         </div>
     </div>
 
-    <!-- Barre d'onglets principale -->
-    <div class="main-nav" id="mainNavBar">
-        <button type="button" class="nav-tab active" id="tab-study" onclick="switchView('study')">📖 Étude</button>
-        <button type="button" class="nav-tab test-tab" id="tab-test" onclick="switchView('test')">🎮 Test des connaissances</button>
-        <button type="button" class="nav-tab listen-tab" id="tab-listen" onclick="switchView('listen')">🎧 Écoute</button>
-        <button type="button" class="nav-tab" id="tab-admin" style="display:none;" onclick="switchView('admin')">🛠️ Admin</button>
-    </div>
+    <!-- Barre d'onglets (En haut sur PC, Fixée en bas sur Téléphone) -->
+    <nav class="main-nav" id="mainNavBar">
+        <button type="button" class="nav-tab active" id="tab-study" onclick="switchView('study')">
+            <span class="tab-ico">📖</span>
+            <span class="tab-lbl">Étude</span>
+        </button>
+        <button type="button" class="nav-tab test-tab" id="tab-test" onclick="switchView('test')">
+            <span class="tab-ico">🎮</span>
+            <span class="tab-lbl">Test des connaissances</span>
+        </button>
+        <button type="button" class="nav-tab listen-tab" id="tab-listen" onclick="switchView('listen')">
+            <span class="tab-ico">🎧</span>
+            <span class="tab-lbl">Écoute</span>
+        </button>
+        <button type="button" class="nav-tab" id="tab-admin" style="display:none;" onclick="switchView('admin')">
+            <span class="tab-ico">🛠️</span>
+            <span class="tab-lbl">Admin</span>
+        </button>
+    </nav>
 
     <!-- ===================================================================== -->
     <!-- VUE 1 : ÉTUDE                                                         -->
@@ -616,11 +905,13 @@
                 </div>
                 <div>
                     <label class="field-label" for="studySearchInput">🔍 Recherche (Allemand / Arabe)</label>
-                    <input type="text" id="studySearchInput" class="search-input" placeholder="Ex: Land, دولة, fahren..." oninput="applyStudyFilters()">
+                    <div class="search-wrap">
+                        <input type="text" id="studySearchInput" class="search-input" placeholder="Ex: Land, دولة, fahren..." oninput="applyStudyFilters()">
+                        <button type="button" class="search-clear-btn" onclick="clearStudySearch()" title="Effacer">✕</button>
+                    </div>
                 </div>
             </div>
 
-            <label class="field-label">🏷️ Filtrer par type grammatical</label>
             <div class="filters">
                 <button type="button" class="filter-btn active" id="sf-all" onclick="setStudyTypeFilter('all')">Tous</button>
                 <button type="button" class="filter-btn" id="sf-der" onclick="setStudyTypeFilter('der')" style="color:#2563eb">🔵 der</button>
@@ -636,6 +927,7 @@
             <span id="studyCounterText">Mot : 0 / 0</span>
             <span id="studyActiveCatLabel">Toutes les catégories</span>
         </div>
+        <div class="progress-track"><div class="progress-fill" id="studyProgressFill"></div></div>
 
         <div class="card" id="mainCard">
             <!-- Catégorie en mini en haut du mot + type grammatical -->
@@ -647,6 +939,7 @@
                 <span id="wordDe">...</span>
                 <button type="button" class="audio-btn" onclick="speakCurrentStudyWord()" title="Écouter en allemand">🔊</button>
             </div>
+            <div class="swipe-hint">👈 Glisse la carte à gauche ou à droite sur téléphone 👉</div>
             <button type="button" class="toggle-details-btn" onclick="toggleDetailsBox()">👁️ Afficher / Masquer l'explication (إظهار الشرح)</button>
 
             <!-- Détails des mots -->
@@ -680,8 +973,8 @@
             <button type="button" class="btn btn-nav" onclick="goNext()">Suivant ➡️</button>
         </div>
 
-        <div style="margin-top: 12px;">
-            <button type="button" class="filter-btn" style="width:100%; padding:13px; font-size:0.88rem;" onclick="toggleWordList()">📋 Afficher / Masquer la liste complète (triée par catégorie)</button>
+        <div style="margin-top: 10px;">
+            <button type="button" class="filter-btn" style="width:100%; padding:13px; font-size:0.86rem; border-radius:12px;" onclick="toggleWordList()">📋 Afficher / Masquer la liste complète (triée par catégorie)</button>
             <div class="list-container" id="wordListContainer"></div>
         </div>
     </div>
@@ -698,8 +991,8 @@
                         <option value="all">🎲 Toutes les catégories (100 % Aléatoire)</option>
                     </select>
                 </div>
-                <div style="flex:0 0 auto; min-width:170px;">
-                    <button type="button" class="btn btn-nav" style="padding:10px 14px; font-size:0.86rem;" onclick="rebuildTestPool()">🔀 Nouveau tirage</button>
+                <div>
+                    <button type="button" class="btn btn-nav" style="min-height:42px; font-size:0.86rem;" onclick="rebuildTestPool()">🔀 Nouveau tirage aléatoire</button>
                 </div>
             </div>
         </div>
@@ -709,7 +1002,7 @@
                 <div class="badges-header">
                     <span class="badge" id="quizScoreBadge" style="background:#0284c7;">Score : 0 / 0</span>
                 </div>
-                <div style="font-size:0.88rem; color:#64748b; margin-top:4px;">Choisis la bonne traduction en arabe :</div>
+                <div style="font-size:0.86rem; color:#64748b; margin-top:4px; font-weight:600;">Choisis la bonne traduction en arabe :</div>
                 <div class="word-main" style="margin: 14px 0;">
                     <span id="quizWordDe">...</span>
                     <button type="button" class="audio-btn" onclick="speakQuizWord()" title="Écouter">🔊</button>
@@ -721,9 +1014,9 @@
             </div>
 
             <div id="quizResultView" style="display: none;">
-                <span class="badge" style="background:#16a34a; font-size:1rem; padding:7px 16px;">🏆 Test Terminé !</span>
-                <h2 id="quizFinalTitle" style="margin:14px 0; color:#0f172a;">Ton Score : 0 / 0</h2>
-                <p id="quizFinalSubtitle" style="color:#475569; font-size:0.92rem; margin-bottom:18px;"></p>
+                <span class="badge" style="background:#16a34a; font-size:0.95rem; padding:7px 16px;">🏆 Test Terminé !</span>
+                <h2 id="quizFinalTitle" style="margin:14px 0; color:#0f172a; font-size:1.35rem;">Ton Score : 0 / 0</h2>
+                <p id="quizFinalSubtitle" style="color:#475569; font-size:0.9rem; margin-bottom:18px;"></p>
                 <button type="button" class="btn btn-nav" onclick="rebuildTestPool()">🔄 Recommencer le Test (100 % Aléatoire)</button>
             </div>
         </div>
@@ -754,10 +1047,10 @@
             </div>
 
             <div class="listen-options-row">
-                <label><input type="checkbox" id="chkSpeakPlural" checked> Lire le pluriel (ex: die Länder)</label>
-                <label><input type="checkbox" id="chkSpeakArabic" checked> Lire la traduction en arabe</label>
+                <label><input type="checkbox" id="chkSpeakPlural" checked> Pluriel</label>
+                <label><input type="checkbox" id="chkSpeakArabic" checked> Arabe</label>
                 <label>Vitesse :
-                    <select id="listenSpeedSelect" style="padding:3px 6px; border-radius:6px; border:1px solid #cbd5e1; font-weight:bold;">
+                    <select id="listenSpeedSelect" style="padding:2px 6px; border-radius:6px; border:1px solid #cbd5e1; font-weight:bold; font-size:14px;">
                         <option value="0.85">0.85x</option>
                         <option value="1.0" selected>1.0x</option>
                         <option value="1.15">1.15x</option>
@@ -770,6 +1063,7 @@
             <span id="listenCounterText">Sélection : 0 mot(s)</span>
             <span id="listenStatusLabel">Prêt pour l'écoute</span>
         </div>
+        <div class="progress-track"><div class="progress-fill" id="listenProgressFill" style="background:linear-gradient(90deg, #7c3aed, #2563eb);"></div></div>
 
         <div class="card" id="listenCard">
             <div class="badges-header">
@@ -778,21 +1072,21 @@
             </div>
 
             <div class="listen-steps">
-                <span class="step-chip" id="step-de">1. Mot Allemand 🇩🇪</span>
+                <span class="step-chip" id="step-de">1. Allemand 🇩🇪</span>
                 <span class="step-chip" id="step-pl">2. Pluriel 🇩🇪</span>
-                <span class="step-chip" id="step-ar">3. Traduction Arabe 🇲🇦</span>
+                <span class="step-chip" id="step-ar">3. Arabe 🇲🇦</span>
             </div>
 
             <div class="listen-preview-box">
-                <div style="font-size:1.95rem; font-weight:800; color:#0f172a;" id="listenWordDe">-</div>
-                <div style="font-size:1.05rem; font-weight:700; color:#2563eb; margin-top:6px;" id="listenWordPl">-</div>
-                <div style="font-size:1.35rem; font-weight:800; color:#15803d; margin-top:10px; direction:rtl;" id="listenWordAr">-</div>
+                <div style="font-size:clamp(1.5rem, 6vw, 2rem); font-weight:800; color:#0f172a; overflow-wrap:break-word;" id="listenWordDe">-</div>
+                <div style="font-size:1rem; font-weight:700; color:#2563eb; margin-top:6px;" id="listenWordPl">-</div>
+                <div style="font-size:1.3rem; font-weight:800; color:#15803d; margin-top:10px; direction:rtl;" id="listenWordAr">-</div>
             </div>
 
             <div class="nav-grid" style="margin-bottom:0;">
-                <button type="button" class="btn btn-rand" onclick="listenPrev()">⏮️ Précédent</button>
-                <button type="button" class="btn btn-purple" id="btnToggleListen" onclick="toggleContinuousListen()">▶️ Démarrer l'écoute</button>
-                <button type="button" class="btn btn-rand" onclick="listenNext()">⏭️ Suivant</button>
+                <button type="button" class="btn btn-rand" onclick="listenPrev()">⏮️ Préc.</button>
+                <button type="button" class="btn btn-purple" id="btnToggleListen" onclick="toggleContinuousListen()">▶️ Écouter</button>
+                <button type="button" class="btn btn-rand" onclick="listenNext()">Suiv. ⏭️</button>
             </div>
         </div>
     </div>
@@ -803,14 +1097,14 @@
     <div id="view-admin" style="display:none;">
         <div class="admin-section-box">
             <h4>🔐 1. Accès Utilisateurs (1 Mot de passe = 1 Seul Appareil autorisé)</h4>
-            <p style="font-size:0.84rem;color:#475569;margin-top:0;margin-bottom:12px;line-height:1.45;">
+            <p style="font-size:0.83rem;color:#475569;margin-top:0;margin-bottom:12px;line-height:1.45;">
                 Crée un accès personnel avec un mot de passe. Lors de la première connexion, ce compte est verrouillé définitivement sur <b>cet unique appareil</b> (téléphone ou PC) : il ne pourra plus être utilisé sur un autre appareil.
             </p>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
-                <input type="text" id="newUserName" class="form-input" placeholder="Nom (ex: Ayoub)" style="font-size:0.88rem;">
-                <input type="text" id="newUserCode" class="form-input" placeholder="Mot de passe (ex: AYOUB-2026)" style="font-size:0.88rem;">
+            <div class="admin-inputs-grid">
+                <input type="text" id="newUserName" class="form-input" placeholder="Nom (ex: Ayoub)">
+                <input type="text" id="newUserCode" class="form-input" placeholder="Mot de passe (ex: AYOUB-2026)">
             </div>
-            <button type="button" class="btn btn-nav" style="padding:11px;font-size:0.88rem;background:#0284c7;margin-bottom:14px;" onclick="createNewUserAccess()">➕ Créer cet accès personnel</button>
+            <button type="button" class="btn btn-nav" style="background:#0284c7;margin-bottom:14px;" onclick="createNewUserAccess()">➕ Créer cet accès personnel</button>
             <div id="usersListContainer"></div>
         </div>
     </div>
@@ -1101,7 +1395,7 @@ function getWordTypeMeta(item) {
     let label = pl;
     if (!label || label === '-') {
         label = 'Expression / Autre (تعبير / أخرى)';
-    } else if (!/[\u0600-\u06FF]/.test(label)) {
+    } else if (!/[؀-ۿ]/.test(label)) {
         if (plLower.includes('adjectif') && plLower.includes('adverbe')) label = `${pl} (صفة / ظرف)`;
         else if (plLower.includes('adjectif')) label = `${pl} (صفة)`;
         else if (plLower.includes('adverbe') && plLower.includes('conjonction')) label = `${pl} (ظرف / أداة ربط)`;
@@ -1118,7 +1412,6 @@ function getWordTypeMeta(item) {
         label = `Nom - ${pl}`;
     }
 
-    // Fusion de Adverbes et Expressions / Autres sous le même filtrage ('adverbe')
     let key = 'adverbe';
     let generalType = 'adverbe';
     let color = '#7c3aed';
@@ -1244,6 +1537,11 @@ function renderStudyCard() {
     document.getElementById('mainCard').style.borderTopColor = meta.color;
 
     counter.textContent = `Mot : ${studyIndex + 1} / ${studyFilteredList.length} (Total : ${vocabulary.length})`;
+    const sProg = document.getElementById('studyProgressFill');
+    if (sProg) {
+        const pct = studyFilteredList.length ? Math.round(((studyIndex + 1) / studyFilteredList.length) * 100) : 0;
+        sProg.style.width = pct + '%';
+    }
 }
 
 function goNext() {
@@ -1284,6 +1582,7 @@ function buildStudyList() {
         return;
     }
 
+    // Regroupe les mots déjà triés par catégorie
     const groups = new Map();
     studyFilteredList.forEach((item, globalIdx) => {
         if (!groups.has(item.cat)) {
@@ -1332,6 +1631,7 @@ function rebuildTestPool() {
         ? [...vocabulary]
         : vocabulary.filter(w => w.cat === selectedCat);
 
+    // Toujours 100 % aléatoire (avec toutes les catégories ou par catégorie)
     testPool = shuffleArray(baseScope);
     testIndex = 0;
     testScore = 0;
@@ -1481,6 +1781,11 @@ function renderListenCard() {
     document.getElementById('listenCatBadge').textContent = `📂 ${item.cat}`;
     document.getElementById('listenCard').style.borderTopColor = meta.color;
     counter.textContent = `Écoute : ${listenIndex + 1} / ${listenFilteredList.length} mots`;
+    const progFill = document.getElementById('listenProgressFill');
+    if (progFill) {
+        const pct = listenFilteredList.length ? Math.round(((listenIndex + 1) / listenFilteredList.length) * 100) : 0;
+        progFill.style.width = pct + '%';
+    }
 }
 
 function toggleContinuousListen() {
@@ -2094,6 +2399,44 @@ async function deleteUserAccess(idx) {
 if (sessionCode) {
     loginWithCode(sessionCode);
 }
+
+// ============================================================================
+// 11. ERGONOMIE MOBILE : GESTES SWIPE TACTILES & EFFACEMENT RAPIDE RECHERCHE
+// ============================================================================
+function clearStudySearch() {
+    const inp = document.getElementById('studySearchInput');
+    if (inp) {
+        inp.value = '';
+        inp.focus();
+        applyStudyFilters();
+    }
+}
+
+(function initMobileTouchGestures() {
+    function attachHorizontalSwipe(el, onSwipeLeft, onSwipeRight) {
+        if (!el) return;
+        let startX = 0;
+        let startY = 0;
+        el.addEventListener('touchstart', (e) => {
+            if (!e.touches || e.touches.length !== 1) return;
+            startX = e.touches[0].clientX;
+            startY = e.touches[0].clientY;
+        }, { passive: true });
+
+        el.addEventListener('touchend', (e) => {
+            if (!e.changedTouches || e.changedTouches.length !== 1) return;
+            const dx = e.changedTouches[0].clientX - startX;
+            const dy = e.changedTouches[0].clientY - startY;
+            if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+                if (dx < 0) onSwipeLeft();
+                else onSwipeRight();
+            }
+        }, { passive: true });
+    }
+
+    attachHorizontalSwipe(document.getElementById('mainCard'), goNext, goPrev);
+    attachHorizontalSwipe(document.getElementById('listenCard'), listenNext, listenPrev);
+})();
 </script>
 </body>
 </html>
