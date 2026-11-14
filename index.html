@@ -292,6 +292,7 @@
             gap: 8px;
             margin-bottom: 8px;
             flex-wrap: nowrap;
+            width: 100%;
         }
         .field-label {
             display: block;
@@ -303,29 +304,28 @@
             letter-spacing: 0.03em;
         }
 
-        /* Sélecteur Mini Catégorie (Popover flottant compact, jamais plein écran) */
+        /* Sélecteur Mini Catégorie & Type (Popover flottant compact sur 1 ligne) */
         .mini-cat-dropdown {
             position: relative;
-            flex: 0 0 auto;
-            max-width: 46%;
+            flex: 1 1 50%;
+            min-width: 0;
         }
         .mini-cat-trigger {
             display: inline-flex;
             align-items: center;
             justify-content: space-between;
-            gap: 6px;
+            gap: 5px;
             width: 100%;
-            height: 36px;
+            height: 38px;
             padding: 0 10px;
             background: #eff6ff;
             color: #1e3a8a;
             border: 1.5px solid #93c5fd;
             border-radius: 10px;
-            font-size: 0.76rem;
+            font-size: 0.78rem;
             font-weight: 800;
             white-space: nowrap;
             overflow: hidden;
-            text-overflow: ellipsis;
             transition: all 0.15s;
         }
         .mini-cat-trigger:active {
@@ -381,7 +381,7 @@
 
         .select-input, .search-input, .form-input {
             width: 100%;
-            height: 36px;
+            height: 38px;
             padding: 6px 10px;
             border: 1.5px solid #cbd5e1;
             border-radius: 10px;
@@ -528,28 +528,36 @@
             font-size: 0.68rem;
         }
 
-        /* Police réduite et fluide pour afficher intégralement les phrases longues */
+        /* Affichage du mot/phrase allemand sur UNE SEULE LIGNE nette et lisible */
         .word-main {
-            font-size: clamp(1.22rem, 4.7vw, 1.72rem);
+            font-size: clamp(1.38rem, 5.2vw, 1.9rem);
             font-weight: 800;
             color: #0f172a;
-            margin: 10px 0;
+            margin: 12px 0;
             display: flex;
             align-items: center;
             justify-content: center;
             gap: 10px;
-            flex-wrap: wrap;
-            line-height: 1.32;
-            overflow-wrap: anywhere;
-            word-break: break-word;
+            flex-wrap: nowrap;
+            line-height: 1.25;
+            max-width: 100%;
         }
+        .word-main > span:first-child {
+            white-space: nowrap;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            max-width: calc(100% - 54px);
+            padding: 2px 0;
+        }
+        .word-main > span:first-child::-webkit-scrollbar { display: none; }
         .phrase-long {
-            font-size: clamp(1.06rem, 4.1vw, 1.42rem) !important;
-            line-height: 1.35 !important;
+            font-size: clamp(1.16rem, 4.4vw, 1.55rem) !important;
+            line-height: 1.25 !important;
         }
         .phrase-xlong {
-            font-size: clamp(0.95rem, 3.6vw, 1.22rem) !important;
-            line-height: 1.38 !important;
+            font-size: clamp(1.02rem, 3.8vw, 1.35rem) !important;
+            line-height: 1.25 !important;
         }
 
         .audio-btn {
@@ -724,13 +732,17 @@
             margin: 10px 0;
         }
         .listen-de-text {
-            font-size: clamp(1.18rem, 4.6vw, 1.65rem);
+            font-size: clamp(1.32rem, 4.9vw, 1.82rem);
             font-weight: 800;
             color: #0f172a;
-            line-height: 1.32;
-            overflow-wrap: anywhere;
-            word-break: break-word;
+            line-height: 1.25;
+            white-space: nowrap;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            padding: 2px 0;
         }
+        .listen-de-text::-webkit-scrollbar { display: none; }
         .listen-pl-text {
             font-size: 0.85rem;
             font-weight: 700;
@@ -1160,7 +1172,7 @@
     <div id="view-test" style="display:none;">
         <div class="control-panel">
             <div class="compact-toolbar" style="margin-bottom:0;">
-                <div class="mini-cat-dropdown" style="max-width: 62%;">
+                <div class="mini-cat-dropdown" style="flex: 1 1 60%; min-width: 0;">
                     <select id="testCategorySelect" style="display:none;" onchange="rebuildTestPool()">
                         <option value="all">🎲 Toutes les catégories (100 % Aléatoire)</option>
                     </select>
@@ -1172,8 +1184,8 @@
                     <div class="mini-cat-menu" id="testCatMenu"></div>
                 </div>
 
-                <div style="flex:1;">
-                    <button type="button" class="btn btn-nav" style="min-height:36px; padding:6px 10px; font-size:0.78rem; border-radius:10px;" onclick="rebuildTestPool()">🔀 Nouveau tirage</button>
+                <div style="flex: 0 0 auto;">
+                    <button type="button" class="btn btn-nav" style="min-height:38px; height:38px; padding:0 12px; font-size:0.78rem; border-radius:10px; white-space:nowrap;" onclick="rebuildTestPool()">🔀 Tirage</button>
                 </div>
             </div>
         </div>
@@ -1208,7 +1220,7 @@
     <!-- ===================================================================== -->
     <div id="view-listen" style="display:none;">
         <div class="control-panel">
-            <!-- Barre compacte : Mini sélecteur catégorie + sélecteur type grammatical sur 1 seule ligne -->
+            <!-- Barre compacte : Mini sélecteur Catégorie + Mini sélecteur Type sur 1 seule ligne -->
             <div class="compact-toolbar">
                 <div class="mini-cat-dropdown">
                     <select id="listenCategorySelect" style="display:none;" onchange="applyListenFilters()">
@@ -1222,14 +1234,20 @@
                     <div class="mini-cat-menu" id="listenCatMenu"></div>
                 </div>
 
-                <div style="flex:1; min-width:0;">
-                    <select id="listenTypeSelect" class="select-input mini-type-select" onchange="applyListenFilters()">
-                        <option value="all">🏷️ Tous les types</option>
+                <div class="mini-cat-dropdown">
+                    <select id="listenTypeSelect" style="display:none;" onchange="applyListenFilters()">
+                        <option value="all">Tous les types</option>
                         <option value="nom">Noms (der / die / das)</option>
                         <option value="verbe">Verbes (فعل)</option>
                         <option value="adjectif">Adjectifs (صفة)</option>
                         <option value="adverbe">Adverbes / Autres (ظرف / أخرى)</option>
                     </select>
+                    <button type="button" class="mini-cat-trigger" style="background:#f5f3ff;color:#5b21b6;border-color:#c4b5fd;" onclick="toggleMiniCatMenu('listenTypeMenu', event)">
+                        <span>🏷️</span>
+                        <span class="mini-cat-trigger-txt" id="listenTypeBtnText">Tous les types</span>
+                        <span>▾</span>
+                    </button>
+                    <div class="mini-cat-menu" style="left:auto;right:0;" id="listenTypeMenu"></div>
                 </div>
             </div>
 
@@ -2700,6 +2718,7 @@ function refreshAllMiniCategoryDropdowns() {
     buildSingleMiniCatMenu('studyCategorySelect', 'studyCatBtnText', 'studyCatMenu', 'Toutes les catégories');
     buildSingleMiniCatMenu('testCategorySelect', 'testCatBtnText', 'testCatMenu', 'Toutes (100 % Aléatoire)');
     buildSingleMiniCatMenu('listenCategorySelect', 'listenCatBtnText', 'listenCatMenu', 'Toutes les catégories');
+    buildSingleMiniCatMenu('listenTypeSelect', 'listenTypeBtnText', 'listenTypeMenu', 'Tous les types');
 }
 </script>
 </body>
