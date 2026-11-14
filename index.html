@@ -451,7 +451,7 @@
         }
         .filters::-webkit-scrollbar { display: none; }
         .filter-btn {
-            padding: 5px 10px;
+            padding: 5px 11px;
             border: 1.5px solid #cbd5e1;
             border-radius: 20px;
             background: #ffffff;
@@ -462,12 +462,27 @@
             transition: all 0.15s;
             flex-shrink: 0;
         }
-        .filter-btn.active {
-            background: #1d4ed8;
-            color: #ffffff;
-            border-color: #1d4ed8;
-            box-shadow: 0 2px 6px rgba(29, 78, 216, 0.25);
-        }
+        /* Couleurs inversées : fond blanc + texte coloré par défaut, fond coloré + texte blanc quand actif */
+        #sf-all { color: #1e293b; border-color: #94a3b8; }
+        #sf-all.active { background: #1e293b; color: #ffffff !important; border-color: #1e293b; box-shadow: 0 2px 6px rgba(30, 41, 59, 0.25); }
+
+        #sf-der { color: #2563eb; border-color: #93c5fd; }
+        #sf-der.active { background: #2563eb; color: #ffffff !important; border-color: #2563eb; box-shadow: 0 2px 6px rgba(37, 99, 235, 0.28); }
+
+        #sf-die { color: #dc2626; border-color: #fca5a5; }
+        #sf-die.active { background: #dc2626; color: #ffffff !important; border-color: #dc2626; box-shadow: 0 2px 6px rgba(220, 38, 38, 0.28); }
+
+        #sf-das { color: #16a34a; border-color: #86efac; }
+        #sf-das.active { background: #16a34a; color: #ffffff !important; border-color: #16a34a; box-shadow: 0 2px 6px rgba(22, 163, 74, 0.28); }
+
+        #sf-verbe { color: #7c3aed; border-color: #c4b5fd; }
+        #sf-verbe.active { background: #7c3aed; color: #ffffff !important; border-color: #7c3aed; box-shadow: 0 2px 6px rgba(124, 58, 237, 0.28); }
+
+        #sf-adjectif { color: #d97706; border-color: #fcd34d; }
+        #sf-adjectif.active { background: #d97706; color: #ffffff !important; border-color: #d97706; box-shadow: 0 2px 6px rgba(217, 119, 6, 0.28); }
+
+        #sf-adverbe { color: #0d9488; border-color: #5eead4; }
+        #sf-adverbe.active { background: #0d9488; color: #ffffff !important; border-color: #0d9488; box-shadow: 0 2px 6px rgba(13, 148, 136, 0.28); }
 
         /* Barre de progression & compteur */
         .status-strip {
@@ -1123,12 +1138,12 @@
 
             <div class="filters">
                 <button type="button" class="filter-btn active" id="sf-all" onclick="setStudyTypeFilter('all')">Tous</button>
-                <button type="button" class="filter-btn" id="sf-der" onclick="setStudyTypeFilter('der')" style="color:#2563eb">🔵 der</button>
-                <button type="button" class="filter-btn" id="sf-die" onclick="setStudyTypeFilter('die')" style="color:#dc2626">🔴 die</button>
-                <button type="button" class="filter-btn" id="sf-das" onclick="setStudyTypeFilter('das')" style="color:#16a34a">🟢 das</button>
-                <button type="button" class="filter-btn" id="sf-verbe" onclick="setStudyTypeFilter('verbe')" style="color:#7c3aed">🟣 Verbes</button>
-                <button type="button" class="filter-btn" id="sf-adjectif" onclick="setStudyTypeFilter('adjectif')" style="color:#d97706">🟠 Adjectifs</button>
-                <button type="button" class="filter-btn" id="sf-adverbe" onclick="setStudyTypeFilter('adverbe')" style="color:#0d9488">💠 Adverbes / Autres</button>
+                <button type="button" class="filter-btn" id="sf-der" onclick="setStudyTypeFilter('der')">🔵 der</button>
+                <button type="button" class="filter-btn" id="sf-die" onclick="setStudyTypeFilter('die')">🔴 die</button>
+                <button type="button" class="filter-btn" id="sf-das" onclick="setStudyTypeFilter('das')">🟢 das</button>
+                <button type="button" class="filter-btn" id="sf-verbe" onclick="setStudyTypeFilter('verbe')">🟣 Verbes</button>
+                <button type="button" class="filter-btn" id="sf-adjectif" onclick="setStudyTypeFilter('adjectif')">🟠 Adjectifs</button>
+                <button type="button" class="filter-btn" id="sf-adverbe" onclick="setStudyTypeFilter('adverbe')">💠 Adverbes / Autres</button>
             </div>
         </div>
 
@@ -1193,8 +1208,8 @@
     <!-- ===================================================================== -->
     <div id="view-test" style="display:none;">
         <div class="control-panel">
-            <div class="compact-toolbar" style="margin-bottom:0;">
-                <div class="mini-cat-dropdown" style="flex: 1 1 60%; min-width: 0;">
+            <div class="compact-toolbar" style="margin-bottom:0; width:100%;">
+                <div class="mini-cat-dropdown" style="flex: 1 1 auto; max-width: none; min-width: 0;">
                     <select id="testCategorySelect" style="display:none;" onchange="rebuildTestPool()">
                         <option value="all">🎲 Toutes les catégories (100 % Aléatoire)</option>
                     </select>
@@ -1203,11 +1218,11 @@
                         <span class="mini-cat-trigger-txt" id="testCatBtnText">Toutes (100 % Aléatoire)</span>
                         <span>▾</span>
                     </button>
-                    <div class="mini-cat-menu" id="testCatMenu"></div>
+                    <div class="mini-cat-menu" style="width:100%; max-width:none;" id="testCatMenu"></div>
                 </div>
 
                 <div style="flex: 0 0 auto;">
-                    <button type="button" class="btn btn-nav" style="min-height:38px; height:38px; padding:0 12px; font-size:0.78rem; border-radius:10px; white-space:nowrap;" onclick="rebuildTestPool()">🔀 Tirage</button>
+                    <button type="button" class="btn btn-nav" style="min-height:38px; height:38px; padding:0 14px; font-size:0.78rem; border-radius:10px; white-space:nowrap;" onclick="rebuildTestPool()">🔀 Tirage</button>
                 </div>
             </div>
         </div>
