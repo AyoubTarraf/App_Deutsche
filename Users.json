@@ -3,9 +3,9 @@
     {
       "code": "Koto123",
       "label": "Kotokoni",
-      "deviceId": null,
-      "deviceInfo": null,
-      "lockedAt": null,
+      "deviceId": "DEV-23A96E82-fc606d4f-9774-4e10-b722-d9b70c367a69",
+      "deviceInfo": "iPhone/iOS (Safari - 430x932)",
+      "lockedAt": "2026-11-14 13:11",
       "active": true
     }
   ]
