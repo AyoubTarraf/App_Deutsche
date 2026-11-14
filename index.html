@@ -1920,13 +1920,30 @@ function renderTestQuestion() {
     const meta = getWordTypeMeta(currentWord);
 
     document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (Question ${testIndex + 1}/${testPool.length})`;
-    document.getElementById('quizCard').style.borderTopColor = meta.color;
+    // Bordure neutre sans aucun indice de couleur (der / die / das / verbe / adjectif masqués)
+    document.getElementById('quizCard').style.borderTopColor = '#475569';
     const quizDeEl = document.getElementById('quizWordDe');
     quizDeEl.textContent = currentWord.de;
     applyAdaptivePhraseSize(quizDeEl, currentWord.de);
     document.getElementById('quizNextBox').style.display = 'none';
 
-    const wrongPool = shuffleArray(vocabulary.filter(w => w.ar !== currentWord.ar)).slice(0, 3);
+    // Mode difficile : sélectionne en priorité des pièges du même type grammatical et de la même catégorie
+    const candidates = vocabulary.filter(w => w.ar !== currentWord.ar);
+    const sameTypeAndCat = shuffleArray(candidates.filter(w => w.cat === currentWord.cat && getWordTypeMeta(w).generalType === meta.generalType));
+    const sameTypeOnly = shuffleArray(candidates.filter(w => w.cat !== currentWord.cat && getWordTypeMeta(w).generalType === meta.generalType));
+    const otherCandidates = shuffleArray(candidates.filter(w => getWordTypeMeta(w).generalType !== meta.generalType));
+
+    const wrongPool = [];
+    const usedAr = new Set([currentWord.ar]);
+    for (const pool of [sameTypeAndCat, sameTypeOnly, otherCandidates]) {
+        for (const item of pool) {
+            if (wrongPool.length >= 3) break;
+            if (!usedAr.has(item.ar)) {
+                usedAr.add(item.ar);
+                wrongPool.push(item);
+            }
+        }
+    }
     const options = shuffleArray([...wrongPool, currentWord]);
 
     const container = document.getElementById('quizOptionsContainer');
