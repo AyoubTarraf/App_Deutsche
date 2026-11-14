@@ -1,12 +1,3 @@
 {
-  "users": [
-    {
-      "code": "Koto123",
-      "label": "Kotokoni",
-      "deviceId": "DEV-82B4075-e9a05083-e170-421c-a840-aaa072372129",
-      "deviceInfo": "Android (Chrome - 407x904)",
-      "lockedAt": "2026-11-14 12:40",
-      "active": true
-    }
-  ]
+  "users": []
 }
