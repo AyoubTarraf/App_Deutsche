@@ -1,12 +1,3 @@
 {
-  "users": [
-    {
-      "code": "123",
-      "label": "Kotokoni",
-      "deviceId": null,
-      "deviceInfo": null,
-      "lockedAt": null,
-      "active": true
-    }
-  ]
+  "users": []
 }
