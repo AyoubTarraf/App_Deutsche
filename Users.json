@@ -11,9 +11,9 @@
     {
       "code": "Test",
       "label": "Test",
-      "deviceId": null,
-      "deviceInfo": null,
-      "lockedAt": null,
+      "deviceId": "DEV-82B4075-e9a05083-e170-421c-a840-aaa072372129",
+      "deviceInfo": "Android (Chrome - 407x904)",
+      "lockedAt": "2026-11-14 18:13",
       "active": true
     }
   ]
