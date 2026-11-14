@@ -3,9 +3,9 @@
     {
       "code": "USER1-2026",
       "label": "Utilisateur Autorisé 1",
-      "deviceId": "DEV-62CDB03F-17e2b15a-1b23-410e-843c-f624b6bf9b96",
-      "deviceInfo": "PC Windows (Chrome - 1280x720)",
-      "lockedAt": "2026-11-13 05:32",
+      "deviceId": null,
+      "deviceInfo": null,
+      "lockedAt": null,
       "active": true
     }
   ]
