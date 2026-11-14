@@ -8,6 +8,8 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="referrer" content="no-referrer">
     <title>Deutsch Lernen - Développé par Ayoub Tarraf</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%23ffffff'/%3E%3Crect x='10' y='10' width='108' height='108' rx='22' fill='%23ffffff' stroke='%231e3a8a' stroke-width='6'/%3E%3Crect x='24' y='26' width='80' height='10' rx='4' fill='%230f172a'/%3E%3Crect x='24' y='40' width='80' height='10' rx='4' fill='%23dc2626'/%3E%3Crect x='24' y='54' width='80' height='10' rx='4' fill='%23f59e0b'/%3E%3Ctext x='64' y='96' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='26' fill='%231e3a8a'%3EDE-AR%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%23ffffff'/%3E%3Crect x='10' y='10' width='108' height='108' rx='22' fill='%23ffffff' stroke='%231e3a8a' stroke-width='6'/%3E%3Crect x='24' y='26' width='80' height='10' rx='4' fill='%230f172a'/%3E%3Crect x='24' y='40' width='80' height='10' rx='4' fill='%23dc2626'/%3E%3Crect x='24' y='54' width='80' height='10' rx='4' fill='%23f59e0b'/%3E%3Ctext x='64' y='96' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='26' fill='%231e3a8a'%3EDE-AR%3C/text%3E%3C/svg%3E">
     <style>
         :root {
             --der: #2563eb;
@@ -289,7 +291,7 @@
         .compact-toolbar {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
             margin-bottom: 8px;
             flex-wrap: nowrap;
             width: 100%;
@@ -307,35 +309,43 @@
         /* Sélecteur Mini Catégorie & Type (Popover flottant compact sur 1 ligne) */
         .mini-cat-dropdown {
             position: relative;
-            flex: 1 1 50%;
+            flex: 1 1 46%;
             min-width: 0;
+            max-width: 50%;
         }
         .mini-cat-trigger {
-            display: inline-flex;
+            display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 5px;
+            gap: 4px;
             width: 100%;
             height: 38px;
-            padding: 0 10px;
+            padding: 0 8px;
             background: #eff6ff;
             color: #1e3a8a;
             border: 1.5px solid #93c5fd;
             border-radius: 10px;
-            font-size: 0.78rem;
+            font-size: 0.75rem;
             font-weight: 800;
             white-space: nowrap;
             overflow: hidden;
             transition: all 0.15s;
         }
-        .mini-cat-trigger:active {
-            background: #dbeafe;
-            transform: scale(0.98);
+        .mini-cat-trigger > span:first-child,
+        .mini-cat-trigger > span:last-child {
+            flex-shrink: 0;
         }
         .mini-cat-trigger-txt {
             overflow: hidden;
             text-overflow: ellipsis;
             white-space: nowrap;
+            flex: 1 1 auto;
+            min-width: 0;
+            text-align: left;
+        }
+        .mini-cat-trigger:active {
+            background: #dbeafe;
+            transform: scale(0.98);
         }
         .mini-cat-menu {
             display: none;
@@ -407,12 +417,12 @@
             position: relative;
             display: flex;
             align-items: center;
-            flex: 1 1 auto;
+            flex: 1 1 54%;
             min-width: 0;
         }
         .search-wrap .search-input {
-            padding-right: 30px;
-            font-size: 16px;
+            padding-right: 28px;
+            font-size: 14px;
         }
         .search-clear-btn {
             position: absolute;
@@ -453,9 +463,10 @@
             flex-shrink: 0;
         }
         .filter-btn.active {
-            background: #0f172a;
+            background: #1d4ed8;
             color: #ffffff;
-            border-color: #0f172a;
+            border-color: #1d4ed8;
+            box-shadow: 0 2px 6px rgba(29, 78, 216, 0.25);
         }
 
         /* Barre de progression & compteur */
@@ -463,12 +474,23 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            font-size: 0.76rem;
+            font-size: 0.75rem;
             font-weight: 700;
             color: #475569;
             margin-bottom: 6px;
             padding: 0 2px;
-            gap: 6px;
+            gap: 8px;
+            white-space: nowrap;
+        }
+        .status-strip > span:first-child {
+            flex-shrink: 0;
+        }
+        .status-strip > span:last-child {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            min-width: 0;
+            text-align: right;
         }
         .progress-track {
             width: 100%;
@@ -1013,12 +1035,12 @@
 <!-- Écran de connexion obligatoire avec verrouillage par appareil -->
 <div class="auth-screen" id="authScreen">
     <div class="auth-icon-circle apk-logo-white">
-        <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo APK Deutsch">
-            <rect x="6" y="8" width="52" height="48" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3"/>
-            <rect x="14" y="16" width="36" height="6" rx="2" fill="#0F172A"/>
-            <rect x="14" y="23" width="36" height="6" rx="2" fill="#DC2626"/>
-            <rect x="14" y="30" width="36" height="6" rx="2" fill="#F59E0B"/>
-            <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="11" fill="#1E3A8A">DE • AR</text>
+        <svg width="42" height="42" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo DE-AR">
+            <rect x="4" y="6" width="56" height="52" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.5"/>
+            <rect x="12" y="13" width="40" height="5" rx="2" fill="#0F172A"/>
+            <rect x="12" y="20" width="40" height="5" rx="2" fill="#DC2626"/>
+            <rect x="12" y="27" width="40" height="5" rx="2" fill="#F59E0B"/>
+            <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#1E3A8A">DE-AR</text>
         </svg>
     </div>
     <div class="auth-dev-tag">✨ Développé par Ayoub Tarraf</div>
@@ -1035,12 +1057,12 @@
     <div class="header">
         <div class="header-brand">
             <span class="brand-logo apk-logo-white">
-                <svg width="24" height="24" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <rect x="6" y="8" width="52" height="48" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.5"/>
-                    <rect x="14" y="17" width="36" height="6" rx="2" fill="#0F172A"/>
-                    <rect x="14" y="24" width="36" height="6" rx="2" fill="#DC2626"/>
-                    <rect x="14" y="31" width="36" height="6" rx="2" fill="#F59E0B"/>
-                    <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="11" fill="#1E3A8A">DE</text>
+                <svg width="28" height="28" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="4" y="6" width="56" height="52" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.5"/>
+                    <rect x="12" y="13" width="40" height="5" rx="2" fill="#0F172A"/>
+                    <rect x="12" y="20" width="40" height="5" rx="2" fill="#DC2626"/>
+                    <rect x="12" y="27" width="40" height="5" rx="2" fill="#F59E0B"/>
+                    <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#1E3A8A">DE-AR</text>
                 </svg>
             </span>
             <div class="brand-titles">
@@ -1094,7 +1116,7 @@
                 </div>
 
                 <div class="search-wrap">
-                    <input type="text" id="studySearchInput" class="search-input" placeholder="🔍 Rechercher DE / AR..." oninput="applyStudyFilters()">
+                    <input type="text" id="studySearchInput" class="search-input" placeholder="🔍 بحث بالعربية أو الألمانية..." oninput="applyStudyFilters()">
                     <button type="button" class="search-clear-btn" onclick="clearStudySearch()" title="Effacer">✕</button>
                 </div>
             </div>
@@ -2008,12 +2030,92 @@ function toggleContinuousListen() {
     }
 }
 
+let wakeLockSentinel = null;
+let keepAwakeVideoEl = null;
+
+function startNoSleepVideoFallback() {
+    try {
+        if (!keepAwakeVideoEl) {
+            // Crée une mini vidéo silencieuse en boucle (technique standard anti-veille pour APK WebView & iOS/Android)
+            const canvas = document.createElement('canvas');
+            canvas.width = 16;
+            canvas.height = 16;
+            const ctx = canvas.getContext('2d');
+            if (ctx) {
+                ctx.fillStyle = '#ffffff';
+                ctx.fillRect(0, 0, 16, 16);
+            }
+            keepAwakeVideoEl = document.createElement('video');
+            keepAwakeVideoEl.setAttribute('playsinline', '');
+            keepAwakeVideoEl.setAttribute('muted', '');
+            keepAwakeVideoEl.muted = true;
+            keepAwakeVideoEl.loop = true;
+            keepAwakeVideoEl.style.cssText = 'position:fixed;width:1px;height:1px;opacity:0.001;pointer-events:none;bottom:0;right:0;z-index:-1;';
+            if (canvas.captureStream) {
+                keepAwakeVideoEl.srcObject = canvas.captureStream(1);
+            }
+            document.body.appendChild(keepAwakeVideoEl);
+        }
+        keepAwakeVideoEl.play().catch(() => {});
+    } catch (e) {}
+}
+
+function stopNoSleepVideoFallback() {
+    try {
+        if (keepAwakeVideoEl) {
+            keepAwakeVideoEl.pause();
+        }
+    } catch (e) {}
+}
+
+async function requestScreenWakeLock() {
+    // 1. Active le flux vidéo silencieux anti-veille (indispensable dans les APK Android WebView)
+    startNoSleepVideoFallback();
+    // 2. Active l'API standard Screen Wake Lock
+    try {
+        if ('wakeLock' in navigator && !wakeLockSentinel) {
+            wakeLockSentinel = await navigator.wakeLock.request('screen');
+            wakeLockSentinel.addEventListener('release', () => {
+                wakeLockSentinel = null;
+            });
+        }
+    } catch (err) {}
+    // 3. Ponts natifs APK courants (Median / GoNative / Cordova / Capacitor) si présents
+    try {
+        if (window.median && window.median.screen && window.median.screen.keepScreenOn) {
+            window.median.screen.keepScreenOn(true);
+        } else if (window.gonative && window.gonative.screen && window.gonative.screen.keepScreenOn) {
+            window.gonative.screen.keepScreenOn(true);
+        } else if (window.plugins && window.plugins.insomnia && window.plugins.insomnia.keepAwake) {
+            window.plugins.insomnia.keepAwake();
+        }
+    } catch (e) {}
+}
+
+function releaseScreenWakeLock() {
+    stopNoSleepVideoFallback();
+    if (wakeLockSentinel) {
+        wakeLockSentinel.release().catch(() => {});
+        wakeLockSentinel = null;
+    }
+    try {
+        if (window.median && window.median.screen && window.median.screen.keepScreenOn) {
+            window.median.screen.keepScreenOn(false);
+        } else if (window.gonative && window.gonative.screen && window.gonative.screen.keepScreenOn) {
+            window.gonative.screen.keepScreenOn(false);
+        } else if (window.plugins && window.plugins.insomnia && window.plugins.insomnia.allowSleepAgain) {
+            window.plugins.insomnia.allowSleepAgain();
+        }
+    } catch (e) {}
+}
+
 function startContinuousListen() {
     if (!listenFilteredList.length) {
         showToast('⚠️ Aucun mot à écouter dans cette sélection.');
         return;
     }
     isContinuousPlaying = true;
+    requestScreenWakeLock();
     const btn = document.getElementById('btnToggleListen');
     btn.textContent = '⏹️ Arrêter l’écoute';
     btn.classList.remove('btn-purple');
@@ -2027,6 +2129,7 @@ function stopContinuousListen() {
     clearTimeout(continuousTimer);
     window._ttsAudioPlayer.pause();
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    releaseScreenWakeLock();
     setActiveListenStep(null);
     const btn = document.getElementById('btnToggleListen');
     if (btn) {
@@ -2720,6 +2823,12 @@ function refreshAllMiniCategoryDropdowns() {
     buildSingleMiniCatMenu('listenCategorySelect', 'listenCatBtnText', 'listenCatMenu', 'Toutes les catégories');
     buildSingleMiniCatMenu('listenTypeSelect', 'listenTypeBtnText', 'listenTypeMenu', 'Tous les types');
 }
+
+document.addEventListener('visibilitychange', async () => {
+    if (isContinuousPlaying && document.visibilityState === 'visible') {
+        await requestScreenWakeLock();
+    }
+});
 </script>
 </body>
 </html>
