@@ -128,7 +128,7 @@
         }
         .logout-btn:hover { background: #fee2e2; color: #dc2626; border-color: #fca5a5; }
 
-        /* Barre d'onglets principale (Étude | Test des connaissances | Écoute | Admin) */
+        /* Barre d'onglets principale */
         .main-nav {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -186,7 +186,7 @@
         }
         .field-label {
             display: block;
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             font-weight: 700;
             color: #475569;
             margin-bottom: 5px;
@@ -237,7 +237,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            font-size: 0.85rem;
+            font-size: 0.84rem;
             font-weight: 700;
             color: #475569;
             margin-bottom: 12px;
@@ -249,7 +249,7 @@
         /* Carte Principale */
         .card {
             border-radius: 18px;
-            padding: 24px 20px;
+            padding: 22px 20px;
             text-align: center;
             background: #ffffff;
             border: 1.5px solid #e2e8f0;
@@ -261,28 +261,30 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
             flex-wrap: wrap;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
         }
         .badge {
             display: inline-block;
-            padding: 5px 14px;
+            padding: 4px 12px;
             border-radius: 20px;
             color: white;
             font-weight: 700;
-            font-size: 0.82rem;
+            font-size: 0.78rem;
             direction: ltr;
         }
-        .cat-badge {
+        /* Mini badge catégorie en haut du mot */
+        .mini-cat-badge {
             display: inline-block;
-            padding: 5px 13px;
-            border-radius: 20px;
+            padding: 3px 10px;
+            border-radius: 14px;
             background: #eff6ff;
             color: #1d4ed8;
             border: 1px solid #bfdbfe;
             font-weight: 700;
-            font-size: 0.8rem;
+            font-size: 0.72rem;
+            letter-spacing: 0.01em;
         }
         .word-main {
             font-size: 2.05rem;
@@ -317,7 +319,7 @@
             padding: 12px;
             border-radius: 12px;
             font-weight: 700;
-            font-size: 0.95rem;
+            font-size: 0.94rem;
             margin-top: 10px;
             display: block;
         }
@@ -373,26 +375,13 @@
         .btn-purple { background: #7c3aed; }
 
         /* Interface Test des connaissances */
-        .mode-switch-row {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px;
-            margin-bottom: 12px;
+        .test-top-bar {
+            display: flex;
+            gap: 10px;
+            align-items: flex-end;
+            flex-wrap: wrap;
         }
-        .mode-choice-btn {
-            padding: 11px 10px;
-            border-radius: 10px;
-            border: 2px solid #cbd5e1;
-            background: #ffffff;
-            color: #334155;
-            font-weight: 700;
-            font-size: 0.88rem;
-        }
-        .mode-choice-btn.active {
-            border-color: #0284c7;
-            background: #e0f2fe;
-            color: #0369a1;
-        }
+        .test-top-bar > div { flex: 1; min-width: 210px; }
         .quiz-options {
             display: grid;
             grid-template-columns: 1fr;
@@ -414,28 +403,6 @@
         .quiz-option-btn:hover:not(:disabled) { border-color: #0284c7; background: #f0f9ff; }
         .quiz-option-btn.correct { background: #dcfce7 !important; border-color: #16a34a !important; color: #15803d !important; }
         .quiz-option-btn.wrong { background: #fee2e2 !important; border-color: #dc2626 !important; color: #dc2626 !important; }
-
-        .search-matches-box {
-            margin-top: 10px;
-            max-height: 150px;
-            overflow-y: auto;
-            background: #ffffff;
-            border: 1px solid #cbd5e1;
-            border-radius: 10px;
-            display: none;
-            text-align: left;
-        }
-        .search-matches-box.open { display: block; }
-        .search-match-item {
-            padding: 8px 12px;
-            border-bottom: 1px solid #f1f5f9;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 0.88rem;
-            cursor: pointer;
-        }
-        .search-match-item:hover { background: #eff6ff; }
 
         /* Interface Écoute Continue */
         .listen-steps {
@@ -483,20 +450,40 @@
         .playing-pulse { animation: pulse 1.5s infinite; }
         @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.82; } }
 
-        /* Liste complète */
+        /* Liste complète triée par catégorie */
         .list-container {
-            max-height: 310px;
+            max-height: 380px;
             overflow-y: auto;
             margin-top: 10px;
-            border: 1px solid #e2e8f0;
-            border-radius: 12px;
-            padding: 4px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 14px;
+            padding: 0;
             display: none;
             background: #ffffff;
         }
         .list-container.open { display: block; }
+        .list-cat-group-header {
+            position: sticky;
+            top: 0;
+            z-index: 2;
+            background: #1e3a8a;
+            color: #ffffff;
+            padding: 9px 14px;
+            font-size: 0.84rem;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1e40af;
+        }
+        .list-cat-count {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 2px 9px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+        }
         .list-item {
-            padding: 11px 12px;
+            padding: 10px 14px;
             border-bottom: 1px solid #f1f5f9;
             display: flex;
             justify-content: space-between;
@@ -504,54 +491,45 @@
             cursor: pointer;
             font-size: 0.92rem;
             gap: 8px;
+            transition: background 0.12s;
         }
-        .list-item:hover { background: #f8fafc; }
+        .list-item:hover { background: #eff6ff; }
         .list-pill {
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             padding: 2px 8px;
             border-radius: 10px;
             color: white;
             font-weight: 700;
             white-space: nowrap;
         }
-        .list-cat-tag {
-            font-size: 0.72rem;
-            padding: 2px 7px;
-            border-radius: 8px;
-            background: #eff6ff;
-            color: #1d4ed8;
-            font-weight: 600;
-        }
 
-        /* Panneau Admin */
+        /* Panneau Admin (Accès Utilisateurs uniquement) */
         .admin-section-box {
             background: #f8fafc;
             border: 1.5px solid #cbd5e1;
             border-radius: 14px;
-            padding: 16px;
-            margin-bottom: 16px;
+            padding: 18px;
         }
         .admin-section-box h4 {
-            margin: 0 0 12px 0;
+            margin: 0 0 10px 0;
             color: #0f172a;
-            font-size: 1rem;
+            font-size: 1.02rem;
             border-bottom: 1px solid #e2e8f0;
             padding-bottom: 8px;
         }
-        .form-group { margin-bottom: 10px; text-align: left; }
         .user-row {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 10px 12px;
+            padding: 12px;
             border: 1px solid #cbd5e1;
-            border-radius: 10px;
+            border-radius: 12px;
             margin-bottom: 8px;
             background: #ffffff;
             flex-wrap: wrap;
             gap: 8px;
         }
-        .user-meta { text-align: left; font-size: 0.85rem; }
+        .user-meta { text-align: left; font-size: 0.86rem; }
         .user-lock-badge {
             display: inline-block;
             padding: 3px 8px;
@@ -597,7 +575,7 @@
 <!-- Écran de connexion obligatoire avec verrouillage par appareil -->
 <div class="auth-screen" id="authScreen">
     <h2>🔒 Accès Privé & Protégé</h2>
-    <p>Saisis ton mot de passe personnel.<br><b>Sécurité :</b> chaque mot de passe invité est verrouillé automatiquement sur le <b>1er appareil</b> utilisé.</p>
+    <p>Saisis ton mot de passe personnel.<br><b>Sécurité :</b> chaque mot de passe invité se connecte <b>une seule fois sur un seul appareil</b> et y reste verrouillé automatiquement.</p>
     <div class="device-pill" id="devicePreviewPill">📱 Appareil détecté : vérification...</div>
     <div class="auth-error" id="authErrorBox"></div>
     <input type="password" id="accessCodeInput" class="form-input" placeholder="Mot de passe d'accès..." style="text-align:center;font-weight:bold;margin-bottom:14px;" onkeydown="if(event.key==='Enter') loginWithCode()">
@@ -660,9 +638,10 @@
         </div>
 
         <div class="card" id="mainCard">
+            <!-- Catégorie en mini en haut du mot + type grammatical -->
             <div class="badges-header">
+                <span class="mini-cat-badge" id="badgeCategory">📂 ...</span>
                 <span class="badge" id="badgeType">...</span>
-                <span class="cat-badge" id="badgeCategory">📂 ...</span>
             </div>
             <div class="word-main">
                 <span id="wordDe">...</span>
@@ -670,14 +649,11 @@
             </div>
             <button type="button" class="toggle-details-btn" onclick="toggleDetailsBox()">👁️ Afficher / Masquer l'explication (إظهار الشرح)</button>
 
+            <!-- Détails des mots : Catégorie supprimée ici comme demandé -->
             <div class="details-box" id="detailsBox">
                 <div class="detail-item">
                     <span class="detail-label">الترجمة (Traduction) :</span>
                     <span class="detail-val" id="wordAr">-</span>
-                </div>
-                <div class="detail-item">
-                    <span class="detail-label">الفئة (Catégorie) :</span>
-                    <span class="detail-val" id="wordCatDetail">-</span>
                 </div>
                 <div class="detail-item">
                     <span class="detail-label">النوع (Type de mot) :</span>
@@ -705,41 +681,36 @@
         </div>
 
         <div style="margin-top: 12px;">
-            <button type="button" class="filter-btn" style="width:100%; padding:13px; font-size:0.88rem;" onclick="toggleWordList()">📋 Afficher / Masquer la liste des mots filtrés</button>
+            <button type="button" class="filter-btn" style="width:100%; padding:13px; font-size:0.88rem;" onclick="toggleWordList()">📋 Afficher / Masquer la liste complète (triée par catégorie)</button>
             <div class="list-container" id="wordListContainer"></div>
         </div>
     </div>
 
     <!-- ===================================================================== -->
-    <!-- VUE 2 : TEST DES CONNAISSANCES                                        -->
+    <!-- VUE 2 : TEST DES CONNAISSANCES (100% ALÉATOIRE - SANS RECHERCHE)      -->
     <!-- ===================================================================== -->
     <div id="view-test" style="display:none;">
         <div class="control-panel">
-            <label class="field-label">🎯 Mode du Test des connaissances</label>
-            <div class="mode-switch-row">
-                <button type="button" class="mode-choice-btn active" id="btnTestModeRandom" onclick="setTestMode('random')">🎲 Test 100 % Aléatoire</button>
-                <button type="button" class="mode-choice-btn" id="btnTestModeCategory" onclick="setTestMode('category')">📂 Test par Catégorie</button>
-            </div>
-
-            <div id="testCategoryWrapper" style="display:none; margin-bottom:10px;">
-                <label class="field-label" for="testCategorySelect">Sélectionner la catégorie à tester</label>
-                <select id="testCategorySelect" class="select-input" onchange="rebuildTestPool()"></select>
-            </div>
-
-            <div>
-                <label class="field-label" for="testSearchInput">🔍 Rechercher un mot (Allemand / Arabe) dans le test</label>
-                <input type="text" id="testSearchInput" class="search-input" placeholder="Rechercher un mot allemand ou sa traduction arabe..." oninput="onTestSearchInput()">
-                <div class="search-matches-box" id="testSearchMatchesBox"></div>
+            <div class="test-top-bar">
+                <div>
+                    <label class="field-label" for="testCategorySelect">🎯 Périmètre du Test (100 % Aléatoire)</label>
+                    <select id="testCategorySelect" class="select-input" onchange="rebuildTestPool()">
+                        <option value="all">🎲 Toutes les catégories (100 % Aléatoire)</option>
+                    </select>
+                </div>
+                <div style="flex:0 0 auto; min-width:170px;">
+                    <button type="button" class="btn btn-nav" style="padding:10px 14px; font-size:0.86rem;" onclick="rebuildTestPool()">🔀 Nouveau tirage</button>
+                </div>
             </div>
         </div>
 
         <div class="card" id="quizCard">
             <div id="quizQuestionView">
+                <!-- Affichage des catégories supprimé dans le Test des connaissances -->
                 <div class="badges-header">
                     <span class="badge" id="quizScoreBadge" style="background:#0284c7;">Score : 0 / 0</span>
-                    <span class="cat-badge" id="quizCategoryBadge">📂 ...</span>
                 </div>
-                <div style="font-size:0.86rem; color:#64748b; margin-top:4px;">Choisis la bonne traduction en arabe :</div>
+                <div style="font-size:0.88rem; color:#64748b; margin-top:4px;">Choisis la bonne traduction en arabe :</div>
                 <div class="word-main" style="margin: 14px 0;">
                     <span id="quizWordDe">...</span>
                     <button type="button" class="audio-btn" onclick="speakQuizWord()" title="Écouter">🔊</button>
@@ -754,7 +725,7 @@
                 <span class="badge" style="background:#16a34a; font-size:1rem; padding:7px 16px;">🏆 Test Terminé !</span>
                 <h2 id="quizFinalTitle" style="margin:14px 0; color:#0f172a;">Ton Score : 0 / 0</h2>
                 <p id="quizFinalSubtitle" style="color:#475569; font-size:0.92rem; margin-bottom:18px;"></p>
-                <button type="button" class="btn btn-nav" onclick="rebuildTestPool()">🔄 Recommencer le Test</button>
+                <button type="button" class="btn btn-nav" onclick="rebuildTestPool()">🔄 Recommencer le Test (100 % Aléatoire)</button>
             </div>
         </div>
     </div>
@@ -804,8 +775,8 @@
 
         <div class="card" id="listenCard">
             <div class="badges-header">
+                <span class="mini-cat-badge" id="listenCatBadge">📂 ...</span>
                 <span class="badge" id="listenTypeBadge">...</span>
-                <span class="cat-badge" id="listenCatBadge">📂 ...</span>
             </div>
 
             <div class="listen-steps">
@@ -829,54 +800,20 @@
     </div>
 
     <!-- ===================================================================== -->
-    <!-- VUE 4 : ADMIN (UNIQUEMENT POUR AYOUB - DEVICE LOCK & AJOUT QUOTIDIEN) -->
+    <!-- VUE 4 : ADMIN (UNIQUEMENT 1. ACCÈS UTILISATEURS - DEVICE LOCK)        -->
     <!-- ===================================================================== -->
     <div id="view-admin" style="display:none;">
-        <!-- Section 1 : Gestion des accès utilisateurs avec verrouillage automatique sur 1 seul appareil -->
         <div class="admin-section-box">
             <h4>🔐 1. Accès Utilisateurs (1 Mot de passe = 1 Seul Appareil autorisé)</h4>
-            <p style="font-size:0.82rem;color:#475569;margin-top:0;margin-bottom:10px;line-height:1.4;">
-                Chaque mot de passe invité se verrouille automatiquement sur le <b>1er appareil</b> connecté. Si le mot de passe est partagé à une autre personne, l'accès est bloqué.
+            <p style="font-size:0.84rem;color:#475569;margin-top:0;margin-bottom:12px;line-height:1.45;">
+                Crée un accès personnel avec un mot de passe. Lors de la première connexion, ce compte est verrouillé définitivement sur <b>cet unique appareil</b> (téléphone ou PC) : il ne pourra plus être utilisé sur un autre appareil.
             </p>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;">
-                <input type="text" id="newUserName" class="form-input" placeholder="Nom (ex: Mohammed)" style="font-size:0.85rem;">
-                <input type="text" id="newUserCode" class="form-input" placeholder="Mot de passe (ex: MED-2026)" style="font-size:0.85rem;">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
+                <input type="text" id="newUserName" class="form-input" placeholder="Nom (ex: Ayoub)" style="font-size:0.88rem;">
+                <input type="text" id="newUserCode" class="form-input" placeholder="Mot de passe (ex: AYOUB-2026)" style="font-size:0.88rem;">
             </div>
-            <button type="button" class="btn btn-nav" style="padding:10px;font-size:0.86rem;background:#0284c7;margin-bottom:12px;" onclick="createNewUserAccess()">➕ Créer cet accès personnel</button>
+            <button type="button" class="btn btn-nav" style="padding:11px;font-size:0.88rem;background:#0284c7;margin-bottom:14px;" onclick="createNewUserAccess()">➕ Créer cet accès personnel</button>
             <div id="usersListContainer"></div>
-        </div>
-
-        <!-- Section 2 : Ajout quotidien de mots avec création automatique de catégorie -->
-        <div class="admin-section-box" style="margin-bottom:0;">
-            <h4>📚 2. Ajouter un mot dans Data.json (Création automatique de catégorie)</h4>
-            <p style="font-size:0.8rem;color:#475569;margin-top:0;margin-bottom:10px;">
-                Choisis une catégorie existante ou écris le nom d'une <b>nouvelle catégorie</b> : elle sera créée automatiquement (0 crédit Build Netlify).
-            </p>
-            <div class="form-group">
-                <label class="field-label">Catégorie (existante ou nouvelle) :</label>
-                <input type="text" id="inCat" list="categoryDatalist" class="form-input" placeholder="Ex: Famille & Personnes ou Nouvelle Catégorie...">
-                <datalist id="categoryDatalist"></datalist>
-            </div>
-            <div class="form-group">
-                <label class="field-label">Mot en Allemand + Article :</label>
-                <input type="text" id="inDe" class="form-input" placeholder="Ex: das Land">
-            </div>
-            <div class="form-group">
-                <label class="field-label">Traduction en Arabe (الترجمة) :</label>
-                <input type="text" id="inAr" class="form-input" dir="rtl" placeholder="Ex: الدولة / البلد">
-            </div>
-            <div class="form-group">
-                <label class="field-label">Pluriel ou Type grammatical (الجمع / النوع) :</label>
-                <input type="text" id="inPl" class="form-input" placeholder="Ex: die Länder ou Verbe (فعل)">
-            </div>
-            <div class="form-group">
-                <label class="field-label">Synonyme / Contraire (optionnel) :</label>
-                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-                    <input type="text" id="inSyn" class="form-input" placeholder="Synonyme (ex: -)">
-                    <input type="text" id="inAnt" class="form-input" placeholder="Contraire (ex: -)">
-                </div>
-            </div>
-            <button type="button" class="btn btn-success" onclick="addDailyWord()">➕ Enregistrer dans Data.json</button>
         </div>
     </div>
 </div>
@@ -975,7 +912,7 @@ let isAdmin = false;
 let serverAvailable = true;
 
 // ============================================================================
-// 3. ÉTAT GLOBAL DES DONNÉES, CATÉGORIES DYNAMIQUES & VUES
+// 3. ÉTAT GLOBAL DES DONNÉES, CATÉGORIES DYNAMIQUES & TRI PROFESSIONNEL
 // ============================================================================
 const CORE_CATEGORIES = [
     "Famille & Personnes",
@@ -1000,8 +937,7 @@ let studyIndex = 0;
 let studyCategory = 'all';
 let studyType = 'all';
 
-// État Test des connaissances
-let testMode = 'random'; // 'random' | 'category'
+// État Test des connaissances (toujours 100 % aléatoire)
 let testPool = [];
 let testIndex = 0;
 let testScore = 0;
@@ -1028,7 +964,7 @@ function showToast(msg) {
 }
 
 // ============================================================================
-// 4. DÉTECTION AUTOMATIQUE DES CATÉGORIES & TYPES GRAMMATICAUX
+// 4. DÉTECTION AUTOMATIQUE DES CATÉGORIES, TRI PAR CATÉGORIE & TYPES GRAMMATICAUX
 // ============================================================================
 function normalizeWordItem(raw) {
     const de = String(raw?.de || '').trim();
@@ -1036,12 +972,43 @@ function normalizeWordItem(raw) {
     const pl = String(raw?.pl || '-').trim() || '-';
     const syn = String(raw?.syn || '-').trim() || '-';
     const ant = String(raw?.ant || '-').trim() || '-';
-    // Accepte "cat", "categorie" ou "category" dans Data.json
     let rawCat = String(raw?.cat || raw?.categorie || raw?.category || '').replace(/\s+/g, ' ').trim();
     if (!rawCat) {
         rawCat = "Qualités, Temps & Expressions";
     }
     return { de, ar, pl, syn, ant, cat: rawCat };
+}
+
+// Retire l'article allemand (der/die/das) uniquement pour comparer alphabétiquement
+function sortableGermanKey(deWord) {
+    return String(deWord || '')
+        .replace(/^(der|die|das)\s+/i, '')
+        .trim()
+        .toLocaleLowerCase('de');
+}
+
+function getCategoryOrderIndex(catName) {
+    const idx = dynamicCategories.indexOf(catName);
+    return idx === -1 ? 9999 : idx;
+}
+
+// Trie les mots par catégorie (Catégorie 1, puis Catégorie 2, etc.) puis par ordre alphabétique
+function sortWordsByCategoryAndAlpha(list) {
+    return [...list].sort((a, b) => {
+        const catDiff = getCategoryOrderIndex(a.cat) - getCategoryOrderIndex(b.cat);
+        if (catDiff !== 0) return catDiff;
+        return sortableGermanKey(a.de).localeCompare(sortableGermanKey(b.de), 'de', { sensitivity: 'base' });
+    });
+}
+
+// Mélange Fisher-Yates 100 % aléatoire
+function shuffleArray(arr) {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
 }
 
 function syncCategoriesFromData() {
@@ -1050,7 +1017,6 @@ function syncCategoriesFromData() {
         countMap.set(item.cat, (countMap.get(item.cat) || 0) + 1);
     }
 
-    // Conserve l'ordre logique des catégories principales puis ajoute automatiquement toute nouvelle catégorie trouvée dans Data.json
     const ordered = [];
     for (const c of CORE_CATEGORIES) {
         if (countMap.has(c)) {
@@ -1080,19 +1046,21 @@ function syncCategoriesFromData() {
     }
     studySel.value = (prevStudyVal === 'all' || dynamicCategories.includes(prevStudyVal)) ? prevStudyVal : 'all';
 
-    // 2. Peuple le sélecteur Test par Catégorie
+    // 2. Peuple le sélecteur Test des connaissances (Toutes les catégories OU Par catégorie, 100 % aléatoire)
     const testSel = document.getElementById('testCategorySelect');
     const prevTestVal = testSel.value;
     testSel.replaceChildren();
+    const optAllTest = document.createElement('option');
+    optAllTest.value = 'all';
+    optAllTest.textContent = `🎲 Toutes les catégories — 100 % Aléatoire (${vocabulary.length} mots)`;
+    testSel.appendChild(optAllTest);
     for (const c of dynamicCategories) {
         const opt = document.createElement('option');
         opt.value = c;
-        opt.textContent = `${c} (${countMap.get(c)} mots)`;
+        opt.textContent = `📂 ${c} — 100 % Aléatoire (${countMap.get(c)} mots)`;
         testSel.appendChild(opt);
     }
-    if (prevTestVal && dynamicCategories.includes(prevTestVal)) {
-        testSel.value = prevTestVal;
-    }
+    testSel.value = (prevTestVal === 'all' || dynamicCategories.includes(prevTestVal)) ? prevTestVal : 'all';
 
     // 3. Peuple le sélecteur Écoute
     const listenSel = document.getElementById('listenCategorySelect');
@@ -1109,17 +1077,6 @@ function syncCategoriesFromData() {
         listenSel.appendChild(opt);
     }
     listenSel.value = (prevListenVal === 'all' || dynamicCategories.includes(prevListenVal)) ? prevListenVal : 'all';
-
-    // 4. Peuple le datalist Admin
-    const dl = document.getElementById('categoryDatalist');
-    if (dl) {
-        dl.replaceChildren();
-        for (const c of dynamicCategories) {
-            const opt = document.createElement('option');
-            opt.value = c;
-            dl.appendChild(opt);
-        }
-    }
 }
 
 function getWordTypeMeta(item) {
@@ -1128,7 +1085,7 @@ function getWordTypeMeta(item) {
     const plLower = pl.toLowerCase();
 
     if (de.startsWith('das ') && plLower.includes('verbe')) {
-        return { key: 'nom', badge: '🟢 Nom (اسم) / Verbe (فعل)', shortLabel: 'Nom / Verbe', color: '#16a34a' };
+        return { key: 'nom', generalType: 'nom', badge: '🟢 Nom (اسم) / Verbe (فعل)', shortLabel: 'Nom / Verbe', color: '#16a34a' };
     }
     if (de.startsWith('der ')) {
         return { key: 'der', generalType: 'nom', badge: '🔵 Nom Masculin - der (اسم مذكر)', shortLabel: 'der (اسم مذكر)', color: '#2563eb' };
@@ -1146,7 +1103,7 @@ function getWordTypeMeta(item) {
     let label = pl;
     if (!label || label === '-') {
         label = 'Expression / Autre (تعبير / أخرى)';
-    } else if (!/[\u0600-\u06FF]/.test(label)) {
+    } else if (!/[؀-ۿ]/.test(label)) {
         if (plLower.includes('adjectif') && plLower.includes('adverbe')) label = `${pl} (صفة / ظرف)`;
         else if (plLower.includes('adjectif')) label = `${pl} (صفة)`;
         else if (plLower.includes('adverbe') && plLower.includes('conjonction')) label = `${pl} (ظرف / أداة ربط)`;
@@ -1212,7 +1169,7 @@ function switchView(viewName) {
 }
 
 // ============================================================================
-// 6. VUE 1 : ÉTUDE (CATÉGORIES, TYPE GRAMMATICAL & RECHERCHE DE/AR)
+// 6. VUE 1 : ÉTUDE (CATÉGORIES EN MINI EN HAUT + LISTE TRIÉE PAR CATÉGORIE)
 // ============================================================================
 function setStudyTypeFilter(typeKey) {
     studyType = typeKey;
@@ -1225,7 +1182,7 @@ function applyStudyFilters() {
     studyCategory = document.getElementById('studyCategorySelect').value || 'all';
     const q = document.getElementById('studySearchInput').value.trim().toLowerCase();
 
-    studyFilteredList = vocabulary.filter(w => {
+    const rawFiltered = vocabulary.filter(w => {
         if (studyCategory !== 'all' && w.cat !== studyCategory) return false;
 
         if (studyType !== 'all') {
@@ -1243,9 +1200,12 @@ function applyStudyFilters() {
         return true;
     });
 
+    // Trie systématiquement les mots par catégorie puis par ordre alphabétique
+    studyFilteredList = sortWordsByCategoryAndAlpha(rawFiltered);
     studyIndex = 0;
+
     document.getElementById('studyActiveCatLabel').textContent =
-        studyCategory === 'all' ? 'Toutes les catégories' : `📂 ${studyCategory}`;
+        studyCategory === 'all' ? 'Toutes les catégories (triées)' : `📂 ${studyCategory}`;
     renderStudyCard();
     buildStudyList();
 }
@@ -1255,7 +1215,6 @@ function renderStudyCard() {
     if (!studyFilteredList.length) {
         document.getElementById('wordDe').textContent = 'Aucun mot trouvé';
         document.getElementById('wordAr').textContent = '-';
-        document.getElementById('wordCatDetail').textContent = '-';
         document.getElementById('wordTypeDetail').textContent = '-';
         document.getElementById('wordPl').textContent = '-';
         document.getElementById('wordSyn').textContent = '-';
@@ -1274,7 +1233,6 @@ function renderStudyCard() {
 
     document.getElementById('wordDe').textContent = item.de;
     document.getElementById('wordAr').textContent = item.ar;
-    document.getElementById('wordCatDetail').textContent = item.cat;
     document.getElementById('wordTypeDetail').textContent = meta.shortLabel;
     document.getElementById('wordPl').textContent = item.pl;
     document.getElementById('wordSyn').textContent = item.syn;
@@ -1317,104 +1275,67 @@ function speakCurrentStudyWord() {
     playGermanAudio(studyFilteredList[studyIndex].de);
 }
 
+// Affiche la liste des mots triée catégorie après catégorie, avec en-tête de section pour chaque catégorie
 function buildStudyList() {
     const container = document.getElementById('wordListContainer');
     container.replaceChildren();
-    studyFilteredList.forEach((item, idx) => {
-        const div = document.createElement('div');
-        div.className = 'list-item';
-        div.onclick = () => {
-            studyIndex = idx;
-            document.getElementById('detailsBox').classList.add('show');
-            renderStudyCard();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        };
-        const meta = getWordTypeMeta(item);
-        div.innerHTML = `
-            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-                <b>${idx + 1}. ${item.de}</b>
-                <span class="list-pill" style="background:${meta.color}">${meta.shortLabel}</span>
-                <span class="list-cat-tag">${item.cat}</span>
-            </div>
-            <span style="color:#475569;font-weight:600;direction:rtl;">${item.ar}</span>
-        `;
-        container.appendChild(div);
-    });
-}
 
-// ============================================================================
-// 7. VUE 2 : TEST DES CONNAISSANCES (100% ALÉATOIRE / PAR CATÉGORIE + RECHERCHE DE/AR)
-// ============================================================================
-function setTestMode(mode) {
-    testMode = mode;
-    document.getElementById('btnTestModeRandom').classList.toggle('active', mode === 'random');
-    document.getElementById('btnTestModeCategory').classList.toggle('active', mode === 'category');
-    document.getElementById('testCategoryWrapper').style.display = (mode === 'category') ? 'block' : 'none';
-    rebuildTestPool();
-}
-
-function getBaseTestScope() {
-    if (testMode === 'category') {
-        const chosenCat = document.getElementById('testCategorySelect').value;
-        return vocabulary.filter(w => w.cat === chosenCat);
-    }
-    return [...vocabulary];
-}
-
-function onTestSearchInput() {
-    const q = document.getElementById('testSearchInput').value.trim().toLowerCase();
-    const matchesBox = document.getElementById('testSearchMatchesBox');
-    const baseScope = getBaseTestScope();
-
-    if (!q) {
-        matchesBox.classList.remove('open');
-        matchesBox.replaceChildren();
-        rebuildTestPool();
+    if (!studyFilteredList.length) {
+        container.innerHTML = '<div style="padding:16px;text-align:center;color:#64748b;font-size:0.9rem;">Aucun mot à afficher.</div>';
         return;
     }
 
-    const matched = baseScope.filter(w =>
-        w.de.toLowerCase().includes(q) ||
-        w.ar.toLowerCase().includes(q) ||
-        w.pl.toLowerCase().includes(q)
-    );
+    // Regroupe les mots déjà triés par catégorie
+    const groups = new Map();
+    studyFilteredList.forEach((item, globalIdx) => {
+        if (!groups.has(item.cat)) {
+            groups.set(item.cat, []);
+        }
+        groups.get(item.cat).push({ item, globalIdx });
+    });
 
-    matchesBox.replaceChildren();
-    if (matched.length > 0) {
-        matchesBox.classList.add('open');
-        matched.slice(0, 20).forEach(m => {
-            const row = document.createElement('div');
-            row.className = 'search-match-item';
-            row.innerHTML = `<span><b>${m.de}</b> <small style="color:#64748b;">(${m.cat})</small></span><span style="direction:rtl;color:#1d4ed8;font-weight:bold;">${m.ar}</span>`;
-            row.onclick = () => {
-                // Place ce mot en tête du test immédiatement
-                testPool = [m, ...matched.filter(x => x.de !== m.de)];
-                testIndex = 0;
-                renderTestQuestion();
-                matchesBox.classList.remove('open');
+    let catNumber = 0;
+    for (const [catName, entries] of groups.entries()) {
+        catNumber++;
+        const headerDiv = document.createElement('div');
+        headerDiv.className = 'list-cat-group-header';
+        headerDiv.innerHTML = `<span>📂 ${catNumber}. ${catName}</span><span class="list-cat-count">${entries.length} mot${entries.length > 1 ? 's' : ''}</span>`;
+        container.appendChild(headerDiv);
+
+        entries.forEach(({ item, globalIdx }, idxInCat) => {
+            const div = document.createElement('div');
+            div.className = 'list-item';
+            div.onclick = () => {
+                studyIndex = globalIdx;
+                document.getElementById('detailsBox').classList.add('show');
+                renderStudyCard();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
             };
-            matchesBox.appendChild(row);
+            const meta = getWordTypeMeta(item);
+            div.innerHTML = `
+                <div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;">
+                    <span style="color:#64748b;font-size:0.8rem;font-weight:700;">${idxInCat + 1}.</span>
+                    <b>${item.de}</b>
+                    <span class="list-pill" style="background:${meta.color}">${meta.shortLabel}</span>
+                </div>
+                <span style="color:#334155;font-weight:700;direction:rtl;">${item.ar}</span>
+            `;
+            container.appendChild(div);
         });
-    } else {
-        matchesBox.classList.remove('open');
     }
-
-    // Met à jour le pool de test avec les mots correspondants à la recherche
-    testPool = [...matched].sort(() => Math.random() - 0.5);
-    testIndex = 0;
-    testScore = 0;
-    testAnswered = 0;
-    renderTestQuestion();
 }
 
+// ============================================================================
+// 7. VUE 2 : TEST DES CONNAISSANCES (100 % ALÉATOIRE, SANS AFFICHAGE CATÉGORIE NI RECHERCHE)
+// ============================================================================
 function rebuildTestPool() {
-    const q = document.getElementById('testSearchInput').value.trim().toLowerCase();
-    const baseScope = getBaseTestScope();
-    const filtered = q
-        ? baseScope.filter(w => w.de.toLowerCase().includes(q) || w.ar.toLowerCase().includes(q))
-        : baseScope;
+    const selectedCat = document.getElementById('testCategorySelect').value || 'all';
+    const baseScope = (selectedCat === 'all')
+        ? [...vocabulary]
+        : vocabulary.filter(w => w.cat === selectedCat);
 
-    testPool = [...filtered].sort(() => Math.random() - 0.5);
+    // Toujours 100 % aléatoire (avec toutes les catégories ou par catégorie)
+    testPool = shuffleArray(baseScope);
     testIndex = 0;
     testScore = 0;
     testAnswered = 0;
@@ -1431,8 +1352,7 @@ function renderTestQuestion() {
         qView.style.display = 'block';
         rView.style.display = 'none';
         document.getElementById('quizScoreBadge').textContent = 'Score : 0 / 0';
-        document.getElementById('quizCategoryBadge').textContent = 'Aucun mot trouvé';
-        document.getElementById('quizWordDe').textContent = 'Aucun résultat';
+        document.getElementById('quizWordDe').textContent = 'Aucun mot disponible';
         document.getElementById('quizOptionsContainer').replaceChildren();
         document.getElementById('quizNextBox').style.display = 'none';
         return;
@@ -1442,11 +1362,12 @@ function renderTestQuestion() {
         qView.style.display = 'none';
         rView.style.display = 'block';
         const pct = Math.round((testScore / testPool.length) * 100);
+        const selectedCat = document.getElementById('testCategorySelect').value;
         document.getElementById('quizFinalTitle').textContent = `Ton Score : ${testScore} / ${testPool.length} (${pct} %)`;
         document.getElementById('quizFinalSubtitle').textContent =
-            testMode === 'category'
-                ? `Catégorie testée : ${document.getElementById('testCategorySelect').value}`
-                : 'Mode : Test 100 % Aléatoire sur l’ensemble du dictionnaire';
+            selectedCat === 'all'
+                ? 'Test 100 % Aléatoire terminé sur toutes les catégories.'
+                : `Test 100 % Aléatoire terminé sur la catégorie : ${selectedCat}`;
         return;
     }
 
@@ -1456,15 +1377,13 @@ function renderTestQuestion() {
     const currentWord = testPool[testIndex];
     const meta = getWordTypeMeta(currentWord);
 
-    document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (${testIndex + 1}/${testPool.length})`;
-    document.getElementById('quizCategoryBadge').textContent = `📂 ${currentWord.cat}`;
+    document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (Question ${testIndex + 1}/${testPool.length})`;
     document.getElementById('quizCard').style.borderTopColor = meta.color;
     document.getElementById('quizWordDe').textContent = currentWord.de;
     document.getElementById('quizNextBox').style.display = 'none';
 
-    // Génère toujours 3 distracteurs valides depuis tout le vocabulaire même si la recherche/catégorie a peu de mots
-    const wrongPool = vocabulary.filter(w => w.ar !== currentWord.ar).sort(() => Math.random() - 0.5).slice(0, 3);
-    const options = [...wrongPool, currentWord].sort(() => Math.random() - 0.5);
+    const wrongPool = shuffleArray(vocabulary.filter(w => w.ar !== currentWord.ar)).slice(0, 3);
+    const options = shuffleArray([...wrongPool, currentWord]);
 
     const container = document.getElementById('quizOptionsContainer');
     container.replaceChildren();
@@ -1486,7 +1405,7 @@ function renderTestQuestion() {
                 b.classList.add('wrong');
                 showToast('❌ Mauvaise réponse !');
             }
-            document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (${testIndex + 1}/${testPool.length})`;
+            document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (Question ${testIndex + 1}/${testPool.length})`;
             document.getElementById('quizNextBox').style.display = 'block';
         };
         container.appendChild(b);
@@ -1513,7 +1432,7 @@ function applyListenFilters() {
     const catVal = document.getElementById('listenCategorySelect').value || 'all';
     const typeVal = document.getElementById('listenTypeSelect').value || 'all';
 
-    listenFilteredList = vocabulary.filter(w => {
+    const rawListen = vocabulary.filter(w => {
         if (catVal !== 'all' && w.cat !== catVal) return false;
         if (typeVal !== 'all') {
             const meta = getWordTypeMeta(w);
@@ -1522,6 +1441,7 @@ function applyListenFilters() {
         return true;
     });
 
+    listenFilteredList = sortWordsByCategoryAndAlpha(rawListen);
     listenIndex = 0;
     renderListenCard();
     if (wasPlaying && listenFilteredList.length > 0) {
@@ -1636,7 +1556,6 @@ function playListenSequence() {
     playGermanAudio(item.de, () => {
         if (!isContinuousPlaying) return;
 
-        // Vérifie si le mot possède un pluriel allemand (der / die / das ...)
         const hasGermanPlural = readPlural && item.pl &&
             (item.pl.startsWith('die ') || item.pl.startsWith('der ') || item.pl.startsWith('das '));
 
@@ -1770,7 +1689,6 @@ function playGermanAudio(rawWord, onEndedCallback) {
 }
 
 function playArabicAudio(rawArabic, onEndedCallback) {
-    // Nettoie les parenthèses explicatives pour une prononciation arabe fluide
     const cleanAr = String(rawArabic || '')
         .replace(/\(.*?\)/g, '')
         .replace(/\//g, ' ، ')
@@ -1823,7 +1741,7 @@ function playArabicAudio(rawArabic, onEndedCallback) {
 }
 
 // ============================================================================
-// 10. AUTHENTIFICATION, SYNCHRONISATION & PANNEAU ADMIN
+// 10. AUTHENTIFICATION, SYNCHRONISATION & PANNEAU ADMIN (UTILISATEURS UNIQUEMENT)
 // ============================================================================
 async function directGithubRead(filePath) {
     for (const br of ['main', 'master']) {
@@ -2049,7 +1967,15 @@ function renderUsersAdminList() {
         meta.innerHTML = `<div><b>👤 ${u.label || 'Utilisateur'}</b> — Mot de passe : <code style="background:#e2e8f0;padding:2px 6px;border-radius:4px;font-weight:bold;">${u.code}</code></div>${lockHtml}`;
 
         const actions = document.createElement('div');
-        actions.style.cssText = 'display:flex;gap:6px;';
+        actions.style.cssText = 'display:flex;gap:6px;flex-wrap:wrap;';
+
+        const editPwdBtn = document.createElement('button');
+        editPwdBtn.type = 'button';
+        editPwdBtn.className = 'small-btn';
+        editPwdBtn.style.background = '#2563eb';
+        editPwdBtn.textContent = '✏️ Modifier MDP';
+        editPwdBtn.onclick = () => changeUserPassword(idx);
+        actions.appendChild(editPwdBtn);
 
         if (isLocked) {
             const resetBtn = document.createElement('button');
@@ -2136,6 +2062,24 @@ async function createNewUserAccess() {
     await saveUsersListToServer(`Ajout accès personnel pour ${label}`);
 }
 
+async function changeUserPassword(idx) {
+    if (!isAdmin || !usersList[idx]) return;
+    const target = usersList[idx];
+    const newCode = prompt(`Nouveau mot de passe pour ${target.label} :`, target.code);
+    if (newCode === null) return;
+    const trimmed = newCode.trim();
+    if (!trimmed) {
+        showToast('⚠️ Le mot de passe ne peut pas être vide.');
+        return;
+    }
+    if (usersList.some((u, i) => i !== idx && u.code.toLowerCase() === trimmed.toLowerCase())) {
+        showToast('⚠️ Ce mot de passe est déjà utilisé par un autre compte.');
+        return;
+    }
+    target.code = trimmed;
+    await saveUsersListToServer(`Modification mot de passe pour ${target.label}`);
+}
+
 async function resetUserDeviceLock(idx) {
     if (!isAdmin || !usersList[idx]) return;
     usersList[idx].deviceId = null;
@@ -2148,68 +2092,6 @@ async function deleteUserAccess(idx) {
     if (!isAdmin || !usersList[idx]) return;
     const removed = usersList.splice(idx, 1)[0];
     await saveUsersListToServer(`Révocation accès de ${removed.label}`);
-}
-
-// Gestion Admin : Ajout quotidien de mot avec création automatique de catégorie
-async function addDailyWord() {
-    if (!isAdmin) return;
-    const cat = document.getElementById('inCat').value.replace(/\s+/g, ' ').trim() || 'Qualités, Temps & Expressions';
-    const de = document.getElementById('inDe').value.trim();
-    const ar = document.getElementById('inAr').value.trim();
-    const pl = document.getElementById('inPl').value.trim() || '-';
-    const syn = document.getElementById('inSyn').value.trim() || '-';
-    const ant = document.getElementById('inAnt').value.trim() || '-';
-
-    if (!de || !ar) {
-        showToast('⚠️ Remplis le mot allemand et la traduction arabe.');
-        return;
-    }
-
-    const isNewCategory = !dynamicCategories.includes(cat);
-    const existingIdx = vocabulary.findIndex(w => w.de.toLowerCase() === de.toLowerCase());
-    if (existingIdx > -1) {
-        vocabulary[existingIdx] = { de, ar, pl, syn, ant, cat };
-    } else {
-        vocabulary.unshift({ de, ar, pl, syn, ant, cat });
-    }
-
-    ['inDe', 'inAr', 'inPl', 'inSyn', 'inAnt'].forEach(id => document.getElementById(id).value = '');
-    syncCategoriesFromData();
-    applyStudyFilters();
-    rebuildTestPool();
-    applyListenFilters();
-
-    const msg = isNewCategory
-        ? `Mot « ${de} » ajouté + nouvelle catégorie « ${cat} » créée`
-        : `Mot « ${de} » ajouté dans « ${cat} »`;
-
-    try {
-        document.getElementById('syncBadge').textContent = '⏳ Sauvegarde Data.json...';
-        if (serverAvailable) {
-            const headers = {
-                'Content-Type': 'application/json',
-                'x-access-code': sessionCode,
-                'x-device-id': CURRENT_DEVICE_ID
-            };
-            if (localGhToken) headers['x-gh-token'] = localGhToken;
-            const res = await fetch('/api/vocab', {
-                method: 'PUT',
-                headers,
-                body: JSON.stringify({ vocabulary, commitMsg: msg })
-            });
-            if (res.ok) {
-                document.getElementById('syncBadge').textContent = '✅ Data.json mis à jour (0 crédit Build)';
-                showToast('✅ ' + msg);
-                return;
-            }
-        }
-        await directGithubWrite('Data.json', vocabulary, msg);
-        document.getElementById('syncBadge').textContent = '✅ Data.json mis à jour';
-        showToast('✅ ' + msg);
-    } catch (err) {
-        document.getElementById('syncBadge').textContent = '⚠️ Erreur sauvegarde GitHub';
-        showToast('⚠️ ' + err.message);
-    }
 }
 
 if (sessionCode) {
