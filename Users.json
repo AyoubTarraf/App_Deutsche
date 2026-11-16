@@ -11,9 +11,9 @@
     {
       "code": "123456",
       "label": "Hussin",
-      "deviceId": null,
-      "deviceInfo": null,
-      "lockedAt": null,
+      "deviceId": "DEV-4E217299-755721a0-f9c3-4043-884b-857e70007795",
+      "deviceInfo": "Android (Chrome - 384x832)",
+      "lockedAt": "2026-11-16 11:15",
       "active": true
     }
   ]
