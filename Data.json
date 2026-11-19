@@ -1,5 +1,197 @@
 [
   {
+    "de": "das Deutschsprachinstitut",
+    "ar": "معهد اللغة الألمانية",
+    "pl": "die Deutschsprachinstitute",
+    "syn": "der Sprachkurs",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "die Studiengebühren",
+    "ar": "الرسوم الدراسية / تكاليف الدراسة",
+    "pl": "die Studiengebühren (Pluriel)",
+    "syn": "die Kosten",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "neu",
+    "ar": "جديد",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "alt",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "abschließen",
+    "ar": "يُنهي / يُكمل / يُتمّ / يغلق بالمفتاح",
+    "pl": "Verbe (فعل)",
+    "syn": "beenden / aufhören / enden",
+    "ant": "anfangen / beginnen",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "beenden",
+    "ar": "يُنهي / يُتمّ",
+    "pl": "Verbe (فعل)",
+    "syn": "abschließen / aufhören / enden",
+    "ant": "anfangen / beginnen",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "die Magisterarbeit",
+    "ar": "رسالة الماجستير / أطروحة الماستر",
+    "pl": "die Magisterarbeiten",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "Er schließt das Studium ab",
+    "ar": "هو يُنهي الدراسة / يتخرج",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "das Schreiben",
+    "ar": "الكتابة / الرسالة",
+    "pl": "die Schreiben",
+    "syn": "schreiben",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "der Sand",
+    "ar": "الرمل",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "der Strand",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "am Strand",
+    "ar": "على الشاطئ / في الشاطئ",
+    "pl": "Expression (تعبير)",
+    "syn": "der Strand",
+    "ant": "-",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "das Erinnerungsfoto",
+    "ar": "صورة تذكارية",
+    "pl": "die Erinnerungsfotos",
+    "syn": "das Foto / das Bild",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "zurückfahren",
+    "ar": "يعود / يرجع (بواسطة وسيلة نقل)",
+    "pl": "Verbe (فعل)",
+    "syn": "fahren",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "die Sehenswürdigkeiten",
+    "ar": "المعالم السياحية / الأماكن الجديرة بالمشاهدة",
+    "pl": "die Sehenswürdigkeiten (Pluriel)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "leer",
+    "ar": "فارغ / خالٍ",
+    "pl": "Adjectif (صفة)",
+    "syn": "frei",
+    "ant": "besetzt",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "der Wahnsinn",
+    "ar": "الجنون / شيء لا يُصدق",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "wahnsinnig",
+    "ar": "مجنون / هائل / بشكل جنوني",
+    "pl": "Adjectif / Adverbe",
+    "syn": "verrückt",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "verrückt",
+    "ar": "مجنون / غريب الأطوار",
+    "pl": "Adjectif (صفة)",
+    "syn": "wahnsinnig",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Feier",
+    "ar": "الحفلة / الاحتفال",
+    "pl": "die Feiern",
+    "syn": "das Fest",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "das Fest",
+    "ar": "العيد / الحفل / المهرجان",
+    "pl": "die Feste",
+    "syn": "die Feier",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "so",
+    "ar": "هكذا / جداً / إذن",
+    "pl": "Adverbe (ظرف)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "abstrakt",
+    "ar": "مجرد / نظري / غير ملموس",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "konkret",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "konkret",
+    "ar": "ملموس / محدد / واقعي",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "abstrakt",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "langweilig",
+    "ar": "مملّ",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "toll / super / wunderbar",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "das Studienfach",
+    "ar": "التخصص الدراسي / المادة الدراسية",
+    "pl": "die Studienfächer",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
     "de": "laut",
     "ar": "صاخب / بصوت عالي",
     "pl": "Adjectif / Adverbe",
