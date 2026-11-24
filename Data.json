@@ -1,5 +1,96 @@
 [
   {
+    "de": "bauen",
+    "ar": "يبني",
+    "pl": "Verbe (فعل)",
+    "syn": "errichten / konstruieren",
+    "ant": "abreißen / zerstören"
+  },
+  {
+    "de": "der Baumeister",
+    "ar": "المهندس المعماري / معلم البناء",
+    "pl": "die Baumeister",
+    "syn": "der Architekt",
+    "ant": "-"
+  },
+  {
+    "de": "der Blumenstrauß",
+    "ar": "باقة ورد / زهور",
+    "pl": "die Blumensträuße",
+    "syn": "der Strauß",
+    "ant": "-"
+  },
+  {
+    "de": "vorbereiten",
+    "ar": "يُحضّر / يُجهّز",
+    "pl": "Verbe (فعل)",
+    "syn": "planen / organisieren",
+    "ant": "-"
+  },
+  {
+    "de": "zubereiten",
+    "ar": "يُحضّر (الطعام أو الشراب)",
+    "pl": "Verbe (فعل)",
+    "syn": "kochen / anrichten",
+    "ant": "-"
+  },
+  {
+    "de": "das Neujahr",
+    "ar": "رأس السنة الجديدة",
+    "pl": "Sans pluriel",
+    "syn": "der Jahreswechsel",
+    "ant": "-"
+  },
+  {
+    "de": "die Weihnachten",
+    "ar": "عيد الميلاد (الكريسماس)",
+    "pl": "die Weihnachten (Pluriel)",
+    "syn": "das Weihnachtsfest",
+    "ant": "-"
+  },
+  {
+    "de": "die Hochzeit",
+    "ar": "حفل الزفاف / العرس",
+    "pl": "die Hochzeiten",
+    "syn": "die Heirat / die Trauung",
+    "ant": "die Scheidung"
+  },
+  {
+    "de": "unterstützen",
+    "ar": "يدعم / يساند / يساعد",
+    "pl": "Verbe (فعل)",
+    "syn": "helfen / fördern",
+    "ant": "behindern"
+  },
+  {
+    "de": "die Unterstützung",
+    "ar": "الدعم / المساندة",
+    "pl": "die Unterstützungen",
+    "syn": "die Hilfe / der Beistand",
+    "ant": "-"
+  },
+  {
+    "de": "die Hilfe",
+    "ar": "المساعدة",
+    "pl": "die Hilfen",
+    "syn": "die Unterstützung",
+    "ant": "-"
+  },
+  {
+    "de": "bei",
+    "ar": "عند / لدى / بجانب",
+    "pl": "Préposition (حرف جر)",
+    "syn": "neben / in der Nähe von",
+    "ant": "-"
+  },
+  {
+    "de": "begegnen",
+    "ar": "يلتقي بـ / يصادف",
+    "pl": "Verbe (فعل)",
+    "syn": "treffen",
+    "ant": "meiden / ausweichen"
+  },
+  {
     "de": "das Deutschsprachinstitut",
     "ar": "معهد اللغة الألمانية",
     "pl": "die Deutschsprachinstitute",
