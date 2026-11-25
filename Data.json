@@ -1,5 +1,445 @@
 [
   {
+    "de": "überhaupt",
+    "ar": "على الإطلاق / عموماً",
+    "pl": "Adverbe (ظرف)",
+    "syn": "absolut nicht / gar nicht",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "absolut nicht",
+    "ar": "مطلقاً لا / أبداً",
+    "pl": "Expression (تعبير)",
+    "syn": "gar nicht / überhaupt nicht",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "gar nicht",
+    "ar": "على الإطلاق / بتاتاً",
+    "pl": "Expression (تعبير)",
+    "syn": "absolut nicht / überhaupt nicht",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Er ist überhaupt nicht dumm",
+    "ar": "هو ليس غبياً على الإطلاق",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "Ich habe überhaupt keine Zeit",
+    "ar": "ليس لدي أي وقت على الإطلاق",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "zurück",
+    "ar": "إلى الوراء / عودة / رجوع",
+    "pl": "Adverbe (ظرف)",
+    "syn": "hin und zurück",
+    "ant": "hin",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "kostenlos",
+    "ar": "مجاني / بدون تكلفة",
+    "pl": "Adjectif (صفة)",
+    "syn": "gratis / umsonst",
+    "ant": "teuer / kostenpflichtig",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "gratis",
+    "ar": "مجاناً",
+    "pl": "Adjectif / Adverbe",
+    "syn": "kostenlos / umsonst",
+    "ant": "kostenpflichtig",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "umsonst",
+    "ar": "مجاناً / دون جدوى",
+    "pl": "Adverbe (ظرف)",
+    "syn": "kostenlos / gratis",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "überall",
+    "ar": "في كل مكان",
+    "pl": "Adverbe (ظرف)",
+    "syn": "-",
+    "ant": "nirgends",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "hin und zurück",
+    "ar": "ذهاباً وإياباً",
+    "pl": "Expression (تعبير)",
+    "syn": "zurück",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "ein technisches Problem",
+    "ar": "مشكلة تقنية / عطل فني",
+    "pl": "Expression (تعبير)",
+    "syn": "das Problem",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Jahreszeiten",
+    "ar": "فصول السنة",
+    "pl": "die Jahreszeiten (Pluriel)",
+    "syn": "die Jahreszeit",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "vor allem",
+    "ar": "قبل كل شيء / خصوصاً",
+    "pl": "Expression (تعبير)",
+    "syn": "besonders",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "besonders",
+    "ar": "خصوصاً / بشكل خاص",
+    "pl": "Adverbe (ظرف)",
+    "syn": "vor allem",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "der Berg",
+    "ar": "الجبل",
+    "pl": "die Berge",
+    "syn": "-",
+    "ant": "das Tal",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "von neuem",
+    "ar": "من جديد / مجدداً",
+    "pl": "Expression (تعبير)",
+    "syn": "wieder / noch einmal",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "die Ferien",
+    "ar": "العطلة / الإجازة",
+    "pl": "die Ferien (Pluriel)",
+    "syn": "der Urlaub",
+    "ant": "die Arbeit / der Unterricht",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "der Ausflug",
+    "ar": "النزهة / الرحلة القصيرة",
+    "pl": "die Ausflüge",
+    "syn": "die Reise",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "der Wald",
+    "ar": "الغابة",
+    "pl": "die Wälder",
+    "syn": "-",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "tagsüber",
+    "ar": "خلال النهار / نهاراً",
+    "pl": "Adverbe (ظرف)",
+    "syn": "-",
+    "ant": "nachts",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "der Vogel",
+    "ar": "الطائر / العصفور",
+    "pl": "die Vögel",
+    "syn": "-",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "unaufhörlich",
+    "ar": "بلا توقف / باستمرار",
+    "pl": "Adjectif / Adverbe",
+    "syn": "immer / ständig",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "genießen",
+    "ar": "يستمتع بـ",
+    "pl": "Verbe (فعل)",
+    "syn": "sich freuen",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "traurig",
+    "ar": "حزين",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "glücklich / fröhlich",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "der Wind",
+    "ar": "الريح / الرياح",
+    "pl": "die Winde",
+    "syn": "-",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "das Tor",
+    "ar": "البوابة الكبيرة / الهدف (في الرياضة)",
+    "pl": "die Tore",
+    "syn": "die Tür",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "weinend",
+    "ar": "باكياً / وهو يبكي",
+    "pl": "Adjectif / Partizip I",
+    "syn": "traurig",
+    "ant": "lachend",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "unbedingt",
+    "ar": "حتماً / بكل تأكيد / لا بد منه",
+    "pl": "Adverbe (ظرف)",
+    "syn": "absolut / auf jeden Fall",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "vorbei",
+    "ar": "انتهى / مضى / مارّاً بـ",
+    "pl": "Adverbe (ظرف)",
+    "syn": "beendet / vergangen",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "der Schalter",
+    "ar": "الشباك (شباك التذاكر أو الاستعلامات)",
+    "pl": "die Schalter",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "Ich brauche Informationen am Schalter",
+    "ar": "أحتاج إلى معلومات في الشباك",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "tanken",
+    "ar": "يتزود بالوقود",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "der Tank",
+    "ar": "خزان الوقود",
+    "pl": "die Tanks",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "das Schild",
+    "ar": "اللافتة / اللوحة الإرشادية",
+    "pl": "die Schilder",
+    "syn": "das Verkehrsschild",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "das Verkehrsschild",
+    "ar": "إشارة المرور / لافتة مرورية",
+    "pl": "die Verkehrsschilder",
+    "syn": "das Schild",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "abfahren",
+    "ar": "ينطلق / يغادر",
+    "pl": "Verbe (فعل)",
+    "syn": "losfahren / starten",
+    "ant": "ankommen",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "die Abfahrt",
+    "ar": "الانطلاق / المغادرة",
+    "pl": "die Abfahrten",
+    "syn": "die Abreise",
+    "ant": "die Ankunft",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "der Abflug",
+    "ar": "إقلاع الطائرة / المغادرة جواً",
+    "pl": "die Abflüge",
+    "syn": "die Abfahrt",
+    "ant": "die Landung / die Ankunft",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "die Landung",
+    "ar": "الهبوط (للطائرة)",
+    "pl": "die Landungen",
+    "syn": "die Ankunft",
+    "ant": "der Abflug",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "die Sicherheit",
+    "ar": "الأمن / السلامة / الأمان",
+    "pl": "die Sicherheiten",
+    "syn": "-",
+    "ant": "die Gefahr",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "parken",
+    "ar": "يركن السيارة / يوقف السيارة",
+    "pl": "Verbe (فعل)",
+    "syn": "abstellen",
+    "ant": "fahren",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "abstellen",
+    "ar": "يركن / يوقف (السيارة أو الدراجة) / يطفئ",
+    "pl": "Verbe (فعل)",
+    "syn": "parken",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "Er stellt seinen Wagen immer vor dem Garten ab",
+    "ar": "هو يركن سيارته دائماً أمام الحديقة",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "einsteigen",
+    "ar": "يركب / يصعد (إلى القطار أو الحافلة)",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "aussteigen",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "aussteigen",
+    "ar": "ينزل (من القطار أو الحافلة)",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "einsteigen",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "umsteigen",
+    "ar": "يغيّر المواصلات (ينتقل من قطار/حافلة إلى أخرى)",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "Ich steige in Kenitra ein",
+    "ar": "أركب (القطار) في القنيطرة",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "Ich steige in Sidi Kacem um",
+    "ar": "أغيّر القطار في سيدي قاسم",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "Ich steige in Fes aus",
+    "ar": "أنزل (من القطار) في فاس",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "voll",
+    "ar": "ممتلئ",
+    "pl": "Adjectif (صفة)",
+    "syn": "satt",
+    "ant": "leer",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "leer",
+    "ar": "فارغ",
+    "pl": "Adjectif (صفة)",
+    "syn": "frei",
+    "ant": "voll / besetzt",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Verspätung",
+    "ar": "التأخر / التأخير",
+    "pl": "die Verspätungen",
+    "syn": "-",
+    "ant": "die Pünktlichkeit",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "spät",
+    "ar": "متأخر",
+    "pl": "Adjectif / Adverbe",
+    "syn": "später",
+    "ant": "früh / pünktlich",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "früh",
+    "ar": "مبكر / مبكراً",
+    "pl": "Adjectif / Adverbe",
+    "syn": "zeitig",
+    "ant": "spät",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
     "de": "bauen",
     "ar": "يبني",
     "pl": "Verbe (فعل)",
