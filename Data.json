@@ -1,5 +1,573 @@
 [
   {
+    "de": "vorhaben",
+    "ar": "يخطط لـ / ينوي",
+    "pl": "Verbe (فعل)",
+    "syn": "planen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Was hast du am Samstag vor?",
+    "ar": "ماذا تخطط أن تفعل يوم السبت؟",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Ich bleibe zu Hause, ich muss lernen",
+    "ar": "سأبقى في المنزل، يجب أن أدرس",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "zeichnen",
+    "ar": "يرسم",
+    "pl": "Verbe (فعل)",
+    "syn": "malen",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "zuhören",
+    "ar": "يستمع / يصغي",
+    "pl": "Verbe (فعل)",
+    "syn": "hören",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "die Beruhigung",
+    "ar": "التهدئة / الاطمئنان",
+    "pl": "die Beruhigungen",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "beruhigen",
+    "ar": "يُهدّئ / يطمئن",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "einpacken",
+    "ar": "يوضّب / يغلف / يحزم الأمتعة",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "auspacken",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "auspacken",
+    "ar": "يفرّغ الأمتعة / يفتح الطرد",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "einpacken",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "die Sehenswürdigkeiten",
+    "ar": "المعالم السياحية",
+    "pl": "die Sehenswürdigkeiten (Pluriel)",
+    "syn": "die Attraktionen",
+    "ant": "-",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "besichtigen",
+    "ar": "يزور (معلماً أو مكاناً) / يعاين",
+    "pl": "Verbe (فعل)",
+    "syn": "besuchen",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "beobachten",
+    "ar": "يراقب / يلاحظ",
+    "pl": "Verbe (فعل)",
+    "syn": "sehen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "die Sitte",
+    "ar": "العادة / العرف",
+    "pl": "die Sitten",
+    "syn": "die Tradition",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "der Fremde",
+    "ar": "الغريب / الأجنبي",
+    "pl": "die Fremden",
+    "syn": "der Ausländer",
+    "ant": "der Bekannte",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "die Tradition",
+    "ar": "التقليد / التراث",
+    "pl": "die Traditionen",
+    "syn": "die Sitte",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "die Heimkehr",
+    "ar": "العودة إلى الوطن / المنزل",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "die Rückfahrt",
+    "ant": "die Abreise",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "die Rückfahrt",
+    "ar": "رحلة العودة / الإياب",
+    "pl": "die Rückfahrten",
+    "syn": "die Heimkehr",
+    "ant": "die Abfahrt",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "schießen",
+    "ar": "يطلق النار / يركل (كرة) / يلتقط صورة",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "die Erinnerung",
+    "ar": "الذكرى / التذكر",
+    "pl": "die Erinnerungen",
+    "syn": "-",
+    "ant": "vergessen",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "das Tablet",
+    "ar": "الجهاز اللوحي (تابلت)",
+    "pl": "die Tablets",
+    "syn": "-",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "die Tablette",
+    "ar": "قرص دواء / حبة دواء",
+    "pl": "die Tabletten",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+  },
+  {
+    "de": "anziehen",
+    "ar": "يرتدي / يلبس / يجذب",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "ausziehen",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "ausziehen",
+    "ar": "يخلع ملابسه / ينتقل من سكن",
+    "pl": "Verbe (فعل)",
+    "syn": "umziehen",
+    "ant": "anziehen",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "Im Winter ziehe ich meinen Mantel an",
+    "ar": "في الشتاء أرتدي معطفي",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "Im Hammam ziehe ich die Kleidung aus",
+    "ar": "في الحمام أخلع ملابسي",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+  },
+  {
+    "de": "die Gefahr",
+    "ar": "الخطر",
+    "pl": "die Gefahren",
+    "syn": "-",
+    "ant": "die Sicherheit",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "gefährlich",
+    "ar": "خطير",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "sicher",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "Drogen sind eine Gefahr",
+    "ar": "المخدرات خطر",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+  },
+  {
+    "de": "die Insel",
+    "ar": "الجزيرة",
+    "pl": "die Inseln",
+    "syn": "-",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "neblig",
+    "ar": "ضبابي",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "das Dorf",
+    "ar": "القرية",
+    "pl": "die Dörfer",
+    "syn": "-",
+    "ant": "die Stadt",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "die Landschaft",
+    "ar": "المنظر الطبيعي / الإقليم",
+    "pl": "die Landschaften",
+    "syn": "-",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "das Taxi",
+    "ar": "سيارة أجرة (تاكسي)",
+    "pl": "die Taxis / die Taxen",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "das Herz",
+    "ar": "القلب",
+    "pl": "die Herzen",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+  },
+  {
+    "de": "herzlich",
+    "ar": "قلبي / ودود بحرارة",
+    "pl": "Adjectif / Adverbe",
+    "syn": "freundlich / nett",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "der Gruß",
+    "ar": "التحية / السلام",
+    "pl": "die Grüße",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "etwas Besonderes",
+    "ar": "شيء مميز / شيء خاص",
+    "pl": "Expression (تعبير)",
+    "syn": "besonders",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Brücke",
+    "ar": "الجسر / القنطرة",
+    "pl": "die Brücken",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "dick",
+    "ar": "سميك / بدين",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "dünn",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "verhasst",
+    "ar": "مكروه / ممقوت",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "beliebt / geliebt",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "schneiden",
+    "ar": "يقطع / يقص",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "der Schneider",
+    "ar": "الخياط",
+    "pl": "die Schneider",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "das Geschirr",
+    "ar": "الأواني / الصحون",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "spülen",
+    "ar": "يغسل الصحون / يشطف",
+    "pl": "Verbe (فعل)",
+    "syn": "waschen",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "die Waschmaschine",
+    "ar": "الغسالة",
+    "pl": "die Waschmaschinen",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "stören",
+    "ar": "يزعج / يعطّل",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "umziehen",
+    "ar": "ينتقل للسكن / يغيّر ملابسه",
+    "pl": "Verbe (فعل)",
+    "syn": "ausziehen",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "der Umzug",
+    "ar": "الانتقال السكني / الموكب",
+    "pl": "die Umzüge",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "Die Familie zieht nach Agadir um",
+    "ar": "العائلة تنتقل للسكن إلى أكادير",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "verbieten",
+    "ar": "يمنع / يحظر",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "erlauben",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "vergessen",
+    "ar": "ينسى",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "die Erinnerung",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "hat ... angezogen",
+    "ar": "ارتدى / لبس (ماضٍ مركب)",
+    "pl": "Partizip II / Expression",
+    "syn": "anziehen",
+    "ant": "hat ... ausgezogen",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "hat ... ausgezogen",
+    "ar": "خلع / انتقل (ماضٍ مركب)",
+    "pl": "Partizip II / Expression",
+    "syn": "ausziehen",
+    "ant": "hat ... angezogen",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "die Lederjacke",
+    "ar": "سترة جلدية",
+    "pl": "die Lederjacken",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "dunkelblau",
+    "ar": "أزرق داكن / كحلي",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "hellblau",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "hellblau",
+    "ar": "أزرق فاتح / سماوي",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "dunkelblau",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "die Übersetzung",
+    "ar": "الترجمة",
+    "pl": "die Übersetzungen",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "hoffentlich",
+    "ar": "نأمل ذلك / إن شاء الله",
+    "pl": "Adverbe (ظرف)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "die Höflichkeit",
+    "ar": "الأدب / اللباقة / المجاملة",
+    "pl": "die Höflichkeiten",
+    "syn": "-",
+    "ant": "die Frechheit",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Umkleidekabine",
+    "ar": "غرفة تبديل الملابس",
+    "pl": "die Umkleidekabinen",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "probieren",
+    "ar": "يجرّب / يتذوق / يقيس (ملابس)",
+    "pl": "Verbe (فعل)",
+    "syn": "versuchen / testen",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Ich probiere das Essen",
+    "ar": "أنا أتذوق الطعام / أجرّب الطعام",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "schick",
+    "ar": "أنيق / شيك",
+    "pl": "Adjectif (صفة)",
+    "syn": "schön / attraktiv",
+    "ant": "altmodisch",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "die Weile",
+    "ar": "برهة / فترة قصيرة من الوقت",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "der Moment",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "der Moment",
+    "ar": "اللحظة",
+    "pl": "die Momente",
+    "syn": "die Weile",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "der Rat",
+    "ar": "النصيحة / المشورة",
+    "pl": "die Ratschläge",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "das Schild",
+    "ar": "اللافتة / اللوحة الإرشادية",
+    "pl": "die Schilder",
+    "syn": "das Verkehrsschild",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "geduldig",
+    "ar": "صبور",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "ungeduldig",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Geduld",
+    "ar": "الصبر",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "vorsichtig",
+    "ar": "حذر / متأنٍّ",
+    "pl": "Adjectif / Adverbe",
+    "syn": "-",
+    "ant": "unvorsichtig",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Vorsicht",
+    "ar": "الحذر / الحيطة",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
     "de": "überhaupt",
     "ar": "على الإطلاق / عموماً",
     "pl": "Adverbe (ظرف)",
