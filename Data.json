@@ -1,5 +1,381 @@
 [
   {
+    "de": "tanken",
+    "ar": "يتزود بالوقود",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "der Tank",
+    "ar": "خزان الوقود",
+    "pl": "die Tanks",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "das Verkehrsschild",
+    "ar": "إشارة المرور / لافتة مرورية",
+    "pl": "die Verkehrsschilder",
+    "syn": "das Schild",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "abfahren",
+    "ar": "ينطلق / يغادر",
+    "pl": "Verbe (فعل)",
+    "syn": "losfahren / starten",
+    "ant": "ankommen",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "die Abfahrt",
+    "ar": "الانطلاق / المغادرة",
+    "pl": "die Abfahrten",
+    "syn": "die Abreise",
+    "ant": "die Ankunft",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "der Abflug",
+    "ar": "إقلاع الطائرة / المغادرة جواً",
+    "pl": "die Abflüge",
+    "syn": "die Abfahrt",
+    "ant": "die Landung / die Ankunft",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "die Landung",
+    "ar": "الهبوط (للطائرة)",
+    "pl": "die Landungen",
+    "syn": "die Ankunft",
+    "ant": "der Abflug",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "die Sicherheit",
+    "ar": "الأمن / السلامة / الأمان",
+    "pl": "die Sicherheiten",
+    "syn": "-",
+    "ant": "die Gefahr",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "parken",
+    "ar": "يركن السيارة / يوقف السيارة",
+    "pl": "Verbe (فعل)",
+    "syn": "abstellen",
+    "ant": "fahren",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "abstellen",
+    "ar": "يركن / يوقف (السيارة أو الدراجة) / يطفئ",
+    "pl": "Verbe (فعل)",
+    "syn": "parken",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "Er stellt seinen Wagen immer vor dem Garten ab",
+    "ar": "هو يركن سيارته دائماً أمام الحديقة",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "einsteigen",
+    "ar": "يركب / يصعد (إلى القطار أو الحافلة)",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "aussteigen",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "aussteigen",
+    "ar": "ينزل (من القطار أو الحافلة)",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "einsteigen",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "umsteigen",
+    "ar": "يغيّر المواصلات (ينتقل من قطار/حافلة إلى أخرى)",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "Ich steige in Kenitra ein",
+    "ar": "أركب (القطار) في القنيطرة",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "Ich steige in Sidi Kacem um",
+    "ar": "أغيّر القطار في سيدي قاسم",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "Ich steige in Fes aus",
+    "ar": "أنزل (من القطار) في فاس",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "voll",
+    "ar": "ممتلئ",
+    "pl": "Adjectif (صفة)",
+    "syn": "satt",
+    "ant": "leer",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "leer",
+    "ar": "فارغ",
+    "pl": "Adjectif (صفة)",
+    "syn": "frei",
+    "ant": "voll / besetzt",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Verspätung",
+    "ar": "التأخر / التأخير",
+    "pl": "die Verspätungen",
+    "syn": "-",
+    "ant": "die Pünktlichkeit",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "spät",
+    "ar": "متأخر",
+    "pl": "Adjectif / Adverbe",
+    "syn": "später",
+    "ant": "früh / pünktlich",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "früh",
+    "ar": "مبكر / مبكراً",
+    "pl": "Adjectif / Adverbe",
+    "syn": "zeitig",
+    "ant": "spät",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "bauen",
+    "ar": "يبني",
+    "pl": "Verbe (فعل)",
+    "syn": "errichten / konstruieren",
+    "ant": "abreißen / zerstören",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "der Baumeister",
+    "ar": "المهندس المعماري / معلم البناء",
+    "pl": "die Baumeister",
+    "syn": "der Architekt",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "der Blumenstrauß",
+    "ar": "باقة ورد / زهور",
+    "pl": "die Blumensträuße",
+    "syn": "der Strauß / das Geschenk",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "vorbereiten",
+    "ar": "يُحضّر / يُجهّز",
+    "pl": "Verbe (فعل)",
+    "syn": "planen / organisieren / zubereiten",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "zubereiten",
+    "ar": "يُحضّر (الطعام أو الشراب)",
+    "pl": "Verbe (فعل)",
+    "syn": "kochen / vorbereiten",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "das Neujahr",
+    "ar": "رأس السنة الجديدة",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "das Fest / die Feier",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "die Weihnachten",
+    "ar": "عيد الميلاد (الكريسماس)",
+    "pl": "die Weihnachten (Pluriel)",
+    "syn": "das Fest / die Feier",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "die Hochzeit",
+    "ar": "حفل الزفاف / العرس",
+    "pl": "die Hochzeiten",
+    "syn": "die Heirat / die Ehe / die Feier",
+    "ant": "geschieden",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "unterstützen",
+    "ar": "يدعم / يساند / يساعد",
+    "pl": "Verbe (فعل)",
+    "syn": "helfen / fördern",
+    "ant": "behindern",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "die Unterstützung",
+    "ar": "الدعم / المساندة",
+    "pl": "die Unterstützungen",
+    "syn": "die Hilfe",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "die Hilfe",
+    "ar": "المساعدة",
+    "pl": "die Hilfen",
+    "syn": "die Unterstützung",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "bei",
+    "ar": "عند / لدى / بجانب",
+    "pl": "Préposition (حرف جر)",
+    "syn": "neben / in der Nähe von",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "begegnen",
+    "ar": "يلتقي بـ / يصادف",
+    "pl": "Verbe (فعل)",
+    "syn": "das Treffen / treffen",
+    "ant": "meiden / ausweichen",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "das Deutschsprachinstitut",
+    "ar": "معهد اللغة الألمانية",
+    "pl": "die Deutschsprachinstitute",
+    "syn": "der Sprachkurs",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "die Studiengebühren",
+    "ar": "الرسوم الدراسية / تكاليف الدراسة",
+    "pl": "die Studiengebühren (Pluriel)",
+    "syn": "die Kosten",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "neu",
+    "ar": "جديد",
+    "pl": "Adjectif (صفة)",
+    "syn": "frisch / modern",
+    "ant": "alt",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "abschließen",
+    "ar": "يُنهي / يُكمل / يُتمّ / يغلق بالمفتاح",
+    "pl": "Verbe (فعل)",
+    "syn": "beenden / aufhören / enden",
+    "ant": "anfangen / beginnen",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "beenden",
+    "ar": "يُنهي / يُتمّ",
+    "pl": "Verbe (فعل)",
+    "syn": "abschließen / aufhören / enden",
+    "ant": "anfangen / beginnen",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "die Magisterarbeit",
+    "ar": "رسالة الماجستير / أطروحة الماستر",
+    "pl": "die Magisterarbeiten",
+    "syn": "die Masterarbeit",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "Er schließt das Studium ab",
+    "ar": "هو يُنهي الدراسة / يتخرج",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "das Schreiben",
+    "ar": "الكتابة / الرسالة",
+    "pl": "die Schreiben",
+    "syn": "schreiben",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "der Sand",
+    "ar": "الرمل",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "der Strand",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "am Strand",
+    "ar": "على الشاطئ / في الشاطئ",
+    "pl": "Expression (تعبير)",
+    "syn": "der Strand",
+    "ant": "-",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "das Erinnerungsfoto",
+    "ar": "صورة تذكارية",
+    "pl": "die Erinnerungsfotos",
+    "syn": "das Foto / das Bild",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "zurückfahren",
+    "ar": "يعود / يرجع (بواسطة وسيلة نقل)",
+    "pl": "Verbe (فعل)",
+    "syn": "fahren",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
     "de": "vorhaben",
     "ar": "يخطط لـ / ينوي",
     "pl": "Verbe (فعل)",
