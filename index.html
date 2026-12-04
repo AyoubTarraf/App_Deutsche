@@ -788,6 +788,69 @@
             line-height: 1.35;
             overflow-wrap: anywhere;
         }
+        .conjugation-panel {
+            margin-top: 12px;
+            padding: 12px;
+            border: 1.5px solid #bfdbfe;
+            border-radius: 13px;
+            background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+            text-align: left;
+            direction: ltr;
+        }
+        .conjugation-panel h4 {
+            margin: 0 0 9px;
+            color: #1e3a8a;
+            font-size: 0.9rem;
+        }
+        .conjugation-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 9px;
+        }
+        .conjugation-group {
+            min-width: 0;
+            border: 1px solid #dbeafe;
+            border-radius: 10px;
+            background: #fff;
+            padding: 8px;
+        }
+        .conjugation-group h5 {
+            margin: 0 0 6px;
+            color: #1d4ed8;
+            font-size: 0.78rem;
+        }
+        .conjugation-table { width: 100%; border-collapse: collapse; font-size: 0.75rem; }
+        .conjugation-table td { padding: 4px 3px; border-bottom: 1px solid #eff6ff; }
+        .conjugation-table tr:last-child td { border-bottom: none; }
+        .conjugation-table td:first-child { color: #64748b; font-weight: 700; white-space: nowrap; }
+        .conjugation-table td:last-child { color: #0f172a; font-weight: 800; text-align: right; }
+        .conjugation-partizip {
+            margin-top: 8px;
+            padding: 7px 9px;
+            border-radius: 9px;
+            background: #dbeafe;
+            color: #1e3a8a;
+            font-size: 0.8rem;
+            font-weight: 800;
+        }
+        .quiz-answer-hint {
+            display: none;
+            margin-top: 12px;
+            padding: 10px 12px;
+            border-radius: 11px;
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            color: #166534;
+            line-height: 1.5;
+            font-size: 0.84rem;
+            text-align: center;
+        }
+        .quiz-answer-hint.show { display: block; }
+        .quiz-answer-hint .arabic-answer { display: block; direction: rtl; font-weight: 800; margin-top: 3px; }
+        @media (max-width: 420px) {
+            .conjugation-grid { grid-template-columns: 1fr; }
+        }
+
         .listen-ar-text {
             font-size: 1.02rem;
             font-weight: 800;
@@ -1177,7 +1240,7 @@
                     <span class="detail-val de-text" id="wordTypeDetail">-</span>
                 </div>
                 <div class="detail-item">
-                    <span class="detail-label">الجمع / الصيغة (Pluriel) :</span>
+                    <span class="detail-label" id="wordPlLabel">الجمع / الصيغة (Pluriel) :</span>
                     <span class="detail-val de-text" id="wordPl">-</span>
                 </div>
                 <div class="detail-item">
@@ -1188,6 +1251,7 @@
                     <span class="detail-label">العكس (Contraire) :</span>
                     <span class="detail-val de-text" id="wordAnt">-</span>
                 </div>
+                <div id="studyConjugationBox"></div>
             </div>
         </div>
 
@@ -1232,12 +1296,13 @@
                 <div class="badges-header">
                     <span class="badge" id="quizScoreBadge" style="background:#0284c7;">Score : 0 / 0</span>
                 </div>
-                <div style="font-size:0.82rem; color:#64748b; margin-top:4px; font-weight:600;">Choisis la bonne traduction en arabe :</div>
+                <div id="quizPrompt" style="font-size:0.82rem; color:#64748b; margin-top:4px; font-weight:600;">Choisis la bonne traduction en arabe :</div>
                 <div class="word-main" style="margin: 12px 0;">
                     <span id="quizWordDe">...</span>
                     <button type="button" class="audio-btn" onclick="speakQuizWord()" title="Écouter">🔊</button>
                 </div>
                 <div class="quiz-options" id="quizOptionsContainer"></div>
+                <div class="quiz-answer-hint" id="quizAnswerHint"></div>
                 <div id="quizNextBox" style="margin-top: 14px; display: none;">
                     <button type="button" class="btn btn-success" onclick="nextQuizQuestion()">Question Suivante ➡️</button>
                 </div>
@@ -1289,7 +1354,7 @@
             </div>
 
             <div class="listen-options-row">
-                <label><input type="checkbox" id="chkSpeakPlural" checked> Pluriel</label>
+                <label><input type="checkbox" id="chkSpeakPlural" checked> Partizip II / Pluriel</label>
                 <label><input type="checkbox" id="chkSpeakArabic" checked> Arabe</label>
                 <label>Vitesse :
                     <select id="listenSpeedSelect" style="padding:2px 5px; border-radius:6px; border:1px solid #cbd5e1; font-weight:bold; font-size:0.76rem;">
@@ -1315,7 +1380,7 @@
 
             <div class="listen-steps">
                 <span class="step-chip" id="step-de">1. Allemand 🇩🇪</span>
-                <span class="step-chip" id="step-pl">2. Pluriel 🇩🇪</span>
+                <span class="step-chip" id="step-pl">2. Partizip II / Pluriel 🇩🇪</span>
                 <span class="step-chip" id="step-ar">3. Arabe 🇲🇦</span>
             </div>
 
@@ -1323,6 +1388,7 @@
                 <div class="listen-de-text" id="listenWordDe">-</div>
                 <div class="listen-pl-text" id="listenWordPl">-</div>
                 <div class="listen-ar-text" id="listenWordAr">-</div>
+                <div id="listenConjugationBox"></div>
             </div>
 
             <div class="nav-grid" style="margin-bottom:0;">
@@ -1448,7 +1514,9 @@ let serverAvailable = true;
 // ============================================================================
 // 3. ÉTAT GLOBAL DES DONNÉES, CATÉGORIES DYNAMIQUES & TRI PROFESSIONNEL
 // ============================================================================
+const VERB_CATEGORY = "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)";
 const CORE_CATEGORIES = [
+    VERB_CATEGORY,
     "Famille & Personnes",
     "Maison & Vie Quotidienne",
     "Nourriture & Restaurant",
@@ -1506,11 +1574,14 @@ function normalizeWordItem(raw) {
     const pl = String(raw?.pl || '-').trim() || '-';
     const syn = String(raw?.syn || '-').trim() || '-';
     const ant = String(raw?.ant || '-').trim() || '-';
+    const partizip2 = String(raw?.partizip2 || raw?.partizip || '').trim();
+    const auxiliary = String(raw?.auxiliary || '').trim();
+    const conjugation = (raw?.conjugation && typeof raw.conjugation === 'object') ? raw.conjugation : null;
     let rawCat = String(raw?.cat || raw?.categorie || raw?.category || '').replace(/\s+/g, ' ').trim();
     if (!rawCat) {
         rawCat = "Qualités, Temps & Expressions";
     }
-    return { de, ar, pl, syn, ant, cat: rawCat };
+    return { de, ar, pl, syn, ant, cat: rawCat, partizip2, auxiliary, conjugation };
 }
 
 // Retire l'article allemand (der/die/das) uniquement pour comparer alphabétiquement
@@ -1619,6 +1690,10 @@ function getWordTypeMeta(item) {
     const pl = String(item?.pl || '').trim();
     const plLower = pl.toLowerCase();
 
+    if (item?.partizip2) {
+        return { key: 'verbe', generalType: 'verbe', badge: '🟣 Verbe + Partizip II (فعل + التصريف الثالث)', shortLabel: 'Verbe · Partizip II', color: '#7c3aed' };
+    }
+
     if (de.startsWith('das ') && plLower.includes('verbe')) {
         return { key: 'nom', generalType: 'nom', badge: '🟢 Nom (اسم) / Verbe (فعل)', shortLabel: 'Nom / Verbe', color: '#16a34a' };
     }
@@ -1680,6 +1755,68 @@ function getWordTypeMeta(item) {
     return { key, generalType, badge: label, shortLabel: label, color };
 }
 
+function escapeHtml(value) {
+    return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+
+function renderConjugationPanel(item) {
+    const c = item?.conjugation;
+    if (!c) return '';
+    const sections = [
+        ['Präsens', c.praesens || []],
+        ['Präteritum', c.praeteritum || []],
+        ['Perfekt', c.perfekt || []]
+    ];
+    const groups = sections.map(([title, rows]) => `
+        <section class="conjugation-group">
+            <h5>${title}</h5>
+            <table class="conjugation-table"><tbody>
+                ${rows.map(row => `<tr><td>${escapeHtml(row.person)}</td><td>${escapeHtml(row.form)}</td></tr>`).join('')}
+            </tbody></table>
+        </section>`).join('');
+    return `<div class="conjugation-panel">
+        <h4>📘 Konjugation · ${escapeHtml(item.de)}</h4>
+        <div class="conjugation-grid">${groups}</div>
+        <div class="conjugation-partizip">Partizip II : ${escapeHtml(c.partizipII || item.partizip2 || '-')}</div>
+    </div>`;
+}
+
+function buildConjugationQuizQuestions() {
+    const questions = [];
+    const labels = [['praesens','Präsens'],['praeteritum','Präteritum'],['perfekt','Perfekt']];
+    const allForms = [];
+    for (const item of vocabulary.filter(w => w.conjugation)) {
+        for (const [key, label] of labels) {
+            for (const row of item.conjugation[key] || []) {
+                allForms.push(row.form);
+                questions.push({
+                    quizKind: 'conjugation',
+                    de: item.de,
+                    ar: item.ar,
+                    questionLabel: `${item.de} · ${label} · ${row.person}`,
+                    correctAnswer: row.form,
+                    tenseLabel: label,
+                    person: row.person
+                });
+            }
+        }
+        const p2 = item.conjugation.partizipII || item.partizip2;
+        if (p2) {
+            allForms.push(p2);
+            questions.push({
+                quizKind: 'conjugation', de: item.de, ar: item.ar,
+                questionLabel: `Partizip II de ${item.de}`,
+                correctAnswer: p2, tenseLabel: 'Partizip II', person: '-'
+            });
+        }
+    }
+    for (const q of questions) {
+        const uniqueWrong = [...new Set(shuffleArray(allForms).filter(x => x && x !== q.correctAnswer))].slice(0,3);
+        q.options = shuffleArray([q.correctAnswer, ...uniqueWrong]);
+    }
+    return questions;
+}
+
 // ============================================================================
 // 5. NAVIGATION ENTRE LES VUES (ÉTUDE | TEST DES CONNAISSANCES | ÉCOUTE | ADMIN)
 // ============================================================================
@@ -1729,8 +1866,9 @@ function applyStudyFilters() {
             const matchDe = w.de.toLowerCase().includes(q);
             const matchAr = w.ar.toLowerCase().includes(q);
             const matchPl = w.pl.toLowerCase().includes(q);
+            const matchPartizip = (w.partizip2 || '').toLowerCase().includes(q);
             const matchSyn = w.syn.toLowerCase().includes(q);
-            if (!matchDe && !matchAr && !matchPl && !matchSyn) return false;
+            if (!matchDe && !matchAr && !matchPl && !matchPartizip && !matchSyn) return false;
         }
         return true;
     });
@@ -1754,6 +1892,8 @@ function renderStudyCard() {
         document.getElementById('wordPl').textContent = '-';
         document.getElementById('wordSyn').textContent = '-';
         document.getElementById('wordAnt').textContent = '-';
+        document.getElementById('wordPlLabel').textContent = 'الجمع / الصيغة (Pluriel) :';
+        document.getElementById('studyConjugationBox').innerHTML = '';
         document.getElementById('badgeType').textContent = '...';
         document.getElementById('badgeCategory').textContent = '📂 -';
         counter.textContent = `Mot : 0 / 0 (Total : ${vocabulary.length})`;
@@ -1771,7 +1911,9 @@ function renderStudyCard() {
     applyAdaptivePhraseSize(wordDeEl, item.de);
     document.getElementById('wordAr').textContent = item.ar;
     document.getElementById('wordTypeDetail').textContent = meta.shortLabel;
-    document.getElementById('wordPl').textContent = item.pl;
+    document.getElementById('wordPlLabel').textContent = item.partizip2 ? 'التصريف الثالث (Partizip II) :' : 'الجمع / الصيغة (Pluriel) :';
+    document.getElementById('wordPl').textContent = item.partizip2 || item.pl;
+    document.getElementById('studyConjugationBox').innerHTML = renderConjugationPanel(item);
     document.getElementById('wordSyn').textContent = item.syn;
     document.getElementById('wordAnt').textContent = item.ant;
 
@@ -1859,6 +2001,7 @@ function buildStudyList() {
                     <span style="color:#64748b;font-size:0.8rem;font-weight:700;">${idxInCat + 1}.</span>
                     <b>${item.de}</b>
                     <span class="list-pill" style="background:${meta.color}">${meta.shortLabel}</span>
+                    ${item.partizip2 ? `<span style="color:#6d28d9;font-size:0.74rem;font-weight:800;">${item.partizip2}</span>` : ''}
                 </div>
                 <span style="color:#334155;font-weight:700;direction:rtl;">${item.ar}</span>
             `;
@@ -1876,8 +2019,11 @@ function rebuildTestPool() {
         ? [...vocabulary]
         : vocabulary.filter(w => w.cat === selectedCat);
 
-    // Toujours 100 % aléatoire (avec toutes les catégories ou par catégorie)
-    testPool = shuffleArray(baseScope);
+    // Les verbes enrichis ajoutent des questions Partizip II ; la catégorie contient aussi
+    // un entraînement dédié à sein/haben (Präsens, Präteritum, Perfekt et Partizip II).
+    const includeConjugation = selectedCat === 'all' || selectedCat === VERB_CATEGORY;
+    const conjugationQuestions = includeConjugation ? buildConjugationQuizQuestions() : [];
+    testPool = shuffleArray([...baseScope, ...conjugationQuestions]);
     testIndex = 0;
     testScore = 0;
     testAnswered = 0;
@@ -1908,8 +2054,8 @@ function renderTestQuestion() {
         document.getElementById('quizFinalTitle').textContent = `Ton Score : ${testScore} / ${testPool.length} (${pct} %)`;
         document.getElementById('quizFinalSubtitle').textContent =
             selectedCat === 'all'
-                ? 'Test 100 % Aléatoire terminé sur toutes les catégories.'
-                : `Test 100 % Aléatoire terminé sur la catégorie : ${selectedCat}`;
+                ? 'Test aléatoire terminé sur toutes les catégories, verbes et conjugaisons inclus.'
+                : `Test aléatoire terminé sur la catégorie : ${selectedCat}`;
         return;
     }
 
@@ -1917,34 +2063,59 @@ function renderTestQuestion() {
     rView.style.display = 'none';
 
     const currentWord = testPool[testIndex];
+    const isConjugationQuestion = currentWord.quizKind === 'conjugation';
+    const isVerbQuestion = !isConjugationQuestion && Boolean(currentWord.partizip2);
     const meta = getWordTypeMeta(currentWord);
 
     document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (Question ${testIndex + 1}/${testPool.length})`;
-    // Bordure neutre sans aucun indice de couleur (der / die / das / verbe / adjectif masqués)
     document.getElementById('quizCard').style.borderTopColor = '#475569';
+    const quizPrompt = document.getElementById('quizPrompt');
     const quizDeEl = document.getElementById('quizWordDe');
-    quizDeEl.textContent = currentWord.de;
-    applyAdaptivePhraseSize(quizDeEl, currentWord.de);
-    document.getElementById('quizNextBox').style.display = 'none';
+    quizDeEl.style.direction = 'ltr';
+    quizDeEl.style.color = '#0f172a';
+    let options = [];
+    let correctAnswer = '';
+    let answerHintHtml = '';
 
-    // Mode difficile : sélectionne en priorité des pièges du même type grammatical et de la même catégorie
-    const candidates = vocabulary.filter(w => w.ar !== currentWord.ar);
-    const sameTypeAndCat = shuffleArray(candidates.filter(w => w.cat === currentWord.cat && getWordTypeMeta(w).generalType === meta.generalType));
-    const sameTypeOnly = shuffleArray(candidates.filter(w => w.cat !== currentWord.cat && getWordTypeMeta(w).generalType === meta.generalType));
-    const otherCandidates = shuffleArray(candidates.filter(w => getWordTypeMeta(w).generalType !== meta.generalType));
-
-    const wrongPool = [];
-    const usedAr = new Set([currentWord.ar]);
-    for (const pool of [sameTypeAndCat, sameTypeOnly, otherCandidates]) {
-        for (const item of pool) {
-            if (wrongPool.length >= 3) break;
-            if (!usedAr.has(item.ar)) {
-                usedAr.add(item.ar);
-                wrongPool.push(item);
+    if (isConjugationQuestion) {
+        quizPrompt.textContent = 'Conjugaison : choisis la forme correcte.';
+        quizDeEl.textContent = currentWord.questionLabel;
+        correctAnswer = currentWord.correctAnswer;
+        options = currentWord.options.map(value => ({ label: value, value }));
+    } else if (isVerbQuestion) {
+        quizPrompt.textContent = 'Quel est le Partizip II de ce verbe ?';
+        quizDeEl.textContent = currentWord.de;
+        correctAnswer = currentWord.partizip2;
+        const candidates = [...new Set(shuffleArray(vocabulary
+            .filter(w => w.partizip2 && w.de !== currentWord.de && w.partizip2 !== correctAnswer)
+            .map(w => w.partizip2)))].slice(0, 3);
+        options = shuffleArray([correctAnswer, ...candidates]).map(value => ({ label: value, value }));
+        answerHintHtml = `<strong>Partizip II : ${escapeHtml(currentWord.partizip2)}</strong><span class="arabic-answer">المعنى: ${escapeHtml(currentWord.ar)}</span>`;
+        if (currentWord.conjugation) answerHintHtml += renderConjugationPanel(currentWord);
+    } else {
+        quizPrompt.textContent = 'Choisis la bonne traduction en arabe :';
+        quizDeEl.textContent = currentWord.de;
+        correctAnswer = currentWord.ar;
+        const candidates = vocabulary.filter(w => w.ar !== currentWord.ar);
+        const sameTypeAndCat = shuffleArray(candidates.filter(w => w.cat === currentWord.cat && getWordTypeMeta(w).generalType === meta.generalType));
+        const sameTypeOnly = shuffleArray(candidates.filter(w => w.cat !== currentWord.cat && getWordTypeMeta(w).generalType === meta.generalType));
+        const otherCandidates = shuffleArray(candidates.filter(w => getWordTypeMeta(w).generalType !== meta.generalType));
+        const wrongPool = [];
+        const usedAr = new Set([currentWord.ar]);
+        for (const pool of [sameTypeAndCat, sameTypeOnly, otherCandidates]) {
+            for (const item of pool) {
+                if (wrongPool.length >= 3) break;
+                if (!usedAr.has(item.ar)) { usedAr.add(item.ar); wrongPool.push(item); }
             }
         }
+        options = shuffleArray([...wrongPool, currentWord]).map(item => ({ label: item.ar, value: item.ar }));
+        answerHintHtml = `<span class="arabic-answer">${escapeHtml(currentWord.ar)}</span>`;
     }
-    const options = shuffleArray([...wrongPool, currentWord]);
+    applyAdaptivePhraseSize(quizDeEl, quizDeEl.textContent);
+    document.getElementById('quizNextBox').style.display = 'none';
+    const answerHint = document.getElementById('quizAnswerHint');
+    answerHint.classList.remove('show');
+    answerHint.innerHTML = '';
 
     const container = document.getElementById('quizOptionsContainer');
     container.replaceChildren();
@@ -1952,14 +2123,16 @@ function renderTestQuestion() {
         const b = document.createElement('button');
         b.type = 'button';
         b.className = 'quiz-option-btn';
-        b.textContent = opt.ar;
+        b.textContent = opt.label;
+        b.dataset.answer = opt.value;
         b.onclick = () => {
             testAnswered++;
+            const isCorrect = opt.value === correctAnswer;
             document.querySelectorAll('.quiz-option-btn').forEach(btn => {
                 btn.disabled = true;
-                if (btn.textContent === currentWord.ar) btn.classList.add('correct');
+                if (btn.dataset.answer === correctAnswer) btn.classList.add('correct');
             });
-            if (opt.ar === currentWord.ar) {
+            if (isCorrect) {
                 testScore++;
                 showToast('✅ Bonne réponse !');
             } else {
@@ -1967,6 +2140,12 @@ function renderTestQuestion() {
                 showToast('❌ Mauvaise réponse !');
             }
             document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (Question ${testIndex + 1}/${testPool.length})`;
+            if (isConjugationQuestion) {
+                answerHint.innerHTML = `<strong>Réponse : ${escapeHtml(correctAnswer)}</strong><span class="arabic-answer">المعنى: ${escapeHtml(currentWord.ar)}</span><span class="arabic-answer">${escapeHtml(currentWord.de)} : ${escapeHtml(currentWord.tenseLabel)} · ${escapeHtml(currentWord.person)}</span>`;
+            } else {
+                answerHint.innerHTML = answerHintHtml;
+            }
+            answerHint.classList.add('show');
             document.getElementById('quizNextBox').style.display = 'block';
         };
         container.appendChild(b);
@@ -2022,6 +2201,7 @@ function renderListenCard() {
         document.getElementById('listenWordDe').textContent = 'Aucun mot dans cette sélection';
         document.getElementById('listenWordPl').textContent = '-';
         document.getElementById('listenWordAr').textContent = '-';
+        document.getElementById('listenConjugationBox').innerHTML = '';
         document.getElementById('listenTypeBadge').textContent = '...';
         document.getElementById('listenCatBadge').textContent = '📂 -';
         counter.textContent = 'Sélection : 0 mot';
@@ -2038,8 +2218,11 @@ function renderListenCard() {
     const listenDeEl = document.getElementById('listenWordDe');
     listenDeEl.textContent = item.de;
     applyAdaptivePhraseSize(listenDeEl, item.de);
-    document.getElementById('listenWordPl').textContent = `Pluriel / Forme : ${item.pl}`;
+    document.getElementById('listenWordPl').textContent = item.partizip2
+        ? `Partizip II : ${item.partizip2}`
+        : `Pluriel / Forme : ${item.pl}`;
     document.getElementById('listenWordAr').textContent = item.ar;
+    document.getElementById('listenConjugationBox').innerHTML = renderConjugationPanel(item);
 
     const badge = document.getElementById('listenTypeBadge');
     badge.style.backgroundColor = meta.color;
@@ -2205,8 +2388,9 @@ function playListenSequence() {
     playGermanAudio(item.de, () => {
         if (!isContinuousPlaying) return;
 
-        const hasGermanPlural = readPlural && item.pl &&
-            (item.pl.startsWith('die ') || item.pl.startsWith('der ') || item.pl.startsWith('das '));
+        const secondGermanForm = item.partizip2 || item.pl;
+        const hasGermanPlural = readPlural && secondGermanForm && secondGermanForm !== '-' &&
+            (Boolean(item.partizip2) || secondGermanForm.startsWith('die ') || secondGermanForm.startsWith('der ') || secondGermanForm.startsWith('das '));
 
         const afterPluralStep = () => {
             if (!isContinuousPlaying) return;
@@ -2229,7 +2413,7 @@ function playListenSequence() {
             continuousTimer = setTimeout(() => {
                 if (!isContinuousPlaying) return;
                 setActiveListenStep('step-pl');
-                playGermanAudio(item.pl, afterPluralStep);
+                playGermanAudio(secondGermanForm, afterPluralStep);
             }, 650);
         } else {
             afterPluralStep();
