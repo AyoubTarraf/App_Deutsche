@@ -1,5 +1,221 @@
 [
   {
+    "de": "der Sekt",
+    "ar": "النبيذ الفوار / الشمبانيا",
+    "pl": "die Sekte",
+    "syn": "der Schaumwein",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "das Eis",
+    "ar": "المثلجات / الآيس كريم / الجليد",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "die Speiseeis",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "zeigen",
+    "ar": "يُظهر / يعرض / يشير إلى",
+    "pl": "Verbe (فعل)",
+    "syn": "vorführen / weisen",
+    "ant": "verstecken",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "der Vorschlag",
+    "ar": "الاقتراح",
+    "pl": "die Vorschläge",
+    "syn": "die Idee / die Anregung",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "vorschlagen",
+    "ar": "يقترح",
+    "pl": "Verbe (فعل)",
+    "syn": "anregen / anbieten",
+    "ant": "ablehnen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "das Gerät",
+    "ar": "الجهاز / الأداة",
+    "pl": "die Geräte",
+    "syn": "der Apparat / die Maschine",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "der Apparat",
+    "ar": "الجهاز / الآلة",
+    "pl": "die Apparate",
+    "syn": "das Gerät",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "stehlen",
+    "ar": "يسرق",
+    "pl": "Verbe (فعل)",
+    "syn": "klauen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "überreichen",
+    "ar": "يسلّم / يقدّم (هدية أو وثيقة)",
+    "pl": "Verbe (فعل)",
+    "syn": "übergeben / geben",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "empfehlen",
+    "ar": "ينصح بـ / يوصي بـ",
+    "pl": "Verbe (فعل)",
+    "syn": "raten / vorschlagen",
+    "ant": "abraten",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "nennen",
+    "ar": "يسمّي / يذكر (اسماً أو شيئاً)",
+    "pl": "Verbe (فعل)",
+    "syn": "bezeichnen / erwähnen",
+    "ant": "verschweigen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "bitten",
+    "ar": "يطلب / يرجو",
+    "pl": "Verbe (فعل)",
+    "syn": "ersuchen / anfragen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "die Verbindung",
+    "ar": "الاتصال / الرابط / الصلة",
+    "pl": "die Verbindungen",
+    "syn": "der Anschluss / die Beziehung",
+    "ant": "die Trennung",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "doch",
+    "ar": "بلى / ولكن / مع ذلك",
+    "pl": "Particule / Adverbe",
+    "syn": "aber / trotzdem",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "gehören",
+    "ar": "ينتمي إلى / يخصّ",
+    "pl": "Verbe (فعل)",
+    "syn": "besitzen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "vertraut",
+    "ar": "مألوف / موثوق / حميم",
+    "pl": "Adjectif (صفة)",
+    "syn": "bekannt / eng",
+    "ant": "fremd / unbekannt",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "das Vertrauen",
+    "ar": "الثقة",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "das Zuversicht",
+    "ant": "das Misstrauen",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "fallen",
+    "ar": "يسقط / يقع",
+    "pl": "Verbe (فعل)",
+    "syn": "stürzen",
+    "ant": "steigen / aufstehen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "gefallen",
+    "ar": "يعجب (بشخص أو شيء)",
+    "pl": "Verbe (فعل)",
+    "syn": "mögen / zusagen",
+    "ant": "missfallen",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "putzen",
+    "ar": "ينظّف / يلمّع",
+    "pl": "Verbe (فعل)",
+    "syn": "reinigen / säubern",
+    "ant": "verschmutzen",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "der Fehler",
+    "ar": "الخطأ",
+    "pl": "die Fehler",
+    "syn": "der Irrtum / der Mangel",
+    "ant": "die Richtigkeit / der Treffer",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "die CDs",
+    "ar": "الأقراص المدمجة",
+    "pl": "die CDs (Pluriel)",
+    "syn": "die Compact Discs",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "das Steak",
+    "ar": "شريحة لحم (ستيك)",
+    "pl": "die Steaks",
+    "syn": "das Fleischstück",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "zuhören",
+    "ar": "يستمع / يصغي",
+    "pl": "Verbe (فعل)",
+    "syn": "lauschen / hinhören",
+    "ant": "überhören",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "Ich höre dich",
+    "ar": "أنا أسمعك",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "Ich bau den zu",
+    "ar": "أنا أغلق ذلك / أغلقه",
+    "pl": "Expression (تعبير)",
+    "syn": "zumachen / schließen",
+    "ant": "aufmachen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "der Großvater",
+    "ar": "الجد",
+    "pl": "die Großväter",
+    "syn": "der Opa",
+    "ant": "die Großmutter",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
     "de": "tanken",
     "ar": "يتزود بالوقود",
     "pl": "Verbe (فعل)",
