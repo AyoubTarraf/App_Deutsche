@@ -189,7 +189,9 @@
     "pl": "Verbe (فعل)",
     "syn": "lauschen / hinhören",
     "ant": "überhören",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "zugehört",
+    "auxiliary": "haben"
   },
   {
     "de": "Ich höre dich",
@@ -397,7 +399,9 @@
     "pl": "Verbe (فعل)",
     "syn": "errichten / konstruieren",
     "ant": "abreißen / zerstören",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gebaut",
+    "auxiliary": "haben"
   },
   {
     "de": "der Baumeister",
@@ -421,7 +425,9 @@
     "pl": "Verbe (فعل)",
     "syn": "planen / organisieren / zubereiten",
     "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "vorbereitet",
+    "auxiliary": "haben"
   },
   {
     "de": "zubereiten",
@@ -597,7 +603,9 @@
     "pl": "Verbe (فعل)",
     "syn": "planen",
     "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "vorgehabt",
+    "auxiliary": "haben"
   },
   {
     "de": "Was hast du am Samstag vor?",
@@ -621,15 +629,9 @@
     "pl": "Verbe (فعل)",
     "syn": "malen",
     "ant": "-",
-    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
-  },
-  {
-    "de": "zuhören",
-    "ar": "يستمع / يصغي",
-    "pl": "Verbe (فعل)",
-    "syn": "-",
-    "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gezeichnet",
+    "auxiliary": "haben"
   },
   {
     "de": "die Beruhigung",
@@ -917,7 +919,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
-    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geschnitten",
+    "auxiliary": "haben"
   },
   {
     "de": "der Schneider",
@@ -941,7 +945,9 @@
     "pl": "Verbe (فعل)",
     "syn": "waschen",
     "ant": "-",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gespült",
+    "auxiliary": "haben"
   },
   {
     "de": "die Waschmaschine",
@@ -957,7 +963,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
-    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gestört",
+    "auxiliary": "haben"
   },
   {
     "de": "umziehen",
@@ -965,7 +973,9 @@
     "pl": "Verbe (فعل)",
     "syn": "ausziehen",
     "ant": "-",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "umgezogen",
+    "auxiliary": "sein / haben"
   },
   {
     "de": "der Umzug",
@@ -989,7 +999,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "erlauben",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "verboten",
+    "auxiliary": "haben"
   },
   {
     "de": "vergessen",
@@ -997,7 +1009,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "die Erinnerung",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "vergessen",
+    "auxiliary": "haben"
   },
   {
     "de": "hat ... angezogen",
@@ -2221,7 +2235,9 @@
     "pl": "Verbe (فعل)",
     "syn": "sehen",
     "ant": "-",
-    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "ferngesehen",
+    "auxiliary": "haben"
   },
   {
     "de": "verbringen",
@@ -2309,7 +2325,9 @@
     "pl": "Verbe (فعل)",
     "syn": "Ich esse / es isst / satt essen",
     "ant": "-",
-    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gegessen",
+    "auxiliary": "haben"
   },
   {
     "de": "das Frühstück",
@@ -2349,7 +2367,9 @@
     "pl": "Verbe (فعل)",
     "syn": "braten / grillen",
     "ant": "-",
-    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gekocht",
+    "auxiliary": "haben"
   },
   {
     "de": "der Koch",
@@ -2629,7 +2649,9 @@
     "pl": "Verbe (فعل)",
     "syn": "reservieren",
     "ant": "abbestellen / stornieren",
-    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "bestellt",
+    "auxiliary": "haben"
   },
   {
     "de": "bedienen",
@@ -2677,7 +2699,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
-    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geheißen",
+    "auxiliary": "haben"
   },
   {
     "de": "der Mensch",
@@ -2997,7 +3021,9 @@
     "pl": "Verbe (فعل)",
     "syn": "leben",
     "ant": "-",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gewohnt",
+    "auxiliary": "haben"
   },
   {
     "de": "leben",
@@ -3005,7 +3031,9 @@
     "pl": "Verbe (فعل)",
     "syn": "wohnen",
     "ant": "-",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gelebt",
+    "auxiliary": "haben"
   },
   {
     "de": "der Wohnort",
@@ -3181,7 +3209,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gewaschen",
+    "auxiliary": "haben"
   },
   {
     "de": "die Glühbirne",
@@ -3221,7 +3251,9 @@
     "pl": "Verbe (فعل)",
     "syn": "öffnen",
     "ant": "zumachen",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "aufgemacht",
+    "auxiliary": "haben"
   },
   {
     "de": "zumachen",
@@ -3269,7 +3301,9 @@
     "pl": "Verbe (فعل)",
     "syn": "gehen / mitfahren",
     "ant": "parken",
-    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gefahren",
+    "auxiliary": "sein"
   },
   {
     "de": "mitfahren",
@@ -3317,7 +3351,9 @@
     "pl": "Verbe (فعل)",
     "syn": "Warten Sie bitte!",
     "ant": "-",
-    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gewartet",
+    "auxiliary": "haben"
   },
   {
     "de": "Warten Sie bitte!",
@@ -4013,7 +4049,9 @@
     "pl": "Verbe (فعل)",
     "syn": "studieren / üben",
     "ant": "unterrichten",
-    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gelernt",
+    "auxiliary": "haben"
   },
   {
     "de": "der Kurs",
@@ -4093,7 +4131,9 @@
     "pl": "Verbe (فعل)",
     "syn": "erklären / schildern",
     "ant": "-",
-    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "beschrieben",
+    "auxiliary": "haben"
   },
   {
     "de": "lesen",
@@ -4101,7 +4141,9 @@
     "pl": "Verbe (فعل)",
     "syn": "studieren",
     "ant": "schreiben",
-    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gelesen",
+    "auxiliary": "haben"
   },
   {
     "de": "schreiben",
@@ -4109,7 +4151,9 @@
     "pl": "Verbe (فعل)",
     "syn": "notieren / verfassen",
     "ant": "lesen",
-    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geschrieben",
+    "auxiliary": "haben"
   },
   {
     "de": "das Buch",
@@ -4293,7 +4337,9 @@
     "pl": "Verbe (فعل)",
     "syn": "begegnen",
     "ant": "-",
-    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "getroffen",
+    "auxiliary": "haben"
   },
   {
     "de": "die Kommunikation",
@@ -4325,7 +4371,9 @@
     "pl": "Verbe (فعل)",
     "syn": "erzählen / reden / sagen",
     "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gesprochen",
+    "auxiliary": "haben"
   },
   {
     "de": "reden",
@@ -4341,7 +4389,9 @@
     "pl": "Verbe (فعل)",
     "syn": "erzählen / reden / sprechen",
     "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gesagt",
+    "auxiliary": "haben"
   },
   {
     "de": "erzählen",
@@ -4349,7 +4399,9 @@
     "pl": "Verbe (فعل)",
     "syn": "berichten / sagen / sprechen",
     "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "erzählt",
+    "auxiliary": "haben"
   },
   {
     "de": "hören",
@@ -4357,7 +4409,9 @@
     "pl": "Verbe (فعل)",
     "syn": "zuhören",
     "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gehört",
+    "auxiliary": "haben"
   },
   {
     "de": "fragen",
@@ -4365,7 +4419,9 @@
     "pl": "Verbe (فعل)",
     "syn": "sich erkundigen",
     "ant": "antworten",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gefragt",
+    "auxiliary": "haben"
   },
   {
     "de": "die Frage",
@@ -4381,7 +4437,9 @@
     "pl": "Verbe (فعل)",
     "syn": "beantworten / reagieren",
     "ant": "fragen",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geantwortet",
+    "auxiliary": "haben"
   },
   {
     "de": "die Antwort",
@@ -4413,7 +4471,9 @@
     "pl": "Verbe (فعل)",
     "syn": "anrufen",
     "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "telefoniert",
+    "auxiliary": "haben"
   },
   {
     "de": "anrufen",
@@ -4421,7 +4481,9 @@
     "pl": "Verbe (فعل)",
     "syn": "telefonieren",
     "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "angerufen",
+    "auxiliary": "haben"
   },
   {
     "de": "der Anruf",
@@ -4485,7 +4547,9 @@
     "pl": "Verbe (فعل)",
     "syn": "schicken",
     "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gebracht",
+    "auxiliary": "haben"
   },
   {
     "de": "bekommen",
@@ -4493,7 +4557,9 @@
     "pl": "Verbe (فعل)",
     "syn": "erhalten / kriegen",
     "ant": "geben / verlieren",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "bekommen",
+    "auxiliary": "haben"
   },
   {
     "de": "der Absender",
@@ -4605,7 +4671,9 @@
     "pl": "Verbe (فعل)",
     "syn": "einkaufen",
     "ant": "verkaufen",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gekauft",
+    "auxiliary": "haben"
   },
   {
     "de": "verkaufen",
@@ -4613,7 +4681,9 @@
     "pl": "Verbe (فعل)",
     "syn": "veräußern",
     "ant": "kaufen",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "verkauft",
+    "auxiliary": "haben"
   },
   {
     "de": "der Käufer",
@@ -4629,7 +4699,9 @@
     "pl": "Verbe (فعل)",
     "syn": "zahlen",
     "ant": "Geld abheben",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "bezahlt",
+    "auxiliary": "haben"
   },
   {
     "de": "zahlen",
@@ -4645,7 +4717,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gekostet",
+    "auxiliary": "haben"
   },
   {
     "de": "die Kosten",
@@ -4797,7 +4871,9 @@
     "pl": "Verbe (فعل)",
     "syn": "benötigen",
     "ant": "-",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gebraucht",
+    "auxiliary": "haben"
   },
   {
     "de": "gebrauchen",
@@ -4861,7 +4937,9 @@
     "pl": "Verbe (فعل)",
     "syn": "machen / unternehmen",
     "ant": "-",
-    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "getan",
+    "auxiliary": "haben"
   },
   {
     "de": "machen",
@@ -4869,7 +4947,9 @@
     "pl": "Verbe (فعل)",
     "syn": "treiben / tun / unternehmen",
     "ant": "-",
-    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gemacht",
+    "auxiliary": "haben"
   },
   {
     "de": "treiben",
@@ -4973,7 +5053,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
-    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gespielt",
+    "auxiliary": "haben"
   },
   {
     "de": "das Spiel",
@@ -5021,7 +5103,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
-    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "getanzt",
+    "auxiliary": "haben"
   },
   {
     "de": "das Lied",
@@ -5133,7 +5217,9 @@
     "pl": "Verbe (فعل)",
     "syn": "bitten",
     "ant": "-",
-    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "eingeladen",
+    "auxiliary": "haben"
   },
   {
     "de": "schenken",
@@ -5573,7 +5659,9 @@
     "pl": "Verbe (فعل)",
     "syn": "beginnen",
     "ant": "aufhören",
-    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "angefangen",
+    "auxiliary": "haben"
   },
   {
     "de": "beginnen",
@@ -5605,7 +5693,9 @@
     "pl": "Verbe (فعل)",
     "syn": "Der Kurs hat um zehn aufgehört / aufgehört / enden",
     "ant": "anfangen / beginnen",
-    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "aufgehört",
+    "auxiliary": "haben"
   },
   {
     "de": "enden",
@@ -5765,7 +5855,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
-    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geraucht",
+    "auxiliary": "haben"
   },
   {
     "de": "das Feuerzeug",
@@ -5789,7 +5881,9 @@
     "pl": "Verbe (فعل)",
     "syn": "aufwachen",
     "ant": "fallen",
-    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "aufgestanden",
+    "auxiliary": "sein"
   },
   {
     "de": "wach",
@@ -5829,7 +5923,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "sitzen",
-    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gestanden",
+    "auxiliary": "haben"
   },
   {
     "de": "sehen",
@@ -5837,7 +5933,9 @@
     "pl": "Verbe (فعل)",
     "syn": "fernsehen",
     "ant": "-",
-    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gesehen",
+    "auxiliary": "haben"
   },
   {
     "de": "schwach",
@@ -6285,7 +6383,90 @@
     "pl": "Verbe (فعل)",
     "syn": "es ist",
     "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gewesen",
+    "auxiliary": "sein",
+    "conjugation": {
+      "praesens": [
+        {
+          "person": "ich",
+          "form": "bin"
+        },
+        {
+          "person": "du",
+          "form": "bist"
+        },
+        {
+          "person": "er / sie / es",
+          "form": "ist"
+        },
+        {
+          "person": "wir",
+          "form": "sind"
+        },
+        {
+          "person": "ihr",
+          "form": "seid"
+        },
+        {
+          "person": "sie / Sie",
+          "form": "sind"
+        }
+      ],
+      "praeteritum": [
+        {
+          "person": "ich",
+          "form": "war"
+        },
+        {
+          "person": "du",
+          "form": "warst"
+        },
+        {
+          "person": "er / sie / es",
+          "form": "war"
+        },
+        {
+          "person": "wir",
+          "form": "waren"
+        },
+        {
+          "person": "ihr",
+          "form": "wart"
+        },
+        {
+          "person": "sie / Sie",
+          "form": "waren"
+        }
+      ],
+      "perfekt": [
+        {
+          "person": "ich",
+          "form": "bin gewesen"
+        },
+        {
+          "person": "du",
+          "form": "bist gewesen"
+        },
+        {
+          "person": "er / sie / es",
+          "form": "ist gewesen"
+        },
+        {
+          "person": "wir",
+          "form": "sind gewesen"
+        },
+        {
+          "person": "ihr",
+          "form": "seid gewesen"
+        },
+        {
+          "person": "sie / Sie",
+          "form": "sind gewesen"
+        }
+      ],
+      "partizipII": "gewesen"
+    }
   },
   {
     "de": "haben",
@@ -6293,7 +6474,90 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "verlieren",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gehabt",
+    "auxiliary": "haben",
+    "conjugation": {
+      "praesens": [
+        {
+          "person": "ich",
+          "form": "habe"
+        },
+        {
+          "person": "du",
+          "form": "hast"
+        },
+        {
+          "person": "er / sie / es",
+          "form": "hat"
+        },
+        {
+          "person": "wir",
+          "form": "haben"
+        },
+        {
+          "person": "ihr",
+          "form": "habt"
+        },
+        {
+          "person": "sie / Sie",
+          "form": "haben"
+        }
+      ],
+      "praeteritum": [
+        {
+          "person": "ich",
+          "form": "hatte"
+        },
+        {
+          "person": "du",
+          "form": "hattest"
+        },
+        {
+          "person": "er / sie / es",
+          "form": "hatte"
+        },
+        {
+          "person": "wir",
+          "form": "hatten"
+        },
+        {
+          "person": "ihr",
+          "form": "hattet"
+        },
+        {
+          "person": "sie / Sie",
+          "form": "hatten"
+        }
+      ],
+      "perfekt": [
+        {
+          "person": "ich",
+          "form": "habe gehabt"
+        },
+        {
+          "person": "du",
+          "form": "hast gehabt"
+        },
+        {
+          "person": "er / sie / es",
+          "form": "hat gehabt"
+        },
+        {
+          "person": "wir",
+          "form": "haben gehabt"
+        },
+        {
+          "person": "ihr",
+          "form": "habt gehabt"
+        },
+        {
+          "person": "sie / Sie",
+          "form": "haben gehabt"
+        }
+      ],
+      "partizipII": "gehabt"
+    }
   },
   {
     "de": "werden",
@@ -6309,7 +6573,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "gehen / werden",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geblieben",
+    "auxiliary": "sein"
   },
   {
     "de": "kommen",
@@ -6317,7 +6583,9 @@
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gekommen",
+    "auxiliary": "sein"
   },
   {
     "de": "können",
@@ -6389,7 +6657,9 @@
     "pl": "Verbe (فعل)",
     "syn": "kennen",
     "ant": "missverstehen",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gewusst",
+    "auxiliary": "haben"
   },
   {
     "de": "kennen",
@@ -6397,7 +6667,9 @@
     "pl": "Verbe (فعل)",
     "syn": "wissen",
     "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gekannt",
+    "auxiliary": "haben"
   },
   {
     "de": "ich weiß",
@@ -6421,7 +6693,9 @@
     "pl": "Verbe (فعل)",
     "syn": "fahnden",
     "ant": "finden",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gesucht",
+    "auxiliary": "haben"
   },
   {
     "de": "finden",
@@ -6429,7 +6703,9 @@
     "pl": "Verbe (فعل)",
     "syn": "entdecken",
     "ant": "suchen / verlieren",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gefunden",
+    "auxiliary": "haben"
   },
   {
     "de": "besuchen",
@@ -6437,7 +6713,9 @@
     "pl": "Verbe (فعل)",
     "syn": "besichtigen",
     "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "besucht",
+    "auxiliary": "haben"
   },
   {
     "de": "laden",
@@ -6909,7 +7187,9 @@
     "pl": "Verbe (فعل)",
     "syn": "Ich denke / bedeuten / ich glaube",
     "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gemeint",
+    "auxiliary": "haben"
   },
   {
     "de": "die Meinung",
@@ -7069,7 +7349,9 @@
     "pl": "Verbe (فعل)",
     "syn": "Sie räumt das Kinderzimmer auf.",
     "ant": "der Müll",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "aufgeräumt",
+    "auxiliary": "haben"
   },
   {
     "de": "fallen",
@@ -7101,7 +7383,9 @@
     "pl": "Verbe (فعل)",
     "syn": "fahren / laufen",
     "ant": "bleiben",
-    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gegangen",
+    "auxiliary": "sein"
   },
   {
     "de": "nach unten",
@@ -7197,7 +7481,9 @@
     "pl": "Verbe (فعل)",
     "syn": "bezahlen / zahlen",
     "ant": "Geld abheben",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "ausgegeben",
+    "auxiliary": "haben"
   },
   {
     "de": "aussehen",
@@ -7205,7 +7491,9 @@
     "pl": "Verbe (فعل)",
     "syn": "erscheinen / wirken",
     "ant": "-",
-    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "ausgesehen",
+    "auxiliary": "haben"
   },
   {
     "de": "baden",
@@ -7213,7 +7501,9 @@
     "pl": "Verbe (فعل)",
     "syn": "duschen",
     "ant": "-",
-    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gebadet",
+    "auxiliary": "haben"
   },
   {
     "de": "bedeuten",
@@ -7221,7 +7511,9 @@
     "pl": "Verbe (فعل)",
     "syn": "meinen",
     "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "bedeutet",
+    "auxiliary": "haben"
   },
   {
     "de": "duschen",
@@ -7229,7 +7521,9 @@
     "pl": "Verbe (فعل)",
     "syn": "baden",
     "ant": "-",
-    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geduscht",
+    "auxiliary": "haben"
   },
   {
     "de": "blühen",
@@ -7301,7 +7595,9 @@
     "pl": "Verbe (فعل)",
     "syn": "kaufen",
     "ant": "-",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "eingekauft",
+    "auxiliary": "haben"
   },
   {
     "de": "versuchen",
@@ -7317,7 +7613,9 @@
     "pl": "Verbe (فعل)",
     "syn": "beschließen / wählen",
     "ant": "zögern",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "entschieden",
+    "auxiliary": "haben"
   },
   {
     "de": "missbrauchen",
@@ -7398,5 +7696,375 @@
     "syn": "aufhören",
     "ant": "-",
     "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "arbeiten",
+    "ar": "يعمل",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gearbeitet",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "beantworten",
+    "ar": "يجيب عن",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "beantwortet",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "diskutieren",
+    "ar": "يناقش",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "diskutiert",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "einschlafen",
+    "ar": "يغفو / ينام",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "eingeschlafen",
+    "auxiliary": "sein"
+  },
+  {
+    "de": "feiern",
+    "ar": "يحتفل",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gefeiert",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "fotografieren",
+    "ar": "يُصوّر",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "fotografiert",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "frühstücken",
+    "ar": "يتناول الفطور",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gefrühstückt",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "funktionieren",
+    "ar": "يعمل / يشتغل",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "funktioniert",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "geben",
+    "ar": "يعطي",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gegeben",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "glauben",
+    "ar": "يعتقد / يؤمن",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geglaubt",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "gucken",
+    "ar": "يشاهد / ينظر",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geguckt",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "helfen",
+    "ar": "يساعد",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geholfen",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "herstellen",
+    "ar": "يصنع / ينتج",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "hergestellt",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "holen",
+    "ar": "يجلب / يحضر",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geholt",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "informieren",
+    "ar": "يُخبر / يُعلم",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "informiert",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "klingeln",
+    "ar": "يرنّ / يقرع الجرس",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geklingelt",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "kontrollieren",
+    "ar": "يراقب / يفحص",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "kontrolliert",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "korrigieren",
+    "ar": "يصحّح",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "korrigiert",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "leihen",
+    "ar": "يستعير / يُعير",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geliehen",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "liegen",
+    "ar": "يستلقي / يوجد",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gelegen",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "messen",
+    "ar": "يقيس",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gemessen",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "mitbringen",
+    "ar": "يحضر معه",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "mitgebracht",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "nehmen",
+    "ar": "يأخذ",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "genommen",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "passen",
+    "ar": "يناسب / يلائم",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gepasst",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "passieren",
+    "ar": "يحدث / يقع",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "passiert",
+    "auxiliary": "sein"
+  },
+  {
+    "de": "schauen",
+    "ar": "ينظر / يشاهد",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geschaut",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "schlafen",
+    "ar": "ينام",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geschlafen",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "schmecken",
+    "ar": "يكون مذاقه / طعمه",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geschmeckt",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "schwimmen",
+    "ar": "يسبح",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "geschwommen",
+    "auxiliary": "sein"
+  },
+  {
+    "de": "stattfinden",
+    "ar": "يُقام / يحدث",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "stattgefunden",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "stimmen",
+    "ar": "يكون صحيحاً / يتفق",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "gestimmt",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "studieren",
+    "ar": "يدرس في الجامعة",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "studiert",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "trinken",
+    "ar": "يشرب",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "getrunken",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "verdienen",
+    "ar": "يكسب / يتقاضى",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "verdient",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "vergleichen",
+    "ar": "يقارن",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "verglichen",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "verstehen",
+    "ar": "يفهم",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "verstanden",
+    "auxiliary": "haben"
+  },
+  {
+    "de": "weitersuchen",
+    "ar": "يواصل البحث",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)",
+    "partizip2": "weitergesucht",
+    "auxiliary": "haben"
   }
 ]
