@@ -1,0 +1,3085 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="referrer" content="no-referrer">
+    <title>Deutsch Lernen - Développé par Ayoub Tarraf</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%23ffffff'/%3E%3Crect x='10' y='10' width='108' height='108' rx='22' fill='%23ffffff' stroke='%231e3a8a' stroke-width='6'/%3E%3Crect x='24' y='26' width='80' height='10' rx='4' fill='%230f172a'/%3E%3Crect x='24' y='40' width='80' height='10' rx='4' fill='%23dc2626'/%3E%3Crect x='24' y='54' width='80' height='10' rx='4' fill='%23f59e0b'/%3E%3Ctext x='64' y='96' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='26' fill='%231e3a8a'%3EDE-AR%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%23ffffff'/%3E%3Crect x='10' y='10' width='108' height='108' rx='22' fill='%23ffffff' stroke='%231e3a8a' stroke-width='6'/%3E%3Crect x='24' y='26' width='80' height='10' rx='4' fill='%230f172a'/%3E%3Crect x='24' y='40' width='80' height='10' rx='4' fill='%23dc2626'/%3E%3Crect x='24' y='54' width='80' height='10' rx='4' fill='%23f59e0b'/%3E%3Ctext x='64' y='96' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='26' fill='%231e3a8a'%3EDE-AR%3C/text%3E%3C/svg%3E">
+    <style>
+        :root {
+            --der: #2563eb;
+            --die: #dc2626;
+            --das: #16a34a;
+            --other: #7c3aed;
+            --primary: #1e3a8a;
+            --accent: #0284c7;
+            --bg: #f1f5f9;
+            --card-bg: #ffffff;
+            --border: #e2e8f0;
+            --text: #0f172a;
+            --muted: #64748b;
+            --safe-top: env(safe-area-inset-top, 0px);
+            --safe-bottom: env(safe-area-inset-bottom, 0px);
+        }
+
+        * {
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        input, textarea, select {
+            user-select: text;
+            -webkit-user-select: text;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100dvh;
+            background: #eef2f6;
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 16px;
+        }
+
+        .app {
+            width: 100%;
+            max-width: 720px;
+            background: var(--card-bg);
+            border-radius: 24px;
+            padding: 20px;
+            box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+            display: none;
+            border: 1px solid rgba(226, 232, 240, 0.9);
+        }
+        .app.unlocked { display: block; }
+
+        /* ==================================================================
+           LOGO APK SUR FOND BLANC & SIGNATURE DÉVELOPPEUR
+           ================================================================== */
+        .apk-logo-white {
+            background: #ffffff !important;
+            border: 1.5px solid #cbd5e1;
+            box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        /* ==================================================================
+           ÉCRAN DE VERROUILLAGE PRIVÉ (DEVICE LOCK)
+           ================================================================== */
+        .auth-screen {
+            width: 100%;
+            max-width: 420px;
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 28px 22px;
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.14);
+            text-align: center;
+            margin: auto;
+            border-top: 7px solid #1e3a8a;
+        }
+        .auth-icon-circle {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            margin-bottom: 12px;
+        }
+        .auth-dev-tag {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #1e3a8a;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            padding: 3px 10px;
+            border-radius: 99px;
+            margin-bottom: 10px;
+        }
+        .auth-screen h2 {
+            margin: 0 0 8px 0;
+            color: #0f172a;
+            font-size: 1.3rem;
+            font-weight: 800;
+        }
+        .auth-screen p {
+            font-size: 0.86rem;
+            color: #475569;
+            margin: 0 0 14px 0;
+            line-height: 1.48;
+        }
+        .device-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: #f1f5f9;
+            color: #334155;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 12px;
+            margin-bottom: 14px;
+            border: 1px solid #cbd5e1;
+            max-width: 100%;
+        }
+        .auth-error {
+            display: none;
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #f87171;
+            padding: 10px 12px;
+            border-radius: 12px;
+            font-size: 0.83rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            line-height: 1.4;
+        }
+
+        button * { pointer-events: none; }
+        button { cursor: pointer; touch-action: manipulation; }
+
+        /* ==================================================================
+           EN-TÊTE APP AVEC LOGO BLANC & "DÉVELOPPÉ PAR AYOUB TARRAF"
+           ================================================================== */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 14px;
+            padding-bottom: 11px;
+            border-bottom: 1.5px solid #f1f5f9;
+        }
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            min-width: 0;
+        }
+        .brand-logo {
+            width: 38px;
+            height: 38px;
+            border-radius: 11px;
+        }
+        .brand-titles {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            text-align: left;
+        }
+        .header h1 {
+            font-size: 1.04rem;
+            font-weight: 800;
+            margin: 0;
+            color: #0f172a;
+            letter-spacing: -0.02em;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            line-height: 1.15;
+        }
+        .dev-credit {
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #2563eb;
+            margin-top: 2px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            letter-spacing: 0.01em;
+        }
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+        .sync-badge {
+            font-size: 0.69rem;
+            font-weight: 700;
+            padding: 4px 8px;
+            border-radius: 20px;
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #bbf7d0;
+            white-space: nowrap;
+        }
+        .logout-btn {
+            background: #f8fafc;
+            color: #334155;
+            border: 1px solid #cbd5e1;
+            padding: 5px 9px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.75rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            transition: all 0.15s;
+        }
+        .logout-btn:active { background: #fee2e2; color: #dc2626; border-color: #fca5a5; }
+
+        /* ==================================================================
+           BARRE DE NAVIGATION
+           ================================================================== */
+        .main-nav {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+            background: #f1f5f9;
+            padding: 5px;
+            border-radius: 14px;
+            margin-bottom: 14px;
+            border: 1px solid #e2e8f0;
+        }
+        .main-nav.has-admin {
+            grid-template-columns: repeat(4, 1fr);
+        }
+        .nav-tab {
+            border: none;
+            background: transparent;
+            color: #64748b;
+            padding: 9px 6px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.82rem;
+            transition: all 0.18s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            text-align: center;
+        }
+        .nav-tab .tab-ico { font-size: 1rem; line-height: 1; }
+        .nav-tab .tab-lbl { line-height: 1.15; }
+        .nav-tab.active {
+            background: #ffffff;
+            color: #1e3a8a;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+        }
+        .nav-tab.active.listen-tab { color: #6d28d9; }
+        .nav-tab.active.test-tab { color: #0369a1; }
+
+        /* ==================================================================
+           PANNEAU DE CONTRÔLE & SÉLECTEUR MINI DE CATÉGORIES (NON PLEIN ÉCRAN)
+           ================================================================== */
+        .control-panel {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 15px;
+            padding: 10px 12px;
+            margin-bottom: 11px;
+        }
+        .compact-toolbar {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 8px;
+            flex-wrap: nowrap;
+            width: 100%;
+        }
+        .field-label {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 800;
+            color: #64748b;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+        }
+
+        /* Sélecteur Mini Catégorie & Type (Popover flottant compact sur 1 ligne) */
+        .mini-cat-dropdown {
+            position: relative;
+            flex: 1 1 46%;
+            min-width: 0;
+            max-width: 50%;
+        }
+        .mini-cat-trigger {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 4px;
+            width: 100%;
+            height: 38px;
+            padding: 0 8px;
+            background: #eff6ff;
+            color: #1e3a8a;
+            border: 1.5px solid #93c5fd;
+            border-radius: 10px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            white-space: nowrap;
+            overflow: hidden;
+            transition: all 0.15s;
+        }
+        .mini-cat-trigger > span:first-child,
+        .mini-cat-trigger > span:last-child {
+            flex-shrink: 0;
+        }
+        .mini-cat-trigger-txt {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            flex: 1 1 auto;
+            min-width: 0;
+            text-align: left;
+        }
+        .mini-cat-trigger:active {
+            background: #dbeafe;
+            transform: scale(0.98);
+        }
+        .mini-cat-menu {
+            display: none;
+            position: absolute;
+            top: calc(100% + 5px);
+            left: 0;
+            z-index: 350;
+            width: 235px;
+            max-width: 82vw;
+            max-height: 225px;
+            overflow-y: auto;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 4px;
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+        }
+        .mini-cat-menu.open {
+            display: block;
+        }
+        .mini-cat-option {
+            display: block;
+            width: 100%;
+            text-align: left;
+            padding: 7px 10px;
+            border: none;
+            border-radius: 8px;
+            background: transparent;
+            color: #1e293b;
+            font-size: 0.76rem;
+            font-weight: 600;
+            line-height: 1.25;
+            margin-bottom: 2px;
+        }
+        .mini-cat-option:hover, .mini-cat-option:active {
+            background: #f1f5f9;
+        }
+        .mini-cat-option.selected {
+            background: #eff6ff;
+            color: #1d4ed8;
+            font-weight: 800;
+        }
+
+        .select-input, .search-input, .form-input {
+            width: 100%;
+            height: 38px;
+            padding: 6px 10px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 10px;
+            font-size: 16px; /* Évite le zoom automatique iOS */
+            background: #ffffff;
+            color: #0f172a;
+            outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .select-input:focus, .search-input:focus, .form-input:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+        }
+        .mini-type-select {
+            height: 36px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 4px 8px;
+            border-radius: 10px;
+        }
+
+        .search-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
+            flex: 1 1 54%;
+            min-width: 0;
+        }
+        .search-wrap .search-input {
+            padding-right: 28px;
+            font-size: 14px;
+        }
+        .search-clear-btn {
+            position: absolute;
+            right: 6px;
+            width: 22px;
+            height: 22px;
+            border: none;
+            border-radius: 50%;
+            background: #e2e8f0;
+            color: #475569;
+            font-size: 0.7rem;
+            font-weight: 800;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Filtres horizontaux compacts */
+        .filters {
+            display: flex;
+            gap: 5px;
+            overflow-x: auto;
+            padding: 2px 0;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        .filters::-webkit-scrollbar { display: none; }
+        .filter-btn {
+            padding: 5px 11px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 20px;
+            background: #ffffff;
+            color: #334155;
+            font-weight: 700;
+            white-space: nowrap;
+            font-size: 0.74rem;
+            transition: all 0.15s;
+            flex-shrink: 0;
+        }
+        /* Couleurs inversées : fond blanc + texte coloré par défaut, fond coloré + texte blanc quand actif */
+        #sf-all { color: #1e293b; border-color: #94a3b8; }
+        #sf-all.active { background: #1e293b; color: #ffffff !important; border-color: #1e293b; box-shadow: 0 2px 6px rgba(30, 41, 59, 0.25); }
+
+        #sf-der { color: #2563eb; border-color: #93c5fd; }
+        #sf-der.active { background: #2563eb; color: #ffffff !important; border-color: #2563eb; box-shadow: 0 2px 6px rgba(37, 99, 235, 0.28); }
+
+        #sf-die { color: #dc2626; border-color: #fca5a5; }
+        #sf-die.active { background: #dc2626; color: #ffffff !important; border-color: #dc2626; box-shadow: 0 2px 6px rgba(220, 38, 38, 0.28); }
+
+        #sf-das { color: #16a34a; border-color: #86efac; }
+        #sf-das.active { background: #16a34a; color: #ffffff !important; border-color: #16a34a; box-shadow: 0 2px 6px rgba(22, 163, 74, 0.28); }
+
+        #sf-verbe { color: #7c3aed; border-color: #c4b5fd; }
+        #sf-verbe.active { background: #7c3aed; color: #ffffff !important; border-color: #7c3aed; box-shadow: 0 2px 6px rgba(124, 58, 237, 0.28); }
+
+        #sf-adjectif { color: #d97706; border-color: #fcd34d; }
+        #sf-adjectif.active { background: #d97706; color: #ffffff !important; border-color: #d97706; box-shadow: 0 2px 6px rgba(217, 119, 6, 0.28); }
+
+        #sf-adverbe { color: #0d9488; border-color: #5eead4; }
+        #sf-adverbe.active { background: #0d9488; color: #ffffff !important; border-color: #0d9488; box-shadow: 0 2px 6px rgba(13, 148, 136, 0.28); }
+
+        /* Barre de progression & compteur */
+        .status-strip {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #475569;
+            margin-bottom: 6px;
+            padding: 0 2px;
+            gap: 8px;
+            white-space: nowrap;
+        }
+        .status-strip > span:first-child {
+            flex-shrink: 0;
+        }
+        .status-strip > span:last-child {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            min-width: 0;
+            text-align: right;
+        }
+        .progress-track {
+            width: 100%;
+            height: 4px;
+            background: #e2e8f0;
+            border-radius: 99px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #2563eb, #0284c7);
+            border-radius: 99px;
+            transition: width 0.25s ease;
+        }
+
+        /* ==================================================================
+           CARTE PRINCIPALE (POLICE ADAPTÉE AUX PHRASES LONGUES)
+           ================================================================== */
+        .card {
+            border-radius: 18px;
+            padding: 16px 14px;
+            text-align: center;
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-top: 7px solid var(--der);
+            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+            margin-bottom: 12px;
+            position: relative;
+        }
+        .badges-header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 20px;
+            color: white;
+            font-weight: 700;
+            font-size: 0.72rem;
+            direction: ltr;
+        }
+        .mini-cat-badge {
+            display: inline-block;
+            padding: 3px 9px;
+            border-radius: 20px;
+            background: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            font-weight: 700;
+            font-size: 0.68rem;
+        }
+
+        /* Affichage du mot/phrase allemand sur UNE SEULE LIGNE nette et lisible */
+        .word-main {
+            font-size: clamp(1.38rem, 5.2vw, 1.9rem);
+            font-weight: 800;
+            color: #0f172a;
+            margin: 12px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: nowrap;
+            line-height: 1.25;
+            max-width: 100%;
+        }
+        .word-main > span:first-child {
+            white-space: nowrap;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            max-width: calc(100% - 54px);
+            padding: 2px 0;
+        }
+        .word-main > span:first-child::-webkit-scrollbar { display: none; }
+        .phrase-long {
+            font-size: clamp(1.16rem, 4.4vw, 1.55rem) !important;
+            line-height: 1.25 !important;
+        }
+        .phrase-xlong {
+            font-size: clamp(1.02rem, 3.8vw, 1.35rem) !important;
+            line-height: 1.25 !important;
+        }
+
+        .audio-btn {
+            background: linear-gradient(135deg, #eff6ff, #dbeafe);
+            border: 2px solid #93c5fd;
+            border-radius: 50%;
+            width: 42px;
+            height: 42px;
+            font-size: 1.12rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 3px 8px rgba(37, 99, 235, 0.14);
+            transition: transform 0.12s;
+        }
+        .audio-btn:active { transform: scale(0.92); }
+
+        .swipe-hint {
+            font-size: 0.68rem;
+            color: #94a3b8;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .toggle-details-btn {
+            background: #f8fafc;
+            color: #1e293b;
+            border: 1.5px dashed #94a3b8;
+            width: 100%;
+            padding: 10px;
+            border-radius: 11px;
+            font-weight: 700;
+            font-size: 0.86rem;
+            margin-top: 6px;
+            display: block;
+        }
+        .toggle-details-btn:active { background: #f1f5f9; }
+
+        .details-box {
+            display: none;
+            margin-top: 12px;
+            background: #f8fafc;
+            padding: 10px 12px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .details-box.show { display: block; }
+        .detail-item {
+            padding: 7px 0;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 0.86rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            direction: rtl;
+            gap: 8px;
+            text-align: right;
+            line-height: 1.4;
+        }
+        .detail-item:last-child { border-bottom: none; }
+        .detail-label {
+            font-weight: 700;
+            color: #64748b;
+            font-size: 0.78rem;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .detail-val {
+            font-weight: 800;
+            color: #0f172a;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+        .de-text {
+            direction: ltr;
+            font-weight: 700;
+            color: #2563eb;
+            text-align: left;
+            font-size: 0.84rem;
+        }
+
+        /* Boutons de navigation */
+        .nav-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .btn {
+            min-height: 44px;
+            padding: 10px 8px;
+            border: none;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: white;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            transition: transform 0.1s, opacity 0.15s;
+            box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+        }
+        .btn:active { transform: scale(0.96); }
+        .btn-nav { background: #2563eb; }
+        .btn-rand { background: #475569; }
+        .btn-success { background: #16a34a; }
+        .btn-danger { background: #dc2626; }
+        .btn-purple { background: #7c3aed; }
+
+        /* ==================================================================
+           VUE 2 : TEST DES CONNAISSANCES
+           ================================================================== */
+        .quiz-options {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 8px;
+            margin-top: 12px;
+            direction: rtl;
+        }
+        .quiz-option-btn {
+            min-height: 44px;
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            color: #0f172a;
+            padding: 10px 13px;
+            border-radius: 12px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            text-align: right;
+            line-height: 1.38;
+            overflow-wrap: anywhere;
+            transition: all 0.15s;
+        }
+        .quiz-option-btn:active:not(:disabled) { transform: scale(0.98); border-color: #0284c7; }
+        .quiz-option-btn.correct { background: #dcfce7 !important; border-color: #16a34a !important; color: #15803d !important; }
+        .quiz-option-btn.wrong { background: #fee2e2 !important; border-color: #dc2626 !important; color: #dc2626 !important; }
+
+        /* ==================================================================
+           VUE 3 : LECTEUR AUDIO CONTINUE
+           ================================================================== */
+        .listen-steps {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin: 10px 0;
+            flex-wrap: wrap;
+        }
+        .step-chip {
+            padding: 4px 9px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            background: #f1f5f9;
+            color: #64748b;
+            border: 1.5px solid #cbd5e1;
+            transition: all 0.2s;
+        }
+        .step-chip.active-step {
+            background: #ede9fe;
+            color: #6d28d9;
+            border-color: #7c3aed;
+            transform: scale(1.04);
+        }
+        .listen-preview-box {
+            background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+            border: 1.5px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 14px 12px;
+            margin: 10px 0;
+        }
+        .listen-de-text {
+            font-size: clamp(1.32rem, 4.9vw, 1.82rem);
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.25;
+            white-space: nowrap;
+            overflow-x: auto;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            padding: 2px 0;
+        }
+        .listen-de-text::-webkit-scrollbar { display: none; }
+        .listen-pl-text {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #2563eb;
+            margin-top: 6px;
+            line-height: 1.35;
+            overflow-wrap: anywhere;
+        }
+        .conjugation-panel {
+            margin-top: 12px;
+            padding: 12px;
+            border: 1.5px solid #bfdbfe;
+            border-radius: 13px;
+            background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+            text-align: left;
+            direction: ltr;
+        }
+        .conjugation-panel h4 {
+            margin: 0 0 9px;
+            color: #1e3a8a;
+            font-size: 0.9rem;
+        }
+        .conjugation-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 9px;
+        }
+        .conjugation-group {
+            min-width: 0;
+            border: 1px solid #dbeafe;
+            border-radius: 10px;
+            background: #fff;
+            padding: 8px;
+        }
+        .conjugation-group h5 {
+            margin: 0 0 6px;
+            color: #1d4ed8;
+            font-size: 0.78rem;
+        }
+        .conjugation-table { width: 100%; border-collapse: collapse; font-size: 0.75rem; }
+        .conjugation-table td { padding: 4px 3px; border-bottom: 1px solid #eff6ff; }
+        .conjugation-table tr:last-child td { border-bottom: none; }
+        .conjugation-table td:first-child { color: #64748b; font-weight: 700; white-space: nowrap; }
+        .conjugation-table td:last-child { color: #0f172a; font-weight: 800; text-align: right; }
+        .conjugation-partizip {
+            margin-top: 8px;
+            padding: 7px 9px;
+            border-radius: 9px;
+            background: #dbeafe;
+            color: #1e3a8a;
+            font-size: 0.8rem;
+            font-weight: 800;
+        }
+        .quiz-answer-hint {
+            display: none;
+            margin-top: 12px;
+            padding: 10px 12px;
+            border-radius: 11px;
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            color: #166534;
+            line-height: 1.5;
+            font-size: 0.84rem;
+            text-align: center;
+        }
+        .quiz-answer-hint.show { display: block; }
+        .quiz-answer-hint .arabic-answer { display: block; direction: rtl; font-weight: 800; margin-top: 3px; }
+        @media (max-width: 420px) {
+            .conjugation-grid { grid-template-columns: 1fr; }
+        }
+
+        .listen-ar-text {
+            font-size: 1.02rem;
+            font-weight: 800;
+            color: #15803d;
+            margin-top: 8px;
+            direction: rtl;
+            line-height: 1.42;
+            overflow-wrap: anywhere;
+        }
+        .listen-options-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            color: #334155;
+        }
+        .listen-options-row label {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: #ffffff;
+            padding: 5px 9px;
+            border-radius: 9px;
+            border: 1px solid #cbd5e1;
+            cursor: pointer;
+        }
+        .playing-pulse { animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.84; } }
+
+        /* ==================================================================
+           LISTE COMPLÈTE TRIÉE PAR CATÉGORIE
+           ================================================================== */
+        .list-container {
+            max-height: 380px;
+            overflow-y: auto;
+            margin-top: 8px;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 14px;
+            padding: 0;
+            display: none;
+            background: #ffffff;
+        }
+        .list-container.open { display: block; }
+        .list-cat-group-header {
+            position: sticky;
+            top: 0;
+            z-index: 2;
+            background: #1e3a8a;
+            color: #ffffff;
+            padding: 8px 12px;
+            font-size: 0.78rem;
+            font-weight: 800;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1e40af;
+        }
+        .list-cat-count {
+            background: rgba(255, 255, 255, 0.22);
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.7rem;
+        }
+        .list-item {
+            padding: 9px 12px;
+            border-bottom: 1px solid #f1f5f9;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-size: 0.82rem;
+            gap: 8px;
+            line-height: 1.35;
+        }
+        .list-item:active { background: #eff6ff; }
+        .list-pill {
+            font-size: 0.65rem;
+            padding: 2px 6px;
+            border-radius: 9px;
+            color: white;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        /* ==================================================================
+           PANNEAU ADMIN (ACCÈS UTILISATEURS)
+           ================================================================== */
+        .admin-section-box {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 14px;
+        }
+        .admin-section-box h4 {
+            margin: 0 0 8px 0;
+            color: #0f172a;
+            font-size: 0.96rem;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+        .admin-inputs-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .user-row {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            padding: 11px;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            margin-bottom: 8px;
+            background: #ffffff;
+            gap: 8px;
+        }
+        .user-meta { text-align: left; font-size: 0.84rem; }
+        .user-lock-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 8px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            margin-top: 4px;
+        }
+        .user-lock-badge.locked { background: #dbeafe; color: #1e40af; }
+        .user-lock-badge.free { background: #dcfce7; color: #166534; }
+        .small-btn {
+            flex: 1;
+            padding: 8px 10px;
+            border: none;
+            border-radius: 8px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            color: white;
+            text-align: center;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #0f172a;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 0.82rem;
+            display: none;
+            z-index: 10000;
+            text-align: center;
+            max-width: 90%;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.28);
+        }
+
+        /* ==================================================================
+           LAYOUT MOBILE NATIVE APP (TÉLÉPHONE <= 680px)
+           ================================================================== */
+        @media (max-width: 680px) {
+            body {
+                padding: 0;
+                background: #f8fafc;
+            }
+            .auth-screen {
+                margin: 24px 14px;
+                padding: 26px 18px;
+                border-radius: 22px;
+            }
+            .app {
+                max-width: 100%;
+                min-height: 100dvh;
+                border-radius: 0;
+                border: none;
+                box-shadow: none;
+                padding: 0 11px calc(82px + var(--safe-bottom)) 11px;
+                background: #f8fafc;
+            }
+            .header {
+                position: sticky;
+                top: 0;
+                z-index: 90;
+                margin: 0 -11px 10px -11px;
+                padding: calc(9px + var(--safe-top)) 12px 9px 12px;
+                background: rgba(255, 255, 255, 0.96);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                border-bottom: 1px solid #e2e8f0;
+            }
+            .header h1 { font-size: 0.98rem; }
+            .dev-credit { font-size: 0.66rem; }
+            .sync-badge { font-size: 0.66rem; padding: 3px 7px; }
+
+            /* Barre de navigation fixée en bas de l'écran du téléphone */
+            .main-nav {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 200;
+                margin: 0;
+                border-radius: 0;
+                border: none;
+                border-top: 1px solid #cbd5e1;
+                background: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(14px);
+                -webkit-backdrop-filter: blur(14px);
+                padding: 5px 5px calc(5px + var(--safe-bottom)) 5px;
+                box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.08);
+            }
+            .main-nav.has-admin {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            .nav-tab {
+                flex-direction: column;
+                gap: 2px;
+                padding: 5px 2px;
+                font-size: 0.7rem;
+                border-radius: 10px;
+            }
+            .nav-tab .tab-ico { font-size: 1.2rem; }
+            .nav-tab.active {
+                background: #eff6ff;
+                box-shadow: none;
+            }
+            .nav-tab.active.listen-tab { background: #f3e8ff; }
+            .nav-tab.active.test-tab { background: #e0f2fe; }
+
+            .admin-inputs-grid {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+            .control-panel {
+                padding: 9px 10px;
+                border-radius: 14px;
+                background: #ffffff;
+                box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+            }
+            .card {
+                padding: 15px 12px;
+                border-radius: 16px;
+            }
+            .btn {
+                min-height: 45px;
+                font-size: 0.84rem;
+                border-radius: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="toast" id="toastMsg">Message</div>
+
+<!-- Écran de connexion obligatoire avec verrouillage par appareil -->
+<div class="auth-screen" id="authScreen">
+    <div class="auth-icon-circle apk-logo-white">
+        <svg width="42" height="42" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo DE-AR">
+            <rect x="4" y="6" width="56" height="52" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.5"/>
+            <rect x="12" y="13" width="40" height="5" rx="2" fill="#0F172A"/>
+            <rect x="12" y="20" width="40" height="5" rx="2" fill="#DC2626"/>
+            <rect x="12" y="27" width="40" height="5" rx="2" fill="#F59E0B"/>
+            <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#1E3A8A">DE-AR</text>
+        </svg>
+    </div>
+    <div class="auth-dev-tag">✨ Développé par Ayoub Tarraf</div>
+    <h2>Accès Privé & Protégé</h2>
+    <p>Saisis ton mot de passe personnel.<br><b>Sécurité :</b> chaque mot de passe invité se connecte <b>une seule fois sur un seul appareil</b> et y reste verrouillé automatiquement.</p>
+    <div class="device-pill" id="devicePreviewPill">📱 Appareil détecté : vérification...</div>
+    <div class="auth-error" id="authErrorBox"></div>
+    <input type="password" id="accessCodeInput" class="form-input" placeholder="Mot de passe d'accès..." style="text-align:center;font-weight:bold;margin-bottom:14px;height:46px;" onkeydown="if(event.key==='Enter') loginWithCode()">
+    <button type="button" class="btn btn-nav" style="height:46px;font-size:0.94rem;" onclick="loginWithCode()">🔓 Déverrouiller l'application</button>
+</div>
+
+<!-- Application Principale -->
+<div class="app" id="appRoot">
+    <div class="header">
+        <div class="header-brand">
+            <span class="brand-logo apk-logo-white">
+                <svg width="28" height="28" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="4" y="6" width="56" height="52" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="3.5"/>
+                    <rect x="12" y="13" width="40" height="5" rx="2" fill="#0F172A"/>
+                    <rect x="12" y="20" width="40" height="5" rx="2" fill="#DC2626"/>
+                    <rect x="12" y="27" width="40" height="5" rx="2" fill="#F59E0B"/>
+                    <text x="32" y="49" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="13" fill="#1E3A8A">DE-AR</text>
+                </svg>
+            </span>
+            <div class="brand-titles">
+                <h1>Deutsch Vocabulaire</h1>
+                <div class="dev-credit">Développé par Ayoub Tarraf</div>
+            </div>
+        </div>
+        <div class="header-right">
+            <span class="sync-badge" id="syncBadge">🔒 Vérifié</span>
+            <button type="button" class="logout-btn" onclick="logoutApp()" title="Déconnexion">🚪 Quitter</button>
+        </div>
+    </div>
+
+    <!-- Barre d'onglets (En haut sur PC, Fixée en bas sur Téléphone) -->
+    <nav class="main-nav" id="mainNavBar">
+        <button type="button" class="nav-tab active" id="tab-study" onclick="switchView('study')">
+            <span class="tab-ico">📖</span>
+            <span class="tab-lbl">Étude</span>
+        </button>
+        <button type="button" class="nav-tab test-tab" id="tab-test" onclick="switchView('test')">
+            <span class="tab-ico">🎮</span>
+            <span class="tab-lbl">Test des connaissances</span>
+        </button>
+        <button type="button" class="nav-tab listen-tab" id="tab-listen" onclick="switchView('listen')">
+            <span class="tab-ico">🎧</span>
+            <span class="tab-lbl">Écoute</span>
+        </button>
+        <button type="button" class="nav-tab" id="tab-admin" style="display:none;" onclick="switchView('admin')">
+            <span class="tab-ico">🛠️</span>
+            <span class="tab-lbl">Admin</span>
+        </button>
+    </nav>
+
+    <!-- ===================================================================== -->
+    <!-- VUE 1 : ÉTUDE                                                         -->
+    <!-- ===================================================================== -->
+    <div id="view-study">
+        <div class="control-panel">
+            <!-- Barre compacte : Mini sélecteur catégorie (non plein écran) + Recherche sur 1 seule ligne -->
+            <div class="compact-toolbar">
+                <div class="mini-cat-dropdown">
+                    <select id="studyCategorySelect" style="display:none;" onchange="applyStudyFilters()">
+                        <option value="all">Toutes les catégories</option>
+                    </select>
+                    <button type="button" class="mini-cat-trigger" onclick="toggleMiniCatMenu('studyCatMenu', event)">
+                        <span>📂</span>
+                        <span class="mini-cat-trigger-txt" id="studyCatBtnText">Toutes les catégories</span>
+                        <span>▾</span>
+                    </button>
+                    <div class="mini-cat-menu" id="studyCatMenu"></div>
+                </div>
+
+                <div class="search-wrap">
+                    <input type="text" id="studySearchInput" class="search-input" placeholder="🔍 بحث بالعربية أو الألمانية..." oninput="applyStudyFilters()">
+                    <button type="button" class="search-clear-btn" onclick="clearStudySearch()" title="Effacer">✕</button>
+                </div>
+            </div>
+            <div class="level-filter-row" style="display:flex;align-items:center;gap:8px;margin:8px 0 2px;">
+                <label for="studyLevelSelect" style="font-size:0.76rem;font-weight:800;color:#475569;white-space:nowrap;">Niveau :</label>
+                <select id="studyLevelSelect" class="select-input" style="max-width:190px;height:36px;font-size:0.82rem;" onchange="applyStudyFilters()">
+                    <option value="all">Tous les niveaux</option>
+                    <option value="A1">A1 · Débutant</option>
+                    <option value="A2">A2 · Élémentaire</option>
+                </select>
+                <span style="font-size:0.68rem;color:#64748b;">Classement estimé</span>
+            </div>
+
+            <div class="filters">
+                <button type="button" class="filter-btn active" id="sf-all" onclick="setStudyTypeFilter('all')">Tous</button>
+                <button type="button" class="filter-btn" id="sf-der" onclick="setStudyTypeFilter('der')">🔵 der</button>
+                <button type="button" class="filter-btn" id="sf-die" onclick="setStudyTypeFilter('die')">🔴 die</button>
+                <button type="button" class="filter-btn" id="sf-das" onclick="setStudyTypeFilter('das')">🟢 das</button>
+                <button type="button" class="filter-btn" id="sf-verbe" onclick="setStudyTypeFilter('verbe')">🟣 Verbes</button>
+                <button type="button" class="filter-btn" id="sf-adjectif" onclick="setStudyTypeFilter('adjectif')">🟠 Adjectifs</button>
+                <button type="button" class="filter-btn" id="sf-adverbe" onclick="setStudyTypeFilter('adverbe')">💠 Adverbes / Autres</button>
+            </div>
+        </div>
+
+        <div class="status-strip">
+            <span id="studyCounterText">Mot : 0 / 0</span>
+            <span id="studyActiveCatLabel">Toutes les catégories</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="studyProgressFill"></div></div>
+
+        <div class="card" id="mainCard">
+            <!-- Catégorie en mini en haut du mot + type grammatical -->
+            <div class="badges-header">
+                <span class="mini-cat-badge" id="badgeCategory">📂 ...</span>
+                <span class="badge" id="badgeType">...</span>
+                <span class="badge" id="badgeLevel" style="background:#0f766e;">A1</span>
+            </div>
+            <div class="word-main">
+                <span id="wordDe">...</span>
+                <button type="button" class="audio-btn" onclick="speakCurrentStudyWord()" title="Écouter en allemand">🔊</button>
+            </div>
+            <div class="swipe-hint">👈 Glisse la carte à gauche ou à droite 👉</div>
+            <button type="button" class="toggle-details-btn" onclick="toggleDetailsBox()">👁️ Afficher / Masquer l'explication (إظهار الشرح)</button>
+
+            <!-- Détails des mots -->
+            <div class="details-box" id="detailsBox">
+                <div class="detail-item">
+                    <span class="detail-label">الترجمة (Traduction) :</span>
+                    <span class="detail-val" id="wordAr">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">النوع (Type de mot) :</span>
+                    <span class="detail-val de-text" id="wordTypeDetail">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label" id="wordPlLabel">الجمع / الصيغة (Pluriel) :</span>
+                    <span class="detail-val de-text" id="wordPl">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">المرادف (Synonyme) :</span>
+                    <span class="detail-val de-text" id="wordSyn">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">العكس (Contraire) :</span>
+                    <span class="detail-val de-text" id="wordAnt">-</span>
+                </div>
+                <div id="studyConjugationBox"></div>
+            </div>
+        </div>
+
+        <div class="nav-grid">
+            <button type="button" class="btn btn-nav" onclick="goPrev()">⬅️ Précédent</button>
+            <button type="button" class="btn btn-rand" onclick="goRandom()">🎲 Aléatoire</button>
+            <button type="button" class="btn btn-nav" onclick="goNext()">Suivant ➡️</button>
+        </div>
+
+        <div style="margin-top: 8px;">
+            <button type="button" class="filter-btn" style="width:100%; padding:11px; font-size:0.82rem; border-radius:12px;" onclick="toggleWordList()">📋 Afficher / Masquer la liste complète (triée par catégorie)</button>
+            <div class="list-container" id="wordListContainer"></div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- VUE 2 : TEST DES CONNAISSANCES (100% ALÉATOIRE - MINI SÉLECTEUR)      -->
+    <!-- ===================================================================== -->
+    <div id="view-test" style="display:none;">
+        <div class="control-panel">
+            <div class="compact-toolbar" style="margin-bottom:0; width:100%;">
+                <div class="mini-cat-dropdown" style="flex: 1 1 auto; max-width: none; min-width: 0;">
+                    <select id="testCategorySelect" style="display:none;" onchange="rebuildTestPool()">
+                        <option value="all">🎲 Toutes les catégories (100 % Aléatoire)</option>
+                    </select>
+                    <button type="button" class="mini-cat-trigger" onclick="toggleMiniCatMenu('testCatMenu', event)">
+                        <span>🎯</span>
+                        <span class="mini-cat-trigger-txt" id="testCatBtnText">Toutes (100 % Aléatoire)</span>
+                        <span>▾</span>
+                    </button>
+                    <div class="mini-cat-menu" style="width:100%; max-width:none;" id="testCatMenu"></div>
+                </div>
+
+                <div style="flex: 0 0 auto;">
+                    <button type="button" class="btn btn-nav" style="min-height:38px; height:38px; padding:0 14px; font-size:0.78rem; border-radius:10px; white-space:nowrap;" onclick="rebuildTestPool()">🔀 Tirage</button>
+                </div>
+            </div>
+            <div class="level-filter-row" style="display:flex;align-items:center;gap:8px;margin-top:9px;">
+                <label for="testLevelSelect" style="font-size:0.76rem;font-weight:800;color:#475569;white-space:nowrap;">Niveau :</label>
+                <select id="testLevelSelect" class="select-input" style="max-width:190px;height:36px;font-size:0.82rem;" onchange="rebuildTestPool()">
+                    <option value="all">Tous les niveaux</option>
+                    <option value="A1">A1 · Débutant</option>
+                    <option value="A2">A2 · Élémentaire</option>
+                </select>
+                <span style="font-size:0.68rem;color:#64748b;">Classement estimé</span>
+            </div>
+        </div>
+
+        <div class="card" id="quizCard">
+            <div id="quizQuestionView">
+                <div class="badges-header">
+                    <span class="badge" id="quizScoreBadge" style="background:#0284c7;">Score : 0 / 0</span>
+                    <span class="badge" id="quizLevelBadge" style="background:#0f766e;">A1</span>
+                </div>
+                <div id="quizPrompt" style="font-size:0.82rem; color:#64748b; margin-top:4px; font-weight:600;">Choisis la bonne traduction en arabe :</div>
+                <div class="word-main" style="margin: 12px 0;">
+                    <span id="quizWordDe">...</span>
+                    <button type="button" class="audio-btn" onclick="speakQuizWord()" title="Écouter">🔊</button>
+                </div>
+                <div class="quiz-options" id="quizOptionsContainer"></div>
+                <div class="quiz-answer-hint" id="quizAnswerHint"></div>
+                <div id="quizNextBox" style="margin-top: 14px; display: none;">
+                    <button type="button" class="btn btn-success" onclick="nextQuizQuestion()">Question Suivante ➡️</button>
+                </div>
+            </div>
+
+            <div id="quizResultView" style="display: none;">
+                <span class="badge" style="background:#16a34a; font-size:0.9rem; padding:6px 14px;">🏆 Test Terminé !</span>
+                <h2 id="quizFinalTitle" style="margin:12px 0; color:#0f172a; font-size:1.25rem;">Ton Score : 0 / 0</h2>
+                <p id="quizFinalSubtitle" style="color:#475569; font-size:0.86rem; margin-bottom:16px;"></p>
+                <button type="button" class="btn btn-nav" onclick="rebuildTestPool()">🔄 Recommencer le Test (100 % Aléatoire)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- VUE 3 : ÉCOUTE CONTINUE (ALLEMAND -> PLURIEL -> ARABE)                -->
+    <!-- ===================================================================== -->
+    <div id="view-listen" style="display:none;">
+        <div class="control-panel">
+            <!-- Barre compacte : Mini sélecteur Catégorie + Mini sélecteur Type sur 1 seule ligne -->
+            <div class="compact-toolbar">
+                <div class="mini-cat-dropdown">
+                    <select id="listenCategorySelect" style="display:none;" onchange="applyListenFilters()">
+                        <option value="all">Toutes les catégories</option>
+                    </select>
+                    <button type="button" class="mini-cat-trigger" onclick="toggleMiniCatMenu('listenCatMenu', event)">
+                        <span>📂</span>
+                        <span class="mini-cat-trigger-txt" id="listenCatBtnText">Toutes les catégories</span>
+                        <span>▾</span>
+                    </button>
+                    <div class="mini-cat-menu" id="listenCatMenu"></div>
+                </div>
+
+                <div class="mini-cat-dropdown">
+                    <select id="listenTypeSelect" style="display:none;" onchange="applyListenFilters()">
+                        <option value="all">Tous les types</option>
+                        <option value="nom">Noms (der / die / das)</option>
+                        <option value="verbe">Verbes (فعل)</option>
+                        <option value="adjectif">Adjectifs (صفة)</option>
+                        <option value="adverbe">Adverbes / Autres (ظرف / أخرى)</option>
+                    </select>
+                    <button type="button" class="mini-cat-trigger" style="background:#f5f3ff;color:#5b21b6;border-color:#c4b5fd;" onclick="toggleMiniCatMenu('listenTypeMenu', event)">
+                        <span>🏷️</span>
+                        <span class="mini-cat-trigger-txt" id="listenTypeBtnText">Tous les types</span>
+                        <span>▾</span>
+                    </button>
+                    <div class="mini-cat-menu" style="left:auto;right:0;" id="listenTypeMenu"></div>
+                </div>
+            </div>
+            <div class="level-filter-row" style="display:flex;align-items:center;gap:8px;margin:8px 0 2px;">
+                <label for="listenLevelSelect" style="font-size:0.76rem;font-weight:800;color:#475569;white-space:nowrap;">Niveau :</label>
+                <select id="listenLevelSelect" class="select-input" style="max-width:190px;height:36px;font-size:0.82rem;" onchange="applyListenFilters()">
+                    <option value="all">Tous les niveaux</option>
+                    <option value="A1">A1 · Débutant</option>
+                    <option value="A2">A2 · Élémentaire</option>
+                </select>
+                <span style="font-size:0.68rem;color:#64748b;">Classement estimé</span>
+            </div>
+
+            <div class="listen-options-row">
+                <label><input type="checkbox" id="chkSpeakPlural" checked> Partizip II / Pluriel</label>
+                <label><input type="checkbox" id="chkSpeakArabic" checked> Arabe</label>
+                <label>Vitesse :
+                    <select id="listenSpeedSelect" style="padding:2px 5px; border-radius:6px; border:1px solid #cbd5e1; font-weight:bold; font-size:0.76rem;">
+                        <option value="0.8">0.8x · Lent</option>
+                        <option value="0.9" selected>0.9x · Normal</option>
+                        <option value="1.0">1.0x</option>
+                    </select>
+                </label>
+            </div>
+        </div>
+
+        <div class="status-strip">
+            <span id="listenCounterText">Sélection : 0 mot(s)</span>
+            <span id="listenStatusLabel">Prêt pour l'écoute</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="listenProgressFill" style="background:linear-gradient(90deg, #7c3aed, #2563eb);"></div></div>
+
+        <div class="card" id="listenCard">
+            <div class="badges-header">
+                <span class="mini-cat-badge" id="listenCatBadge">📂 ...</span>
+                <span class="badge" id="listenTypeBadge">...</span>
+                <span class="badge" id="listenLevelBadge" style="background:#0f766e;">A1</span>
+            </div>
+
+            <div class="listen-steps">
+                <span class="step-chip" id="step-de">1. Allemand 🇩🇪</span>
+                <span class="step-chip" id="step-pl">2. Partizip II / Pluriel 🇩🇪</span>
+                <span class="step-chip" id="step-ar">3. Arabe 🇲🇦</span>
+            </div>
+
+            <div class="listen-preview-box">
+                <div class="listen-de-text" id="listenWordDe">-</div>
+                <div class="listen-pl-text" id="listenWordPl">-</div>
+                <div class="listen-ar-text" id="listenWordAr">-</div>
+                <div id="listenConjugationBox"></div>
+            </div>
+
+            <div class="nav-grid" style="margin-bottom:0;">
+                <button type="button" class="btn btn-rand" onclick="listenPrev()">⏮️ Préc.</button>
+                <button type="button" class="btn btn-purple" id="btnToggleListen" onclick="toggleContinuousListen()">▶️ Écouter</button>
+                <button type="button" class="btn btn-rand" onclick="listenNext()">Suiv. ⏭️</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- VUE 4 : ADMIN (UNIQUEMENT 1. ACCÈS UTILISATEURS - DEVICE LOCK)        -->
+    <!-- ===================================================================== -->
+    <div id="view-admin" style="display:none;">
+        <div class="admin-section-box">
+            <h4>🔐 1. Accès Utilisateurs (1 Mot de passe = 1 Seul Appareil autorisé)</h4>
+            <p style="font-size:0.82rem;color:#475569;margin-top:0;margin-bottom:12px;line-height:1.45;">
+                Crée un accès personnel avec un mot de passe. Lors de la première connexion, ce compte est verrouillé définitivement sur <b>cet unique appareil</b> (téléphone ou PC) : il ne pourra plus être utilisé sur un autre appareil.
+            </p>
+            <div class="admin-inputs-grid">
+                <input type="text" id="newUserName" class="form-input" placeholder="Nom (ex: Ayoub)">
+                <input type="text" id="newUserCode" class="form-input" placeholder="Mot de passe (ex: AYOUB-2026)">
+            </div>
+            <button type="button" class="btn btn-nav" style="background:#0284c7;margin-bottom:14px;" onclick="createNewUserAccess()">➕ Créer cet accès personnel</button>
+            <div id="usersListContainer"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+// ============================================================================
+// 1. PROTECTION ANTI-INSPECTION ET ANTI-TÉLÉCHARGEMENT
+// ============================================================================
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+    const k = (e.key || '').toLowerCase();
+    if (
+        e.key === 'F12' ||
+        (e.ctrlKey && (k === 'u' || k === 's' || k === 'p')) ||
+        (e.ctrlKey && e.shiftKey && (k === 'i' || k === 'j' || k === 'c'))
+    ) {
+        e.preventDefault();
+        return false;
+    }
+});
+
+// ============================================================================
+// 2. SÉCURITÉ : EMPREINTE APPAREIL (DEVICE LOCK) + AUTHENTIFICATION
+// ============================================================================
+const ADMIN_SHA256_HASH = "9d190e3c5440a041d37802b0b29acd975682b9683c67444786de03638d15de40";
+const DEFAULT_GH_OWNER = "AyoubTarraf";
+const DEFAULT_GH_REPO = "App_Deutsche";
+
+async function sha256Hex(message) {
+    const msgBuffer = new TextEncoder().encode(message);
+    const hashBuffer = await window.crypto.subtle.digest('SHA-256', msgBuffer);
+    return Array.from(new Uint8Array(hashBuffer)).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+function utf8ToBase64(str) {
+    const bytes = new TextEncoder().encode(str);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+}
+
+function base64ToUtf8(b64) {
+    const bin = atob(b64.replace(/\s/g, ''));
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+}
+
+function getDeviceDescription() {
+    const ua = navigator.userAgent || '';
+    let os = 'Appareil';
+    if (/android/i.test(ua)) os = 'Android';
+    else if (/iphone|ipad|ipod/i.test(ua)) os = 'iPhone/iOS';
+    else if (/windows/i.test(ua)) os = 'PC Windows';
+    else if (/macintosh|mac os/i.test(ua)) os = 'Mac';
+    else if (/linux/i.test(ua)) os = 'Linux';
+    let browser = 'Navigateur';
+    if (/edg/i.test(ua)) browser = 'Edge';
+    else if (/chrome|crios/i.test(ua)) browser = 'Chrome';
+    else if (/firefox/i.test(ua)) browser = 'Firefox';
+    else if (/safari/i.test(ua)) browser = 'Safari';
+    return `${os} (${browser} - ${window.screen.width}x${window.screen.height})`;
+}
+
+function getOrCreateDeviceId() {
+    const storageKey = 'tarraf_device_lock_id_v1';
+    let devId = localStorage.getItem(storageKey);
+    if (!devId) {
+        const hwTraits = [
+            navigator.platform || '',
+            window.screen.width + 'x' + window.screen.height,
+            window.screen.colorDepth || '',
+            Intl.DateTimeFormat().resolvedOptions().timeZone || ''
+        ].join('|');
+        let hash = 0;
+        for (let i = 0; i < hwTraits.length; i++) {
+            hash = ((hash << 5) - hash) + hwTraits.charCodeAt(i);
+            hash |= 0;
+        }
+        const randPart = (window.crypto && crypto.randomUUID)
+            ? crypto.randomUUID()
+            : (Math.random().toString(36).slice(2) + Date.now().toString(36));
+        devId = `DEV-${Math.abs(hash).toString(16).toUpperCase()}-${randPart}`;
+        try { localStorage.setItem(storageKey, devId); } catch (e) {}
+    }
+    return devId;
+}
+
+const CURRENT_DEVICE_ID = getOrCreateDeviceId();
+const CURRENT_DEVICE_INFO = getDeviceDescription();
+document.getElementById('devicePreviewPill').textContent = `📱 Cet appareil : ${CURRENT_DEVICE_INFO}`;
+
+let sessionCode = sessionStorage.getItem('vocab_access_code') || '';
+let localGhToken = localStorage.getItem('tarraf_gh_token_v2') || '';
+let isAdmin = false;
+let serverAvailable = true;
+
+// ============================================================================
+// 3. ÉTAT GLOBAL DES DONNÉES, CATÉGORIES DYNAMIQUES & TRI PROFESSIONNEL
+// ============================================================================
+const VERB_CATEGORY = "🟣 Verben: Infinitiv & Partizip II (الأفعال والتصريف الثالث)";
+const SEPARABLE_CATEGORY = "🟢 Trennbare Verben A1 (الأفعال المنفصلة)";
+const CORE_CATEGORIES = [
+    "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)",
+    "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)",
+    "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)",
+    "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)",
+    "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)",
+    "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)",
+    "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)",
+    "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)",
+    "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)",
+    "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)",
+    "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)",
+    "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)",
+    "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+];
+
+let vocabulary = [];
+let dynamicCategories = [];
+let usersList = [
+    { code: "USER1-2026", label: "Utilisateur Autorisé 1", deviceId: null, deviceInfo: null, lockedAt: null, active: true }
+];
+
+// État Étude
+let studyFilteredList = [];
+let studyIndex = 0;
+let studyCategory = 'all';
+let studyType = 'all';
+
+// État Test des connaissances (toujours 100 % aléatoire)
+let testPool = [];
+let testVocabularyScope = [];
+let testIndex = 0;
+let testScore = 0;
+let testAnswered = 0;
+
+// État Écoute Continue
+let listenFilteredList = [];
+let listenIndex = 0;
+let isContinuousPlaying = false;
+let continuousTimer = null;
+
+// Moteurs Audio Allemand & Arabe
+let cachedGermanVoice = null;
+let cachedArabicVoice = null;
+window._ttsAudioPlayer = new Audio();
+window._ttsAudioPlayer.preload = 'auto';
+window._ttsAudioPlayer.preservesPitch = true;
+window._ttsAudioPlayer.webkitPreservesPitch = true;
+
+function showToast(msg) {
+    const t = document.getElementById('toastMsg');
+    t.textContent = msg;
+    t.style.display = 'block';
+    clearTimeout(window._toastTimer);
+    window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 3200);
+}
+
+// ============================================================================
+// 4. DÉTECTION AUTOMATIQUE DES CATÉGORIES, TRI PAR CATÉGORIE & TYPES GRAMMATICAUX
+// ============================================================================
+function normalizeWordItem(raw) {
+    const de = String(raw?.de || '').trim();
+    const ar = String(raw?.ar || '').trim();
+    const pl = String(raw?.pl || '-').trim() || '-';
+    const syn = String(raw?.syn || '-').trim() || '-';
+    const ant = String(raw?.ant || '-').trim() || '-';
+    const partizip2 = String(raw?.partizip2 || raw?.partizip || '').trim();
+    const auxiliary = String(raw?.auxiliary || '').trim();
+    const conjugation = (raw?.conjugation && typeof raw.conjugation === 'object') ? raw.conjugation : null;
+    let rawCat = String(raw?.cat || raw?.categorie || raw?.category || '').replace(/\s+/g, ' ').trim();
+    if (!rawCat) {
+        rawCat = CORE_CATEGORIES[12]; // Catégorie générale de secours
+    }
+    const groups = Array.isArray(raw?.groups)
+        ? [...new Set(raw.groups.map(x => String(x || '').trim()).filter(Boolean))]
+        : [];
+    const level = ['A1', 'A2'].includes(String(raw?.level || '').toUpperCase())
+        ? String(raw.level).toUpperCase()
+        : 'A2';
+    if (partizip2 && !groups.includes(VERB_CATEGORY)) groups.push(VERB_CATEGORY);
+    const separable = Boolean(raw?.separable) || groups.includes(SEPARABLE_CATEGORY);
+    if (separable && level === 'A1' && !groups.includes(SEPARABLE_CATEGORY)) groups.push(SEPARABLE_CATEGORY);
+    return { de, ar, pl, syn, ant, cat: rawCat, partizip2, auxiliary, conjugation, groups, level, levelSource: raw?.levelSource || 'estimated', separable };
+}
+
+// Retire l'article allemand (der/die/das) uniquement pour comparer alphabétiquement
+function sortableGermanKey(deWord) {
+    return String(deWord || '')
+        .replace(/^(der|die|das)\s+/i, '')
+        .trim()
+        .toLocaleLowerCase('de');
+}
+
+function matchesCategory(item, selectedCategory) {
+    if (!selectedCategory || selectedCategory === 'all') return true;
+    if (item.cat === selectedCategory) return true;
+    return Array.isArray(item.groups) && item.groups.includes(selectedCategory);
+}
+
+function matchesLevel(item, selectedLevel) {
+    if (!selectedLevel || selectedLevel === 'all') return true;
+    return String(item.level || '').toUpperCase() === selectedLevel;
+}
+
+function populateLevelSelect(selectId) {
+    const sel = document.getElementById(selectId);
+    if (!sel) return;
+    const previous = sel.value || 'all';
+    sel.replaceChildren();
+    const countA1 = vocabulary.filter(item => item.level === 'A1').length;
+    const countA2 = vocabulary.filter(item => item.level === 'A2').length;
+    [
+        ['all', `Tous les niveaux (${vocabulary.length})`],
+        ['A1', `A1 · Débutant (${countA1})`],
+        ['A2', `A2 · Élémentaire (${countA2})`]
+    ].forEach(([value, label]) => {
+        const option = document.createElement('option');
+        option.value = value;
+        option.textContent = label;
+        sel.appendChild(option);
+    });
+    sel.value = ['all', 'A1', 'A2'].includes(previous) ? previous : 'all';
+}
+
+function getCategoryOrderIndex(catName) {
+    const idx = dynamicCategories.indexOf(catName);
+    return idx === -1 ? 9999 : idx;
+}
+
+// Trie les mots par catégorie (Catégorie 1, puis Catégorie 2, etc.) puis par ordre alphabétique
+function sortWordsByCategoryAndAlpha(list) {
+    return [...list].sort((a, b) => {
+        const catDiff = getCategoryOrderIndex(a.cat) - getCategoryOrderIndex(b.cat);
+        if (catDiff !== 0) return catDiff;
+        return sortableGermanKey(a.de).localeCompare(sortableGermanKey(b.de), 'de', { sensitivity: 'base' });
+    });
+}
+
+// Mélange Fisher-Yates 100 % aléatoire
+function shuffleArray(arr) {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+}
+
+function syncCategoriesFromData() {
+    const categoryCount = new Map();
+    const countFor = (category) => vocabulary.filter(item => matchesCategory(item, category)).length;
+
+    CORE_CATEGORIES.forEach(category => {
+        const count = countFor(category);
+        if (count > 0) categoryCount.set(category, count);
+    });
+
+    const verbCount = countFor(VERB_CATEGORY);
+    if (verbCount > 0) categoryCount.set(VERB_CATEGORY, verbCount);
+
+    const separableCount = countFor(SEPARABLE_CATEGORY);
+    if (separableCount > 0) categoryCount.set(SEPARABLE_CATEGORY, separableCount);
+
+    dynamicCategories = [...categoryCount.keys()];
+
+    const fillCategorySelect = (selectId, allLabel, categoryPrefix) => {
+        const sel = document.getElementById(selectId);
+        if (!sel) return;
+        const previous = sel.value || 'all';
+        sel.replaceChildren();
+
+        const allOption = document.createElement('option');
+        allOption.value = 'all';
+        allOption.textContent = `${allLabel} (${vocabulary.length} mots)`;
+        sel.appendChild(allOption);
+
+        for (const category of dynamicCategories) {
+            const count = categoryCount.get(category) || 0;
+            const option = document.createElement('option');
+            option.value = category;
+            option.textContent = `${categoryPrefix}${category} (${count})`;
+            sel.appendChild(option);
+        }
+        sel.value = categoryCount.has(previous) ? previous : 'all';
+    };
+
+    fillCategorySelect('studyCategorySelect', 'Toutes les catégories', '');
+    fillCategorySelect('testCategorySelect', '🎲 Toutes les catégories — 100 % Aléatoire', '📂 ');
+    fillCategorySelect('listenCategorySelect', 'Toutes les catégories', '');
+
+    populateLevelSelect('studyLevelSelect');
+    populateLevelSelect('testLevelSelect');
+    populateLevelSelect('listenLevelSelect');
+
+    refreshAllMiniCategoryDropdowns();
+}
+
+function getWordTypeMeta(item) {
+    const de = String(item?.de || '').trim();
+    const pl = String(item?.pl || '').trim();
+    const plLower = pl.toLowerCase();
+
+    if (item?.partizip2) {
+        return { key: 'verbe', generalType: 'verbe', badge: '🟣 Verbe + Partizip II (فعل + التصريف الثالث)', shortLabel: 'Verbe · Partizip II', color: '#7c3aed' };
+    }
+
+    if (de.startsWith('das ') && plLower.includes('verbe')) {
+        return { key: 'nom', generalType: 'nom', badge: '🟢 Nom (اسم) / Verbe (فعل)', shortLabel: 'Nom / Verbe', color: '#16a34a' };
+    }
+    if (de.startsWith('der ')) {
+        return { key: 'der', generalType: 'nom', badge: '🔵 Nom Masculin - der (اسم مذكر)', shortLabel: 'der (اسم مذكر)', color: '#2563eb' };
+    }
+    if (de.startsWith('die ')) {
+        if (plLower.includes('pluriel')) {
+            return { key: 'die', generalType: 'nom', badge: '🔴 Nom Pluriel - die (اسم جمع)', shortLabel: 'die (اسم جمع)', color: '#dc2626' };
+        }
+        return { key: 'die', generalType: 'nom', badge: '🔴 Nom Féminin - die (اسم مؤنث)', shortLabel: 'die (اسم مؤنث)', color: '#dc2626' };
+    }
+    if (de.startsWith('das ')) {
+        return { key: 'das', generalType: 'nom', badge: '🟢 Nom Neutre - das (اسم محايد)', shortLabel: 'das (اسم محايد)', color: '#16a34a' };
+    }
+
+    let label = pl;
+    if (!label || label === '-') {
+        label = 'Expression / Autre (تعبير / أخرى)';
+    } else if (!/[؀-ۿ]/.test(label)) {
+        if (plLower.includes('adjectif') && plLower.includes('adverbe')) label = `${pl} (صفة / ظرف)`;
+        else if (plLower.includes('adjectif')) label = `${pl} (صفة)`;
+        else if (plLower.includes('adverbe') && plLower.includes('conjonction')) label = `${pl} (ظرف / أداة ربط)`;
+        else if (plLower.includes('particule') && plLower.includes('conjonction')) label = `${pl} (حرف / أداة ربط)`;
+        else if (plLower.includes('adverbe')) label = `${pl} (ظرف)`;
+        else if (plLower.includes('verbe')) label = `${pl} (فعل)`;
+        else if (plLower.includes('préposition') || plLower.includes('preposition')) label = `${pl} (حرف جر)`;
+        else if (plLower.includes('conjonction')) label = `${pl} (أداة ربط)`;
+        else if (plLower.includes('pronom')) label = `${pl} (ضمير)`;
+        else if (plLower.includes('expression')) label = `${pl} (تعبير)`;
+        else if (plLower.includes('sans pluriel')) label = 'Nom sans pluriel (اسم لا جمع له)';
+        else if (plLower.includes('question')) label = `${pl} (أداة استفهام)`;
+    } else if (plLower.startsWith('sans pluriel')) {
+        label = `Nom - ${pl}`;
+    }
+
+    let key = 'adverbe';
+    let generalType = 'adverbe';
+    let color = '#7c3aed';
+
+    if (plLower.includes('verbe')) {
+        key = 'verbe';
+        generalType = 'verbe';
+        color = '#7c3aed';
+    } else if (plLower.includes('adjectif')) {
+        key = 'adjectif';
+        generalType = 'adjectif';
+        color = '#d97706';
+    } else if (plLower.includes('adverbe')) {
+        key = 'adverbe';
+        generalType = 'adverbe';
+        color = '#0d9488';
+    } else {
+        key = 'adverbe';
+        generalType = 'adverbe';
+        color = '#db2777';
+    }
+
+    return { key, generalType, badge: label, shortLabel: label, color };
+}
+
+function escapeHtml(value) {
+    return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+}
+
+function renderConjugationPanel(item) {
+    const c = item?.conjugation;
+    if (!c) return '';
+    const sections = [
+        ['Präsens', c.praesens || []],
+        ['Präteritum', c.praeteritum || []],
+        ['Perfekt', c.perfekt || []]
+    ];
+    const groups = sections.map(([title, rows]) => `
+        <section class="conjugation-group">
+            <h5>${title}</h5>
+            <table class="conjugation-table"><tbody>
+                ${rows.map(row => `<tr><td>${escapeHtml(row.person)}</td><td>${escapeHtml(row.form)}</td></tr>`).join('')}
+            </tbody></table>
+        </section>`).join('');
+    return `<div class="conjugation-panel">
+        <h4>📘 Konjugation · ${escapeHtml(item.de)}</h4>
+        <div class="conjugation-grid">${groups}</div>
+        <div class="conjugation-partizip">Partizip II : ${escapeHtml(c.partizipII || item.partizip2 || '-')}</div>
+    </div>`;
+}
+
+function buildConjugationQuizQuestions(scope = vocabulary) {
+    const questions = [];
+    const labels = [['praesens','Präsens'],['praeteritum','Präteritum'],['perfekt','Perfekt']];
+    const allForms = [];
+    for (const item of scope.filter(w => w.conjugation)) {
+        for (const [key, label] of labels) {
+            for (const row of item.conjugation[key] || []) {
+                allForms.push(row.form);
+                questions.push({
+                    quizKind: 'conjugation',
+                    de: item.de,
+                    ar: item.ar,
+                    level: item.level || 'A2',
+                    questionLabel: `${item.de} · ${label} · ${row.person}`,
+                    correctAnswer: row.form,
+                    tenseLabel: label,
+                    person: row.person
+                });
+            }
+        }
+        const p2 = item.conjugation.partizipII || item.partizip2;
+        if (p2) {
+            allForms.push(p2);
+            questions.push({
+                quizKind: 'conjugation', de: item.de, ar: item.ar, level: item.level || 'A2',
+                questionLabel: `Partizip II de ${item.de}`,
+                correctAnswer: p2, tenseLabel: 'Partizip II', person: '-'
+            });
+        }
+    }
+    for (const q of questions) {
+        const uniqueWrong = [...new Set(shuffleArray(allForms).filter(x => x && x !== q.correctAnswer))].slice(0,3);
+        q.options = shuffleArray([q.correctAnswer, ...uniqueWrong]);
+    }
+    return questions;
+}
+
+// ============================================================================
+// 5. NAVIGATION ENTRE LES VUES (ÉTUDE | TEST DES CONNAISSANCES | ÉCOUTE | ADMIN)
+// ============================================================================
+function switchView(viewName) {
+    if (viewName !== 'listen') {
+        stopContinuousListen();
+    }
+
+    ['study', 'test', 'listen', 'admin'].forEach(v => {
+        const sec = document.getElementById(`view-${v}`);
+        const tab = document.getElementById(`tab-${v}`);
+        if (sec) sec.style.display = (v === viewName) ? 'block' : 'none';
+        if (tab) tab.classList.toggle('active', v === viewName);
+    });
+
+    if (viewName === 'test' && testPool.length === 0) {
+        rebuildTestPool();
+    }
+    if (viewName === 'listen') {
+        applyListenFilters();
+    }
+}
+
+// ============================================================================
+// 6. VUE 1 : ÉTUDE (CATÉGORIES EN MINI EN HAUT + LISTE TRIÉE PAR CATÉGORIE)
+// ============================================================================
+function setStudyTypeFilter(typeKey) {
+    studyType = typeKey;
+    document.querySelectorAll('#view-study .filters .filter-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('sf-' + typeKey)?.classList.add('active');
+    applyStudyFilters();
+}
+
+function applyStudyFilters() {
+    studyCategory = document.getElementById('studyCategorySelect').value || 'all';
+    const selectedLevel = document.getElementById('studyLevelSelect')?.value || 'all';
+    const q = document.getElementById('studySearchInput').value.trim().toLowerCase();
+
+    const rawFiltered = vocabulary.filter(w => {
+        if (!matchesCategory(w, studyCategory)) return false;
+        if (!matchesLevel(w, selectedLevel)) return false;
+
+        if (studyType !== 'all') {
+            const meta = getWordTypeMeta(w);
+            if (meta.key !== studyType) return false;
+        }
+
+        if (q) {
+            const matchDe = w.de.toLowerCase().includes(q);
+            const matchAr = w.ar.toLowerCase().includes(q);
+            const matchPl = w.pl.toLowerCase().includes(q);
+            const matchPartizip = (w.partizip2 || '').toLowerCase().includes(q);
+            const matchSyn = w.syn.toLowerCase().includes(q);
+            if (!matchDe && !matchAr && !matchPl && !matchPartizip && !matchSyn) return false;
+        }
+        return true;
+    });
+
+    // Trie systématiquement les mots par catégorie puis par ordre alphabétique
+    studyFilteredList = sortWordsByCategoryAndAlpha(rawFiltered);
+    studyIndex = 0;
+
+    document.getElementById('studyActiveCatLabel').textContent =
+        studyCategory === 'all' ? 'Toutes les catégories (triées)' : `📂 ${studyCategory}`;
+    renderStudyCard();
+    buildStudyList();
+}
+
+function renderStudyCard() {
+    const counter = document.getElementById('studyCounterText');
+    if (!studyFilteredList.length) {
+        document.getElementById('wordDe').textContent = 'Aucun mot trouvé';
+        document.getElementById('wordAr').textContent = '-';
+        document.getElementById('wordTypeDetail').textContent = '-';
+        document.getElementById('wordPl').textContent = '-';
+        document.getElementById('wordSyn').textContent = '-';
+        document.getElementById('wordAnt').textContent = '-';
+        document.getElementById('wordPlLabel').textContent = 'الجمع / الصيغة (Pluriel) :';
+        document.getElementById('studyConjugationBox').innerHTML = '';
+        document.getElementById('badgeType').textContent = '...';
+        document.getElementById('badgeCategory').textContent = '📂 -';
+        document.getElementById('badgeLevel').textContent = '-';
+        counter.textContent = `Mot : 0 / 0 (Total : ${vocabulary.length})`;
+        return;
+    }
+
+    if (studyIndex >= studyFilteredList.length) studyIndex = 0;
+    if (studyIndex < 0) studyIndex = studyFilteredList.length - 1;
+
+    const item = studyFilteredList[studyIndex];
+    const meta = getWordTypeMeta(item);
+
+    const wordDeEl = document.getElementById('wordDe');
+    wordDeEl.textContent = item.de;
+    applyAdaptivePhraseSize(wordDeEl, item.de);
+    document.getElementById('wordAr').textContent = item.ar;
+    document.getElementById('wordTypeDetail').textContent = meta.shortLabel;
+    document.getElementById('wordPlLabel').textContent = item.partizip2 ? 'التصريف الثالث (Partizip II) :' : 'الجمع / الصيغة (Pluriel) :';
+    document.getElementById('wordPl').textContent = item.partizip2 || item.pl;
+    document.getElementById('studyConjugationBox').innerHTML = renderConjugationPanel(item);
+    document.getElementById('wordSyn').textContent = item.syn;
+    document.getElementById('wordAnt').textContent = item.ant;
+
+    const badge = document.getElementById('badgeType');
+    badge.style.backgroundColor = meta.color;
+    badge.textContent = meta.badge;
+    document.getElementById('badgeCategory').textContent = `📂 ${item.cat}`;
+    document.getElementById('badgeLevel').textContent = `${item.level || 'A2'} · estimé`;
+    document.getElementById('mainCard').style.borderTopColor = meta.color;
+
+    counter.textContent = `Mot : ${studyIndex + 1} / ${studyFilteredList.length} (Total : ${vocabulary.length})`;
+    const sProg = document.getElementById('studyProgressFill');
+    if (sProg) {
+        const pct = studyFilteredList.length ? Math.round(((studyIndex + 1) / studyFilteredList.length) * 100) : 0;
+        sProg.style.width = pct + '%';
+    }
+}
+
+function goNext() {
+    if (!studyFilteredList.length) return;
+    studyIndex = (studyIndex + 1) % studyFilteredList.length;
+    renderStudyCard();
+}
+function goPrev() {
+    if (!studyFilteredList.length) return;
+    studyIndex = (studyIndex - 1 + studyFilteredList.length) % studyFilteredList.length;
+    renderStudyCard();
+}
+function goRandom() {
+    if (studyFilteredList.length <= 1) return;
+    let next = studyIndex;
+    while (next === studyIndex) next = Math.floor(Math.random() * studyFilteredList.length);
+    studyIndex = next;
+    renderStudyCard();
+}
+function toggleDetailsBox() {
+    document.getElementById('detailsBox').classList.toggle('show');
+}
+function toggleWordList() {
+    document.getElementById('wordListContainer').classList.toggle('open');
+}
+function speakCurrentStudyWord() {
+    if (!studyFilteredList.length) return;
+    playGermanAudio(studyFilteredList[studyIndex].de);
+}
+
+// Affiche la liste des mots triée catégorie après catégorie, avec en-tête de section pour chaque catégorie
+function buildStudyList() {
+    const container = document.getElementById('wordListContainer');
+    container.replaceChildren();
+
+    if (!studyFilteredList.length) {
+        container.innerHTML = '<div style="padding:16px;text-align:center;color:#64748b;font-size:0.9rem;">Aucun mot à afficher.</div>';
+        return;
+    }
+
+    // Regroupe les mots déjà triés par catégorie
+    const groups = new Map();
+    studyFilteredList.forEach((item, globalIdx) => {
+        if (!groups.has(item.cat)) {
+            groups.set(item.cat, []);
+        }
+        groups.get(item.cat).push({ item, globalIdx });
+    });
+
+    let catNumber = 0;
+    for (const [catName, entries] of groups.entries()) {
+        catNumber++;
+        const headerDiv = document.createElement('div');
+        headerDiv.className = 'list-cat-group-header';
+        headerDiv.innerHTML = `<span>📂 ${catNumber}. ${catName}</span><span class="list-cat-count">${entries.length} mot${entries.length > 1 ? 's' : ''}</span>`;
+        container.appendChild(headerDiv);
+
+        entries.forEach(({ item, globalIdx }, idxInCat) => {
+            const div = document.createElement('div');
+            div.className = 'list-item';
+            div.onclick = () => {
+                studyIndex = globalIdx;
+                document.getElementById('detailsBox').classList.add('show');
+                renderStudyCard();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            };
+            const meta = getWordTypeMeta(item);
+            div.innerHTML = `
+                <div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;">
+                    <span style="color:#64748b;font-size:0.8rem;font-weight:700;">${idxInCat + 1}.</span>
+                    <b>${item.de}</b>
+                    <span class="list-pill" style="background:${meta.color}">${meta.shortLabel}</span>
+                    ${item.partizip2 ? `<span style="color:#6d28d9;font-size:0.74rem;font-weight:800;">${item.partizip2}</span>` : ''}
+                </div>
+                <span style="color:#334155;font-weight:700;direction:rtl;">${item.ar}</span>
+            `;
+            container.appendChild(div);
+        });
+    }
+}
+
+// ============================================================================
+// 7. VUE 2 : TEST DES CONNAISSANCES (100 % ALÉATOIRE, SANS AFFICHAGE CATÉGORIE NI RECHERCHE)
+// ============================================================================
+function rebuildTestPool() {
+    const selectedCat = document.getElementById('testCategorySelect').value || 'all';
+    const selectedLevel = document.getElementById('testLevelSelect')?.value || 'all';
+
+    testVocabularyScope = vocabulary.filter(item =>
+        matchesCategory(item, selectedCat) && matchesLevel(item, selectedLevel)
+    );
+
+    // Les questions de conjugaison sont construites dans le même périmètre que le filtre choisi.
+    const includeConjugation = selectedCat === 'all' || selectedCat === VERB_CATEGORY;
+    const conjugationQuestions = includeConjugation
+        ? buildConjugationQuizQuestions(testVocabularyScope)
+        : [];
+
+    testPool = shuffleArray([...testVocabularyScope, ...conjugationQuestions]);
+    testIndex = 0;
+    testScore = 0;
+    testAnswered = 0;
+    document.getElementById('quizResultView').style.display = 'none';
+    document.getElementById('quizQuestionView').style.display = 'block';
+    renderTestQuestion();
+}
+
+function renderTestQuestion() {
+    const qView = document.getElementById('quizQuestionView');
+    const rView = document.getElementById('quizResultView');
+
+    if (testPool.length === 0) {
+        qView.style.display = 'block';
+        rView.style.display = 'none';
+        document.getElementById('quizScoreBadge').textContent = 'Score : 0 / 0';
+        document.getElementById('quizLevelBadge').textContent = '-';
+        document.getElementById('quizWordDe').textContent = 'Aucun mot disponible';
+        document.getElementById('quizOptionsContainer').replaceChildren();
+        document.getElementById('quizNextBox').style.display = 'none';
+        return;
+    }
+
+    if (testIndex >= testPool.length) {
+        qView.style.display = 'none';
+        rView.style.display = 'block';
+        const pct = Math.round((testScore / testPool.length) * 100);
+        const selectedCat = document.getElementById('testCategorySelect').value;
+        const selectedLevel = document.getElementById('testLevelSelect')?.value || 'all';
+        const catLabel = selectedCat === 'all' ? 'toutes les catégories' : selectedCat;
+        const levelLabel = selectedLevel === 'all' ? 'tous les niveaux' : `niveau ${selectedLevel}`;
+        document.getElementById('quizFinalTitle').textContent = `Ton Score : ${testScore} / ${testPool.length} (${pct} %)`;
+        document.getElementById('quizFinalSubtitle').textContent =
+            `Test terminé · ${catLabel} · ${levelLabel} (niveaux estimés).`;
+        return;
+    }
+
+    qView.style.display = 'block';
+    rView.style.display = 'none';
+
+    const currentWord = testPool[testIndex];
+    const isConjugationQuestion = currentWord.quizKind === 'conjugation';
+    const isVerbQuestion = !isConjugationQuestion && Boolean(currentWord.partizip2);
+    const meta = getWordTypeMeta(currentWord);
+
+    document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (Question ${testIndex + 1}/${testPool.length})`;
+    document.getElementById('quizLevelBadge').textContent = `${currentWord.level || 'A2'} · estimé`;
+    document.getElementById('quizCard').style.borderTopColor = '#475569';
+    const quizPrompt = document.getElementById('quizPrompt');
+    const quizDeEl = document.getElementById('quizWordDe');
+    quizDeEl.style.direction = 'ltr';
+    quizDeEl.style.color = '#0f172a';
+    let options = [];
+    let correctAnswer = '';
+    let answerHintHtml = '';
+
+    if (isConjugationQuestion) {
+        quizPrompt.textContent = 'Conjugaison : choisis la forme correcte.';
+        quizDeEl.textContent = currentWord.questionLabel;
+        correctAnswer = currentWord.correctAnswer;
+        options = currentWord.options.map(value => ({ label: value, value }));
+    } else if (isVerbQuestion) {
+        quizPrompt.textContent = 'Quel est le Partizip II de ce verbe ?';
+        quizDeEl.textContent = currentWord.de;
+        correctAnswer = currentWord.partizip2;
+        const candidates = [...new Set(shuffleArray(testVocabularyScope
+            .filter(w => w.partizip2 && w.de !== currentWord.de && w.partizip2 !== correctAnswer)
+            .map(w => w.partizip2)))].slice(0, 3);
+        options = shuffleArray([correctAnswer, ...candidates]).map(value => ({ label: value, value }));
+        answerHintHtml = `<strong>Partizip II : ${escapeHtml(currentWord.partizip2)}</strong><span class="arabic-answer">المعنى: ${escapeHtml(currentWord.ar)}</span>`;
+        if (currentWord.conjugation) answerHintHtml += renderConjugationPanel(currentWord);
+    } else {
+        quizPrompt.textContent = 'Choisis la bonne traduction en arabe :';
+        quizDeEl.textContent = currentWord.de;
+        correctAnswer = currentWord.ar;
+        const candidates = testVocabularyScope.filter(w => w.ar !== currentWord.ar);
+        const sameTypeAndCat = shuffleArray(candidates.filter(w => w.cat === currentWord.cat && getWordTypeMeta(w).generalType === meta.generalType));
+        const sameTypeOnly = shuffleArray(candidates.filter(w => w.cat !== currentWord.cat && getWordTypeMeta(w).generalType === meta.generalType));
+        const otherCandidates = shuffleArray(candidates.filter(w => getWordTypeMeta(w).generalType !== meta.generalType));
+        const wrongPool = [];
+        const usedAr = new Set([currentWord.ar]);
+        for (const pool of [sameTypeAndCat, sameTypeOnly, otherCandidates]) {
+            for (const item of pool) {
+                if (wrongPool.length >= 3) break;
+                if (!usedAr.has(item.ar)) { usedAr.add(item.ar); wrongPool.push(item); }
+            }
+        }
+        options = shuffleArray([...wrongPool, currentWord]).map(item => ({ label: item.ar, value: item.ar }));
+        answerHintHtml = `<span class="arabic-answer">${escapeHtml(currentWord.ar)}</span>`;
+    }
+    applyAdaptivePhraseSize(quizDeEl, quizDeEl.textContent);
+    document.getElementById('quizNextBox').style.display = 'none';
+    const answerHint = document.getElementById('quizAnswerHint');
+    answerHint.classList.remove('show');
+    answerHint.innerHTML = '';
+
+    const container = document.getElementById('quizOptionsContainer');
+    container.replaceChildren();
+    options.forEach(opt => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'quiz-option-btn';
+        b.textContent = opt.label;
+        b.dataset.answer = opt.value;
+        b.onclick = () => {
+            testAnswered++;
+            const isCorrect = opt.value === correctAnswer;
+            document.querySelectorAll('.quiz-option-btn').forEach(btn => {
+                btn.disabled = true;
+                if (btn.dataset.answer === correctAnswer) btn.classList.add('correct');
+            });
+            if (isCorrect) {
+                testScore++;
+                showToast('✅ Bonne réponse !');
+            } else {
+                b.classList.add('wrong');
+                showToast('❌ Mauvaise réponse !');
+            }
+            document.getElementById('quizScoreBadge').textContent = `Score : ${testScore} / ${testAnswered} (Question ${testIndex + 1}/${testPool.length})`;
+            if (isConjugationQuestion) {
+                answerHint.innerHTML = `<strong>Réponse : ${escapeHtml(correctAnswer)}</strong><span class="arabic-answer">المعنى: ${escapeHtml(currentWord.ar)}</span><span class="arabic-answer">${escapeHtml(currentWord.de)} : ${escapeHtml(currentWord.tenseLabel)} · ${escapeHtml(currentWord.person)}</span>`;
+            } else {
+                answerHint.innerHTML = answerHintHtml;
+            }
+            answerHint.classList.add('show');
+            document.getElementById('quizNextBox').style.display = 'block';
+        };
+        container.appendChild(b);
+    });
+}
+
+function nextQuizQuestion() {
+    testIndex++;
+    renderTestQuestion();
+}
+
+function speakQuizWord() {
+    if (!testPool.length || testIndex >= testPool.length) return;
+    playGermanAudio(testPool[testIndex].de);
+}
+
+// ============================================================================
+// 8. VUE 3 : ÉCOUTE CONTINUE (CATÉGORIE + TYPE + ALLEMAND -> PLURIEL -> ARABE)
+// ============================================================================
+function applyListenFilters() {
+    const wasPlaying = isContinuousPlaying;
+    if (wasPlaying) stopContinuousListen();
+
+    const catVal = document.getElementById('listenCategorySelect').value || 'all';
+    const typeVal = document.getElementById('listenTypeSelect').value || 'all';
+    const selectedLevel = document.getElementById('listenLevelSelect')?.value || 'all';
+
+    const rawListen = vocabulary.filter(w => {
+        if (!matchesCategory(w, catVal)) return false;
+        if (!matchesLevel(w, selectedLevel)) return false;
+        if (typeVal !== 'all') {
+            const meta = getWordTypeMeta(w);
+            if (meta.generalType !== typeVal) return false;
+        }
+        return true;
+    });
+
+    listenFilteredList = sortWordsByCategoryAndAlpha(rawListen);
+    listenIndex = 0;
+    renderListenCard();
+    if (wasPlaying && listenFilteredList.length > 0) {
+        startContinuousListen();
+    }
+}
+
+function setActiveListenStep(stepId) {
+    ['step-de', 'step-pl', 'step-ar'].forEach(id => {
+        document.getElementById(id)?.classList.toggle('active-step', id === stepId);
+    });
+}
+
+function renderListenCard() {
+    const counter = document.getElementById('listenCounterText');
+    if (!listenFilteredList.length) {
+        document.getElementById('listenWordDe').textContent = 'Aucun mot dans cette sélection';
+        document.getElementById('listenWordPl').textContent = '-';
+        document.getElementById('listenWordAr').textContent = '-';
+        document.getElementById('listenConjugationBox').innerHTML = '';
+        document.getElementById('listenTypeBadge').textContent = '...';
+        document.getElementById('listenLevelBadge').textContent = '-';
+        document.getElementById('listenCatBadge').textContent = '📂 -';
+        counter.textContent = 'Sélection : 0 mot';
+        setActiveListenStep(null);
+        return;
+    }
+
+    if (listenIndex >= listenFilteredList.length) listenIndex = 0;
+    if (listenIndex < 0) listenIndex = listenFilteredList.length - 1;
+
+    const item = listenFilteredList[listenIndex];
+    const meta = getWordTypeMeta(item);
+
+    const listenDeEl = document.getElementById('listenWordDe');
+    listenDeEl.textContent = item.de;
+    applyAdaptivePhraseSize(listenDeEl, item.de);
+    document.getElementById('listenWordPl').textContent = item.partizip2
+        ? `Partizip II : ${item.partizip2}`
+        : `Pluriel / Forme : ${item.pl}`;
+    document.getElementById('listenWordAr').textContent = item.ar;
+    document.getElementById('listenConjugationBox').innerHTML = renderConjugationPanel(item);
+
+    const badge = document.getElementById('listenTypeBadge');
+    badge.style.backgroundColor = meta.color;
+    badge.textContent = meta.badge;
+    document.getElementById('listenCatBadge').textContent = `📂 ${item.cat}`;
+    document.getElementById('listenLevelBadge').textContent = `${item.level || 'A2'} · estimé`;
+    document.getElementById('listenCard').style.borderTopColor = meta.color;
+    counter.textContent = `Écoute : ${listenIndex + 1} / ${listenFilteredList.length} mots`;
+    const progFill = document.getElementById('listenProgressFill');
+    if (progFill) {
+        const pct = listenFilteredList.length ? Math.round(((listenIndex + 1) / listenFilteredList.length) * 100) : 0;
+        progFill.style.width = pct + '%';
+    }
+}
+
+function toggleContinuousListen() {
+    if (isContinuousPlaying) {
+        stopContinuousListen();
+    } else {
+        startContinuousListen();
+    }
+}
+
+// Lecture en arrière-plan : prise en charge des commandes média de l'écran verrouillé.
+// La continuité exacte reste dépendante du moteur WebView et de l'intégration native de l'APK.
+function updateMediaSessionState(state) {
+    try {
+        if ('mediaSession' in navigator) {
+            navigator.mediaSession.playbackState = state;
+        }
+    } catch (e) {}
+}
+
+function updateMediaSessionMetadata(item) {
+    try {
+        if (!('mediaSession' in navigator) || !item) return;
+        if (typeof MediaMetadata !== 'undefined') {
+            navigator.mediaSession.metadata = new MediaMetadata({
+                title: item.de || 'Deutsch Lernen',
+                artist: 'Deutsch Lernen · Ayoub Tarraf',
+                album: 'Vocabulaire allemand · ' + (item.level || 'A2'),
+                artwork: []
+            });
+        }
+        updateMediaSessionState(isContinuousPlaying ? 'playing' : 'paused');
+    } catch (e) {}
+}
+
+function setupMediaSessionControls() {
+    if (!('mediaSession' in navigator)) return;
+    const handlers = {
+        play: () => { if (!isContinuousPlaying) startContinuousListen(); },
+        pause: () => { if (isContinuousPlaying) stopContinuousListen(); },
+        nexttrack: () => listenNext(),
+        previoustrack: () => listenPrev()
+    };
+    Object.entries(handlers).forEach(([action, handler]) => {
+        try { navigator.mediaSession.setActionHandler(action, handler); } catch (e) {}
+    });
+}
+
+function startContinuousListen() {
+    if (!listenFilteredList.length) {
+        showToast('⚠️ Aucun mot à écouter dans cette sélection.');
+        return;
+    }
+    isContinuousPlaying = true;
+    updateMediaSessionState('playing');
+    const btn = document.getElementById('btnToggleListen');
+    btn.textContent = '⏹️ Arrêter l’écoute';
+    btn.classList.remove('btn-purple');
+    btn.classList.add('btn-danger', 'playing-pulse');
+    document.getElementById('listenStatusLabel').textContent = '🔊 Lecture continue active...';
+    playListenSequence();
+}
+
+function stopContinuousListen() {
+    isContinuousPlaying = false;
+    clearTimeout(continuousTimer);
+    window._ttsAudioPlayer.pause();
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    updateMediaSessionState('paused');
+    setActiveListenStep(null);
+    const btn = document.getElementById('btnToggleListen');
+    if (btn) {
+        btn.textContent = '▶️ Démarrer l’écoute';
+        btn.classList.remove('btn-danger', 'playing-pulse');
+        btn.classList.add('btn-purple');
+    }
+    const lbl = document.getElementById('listenStatusLabel');
+    if (lbl) lbl.textContent = 'En pause';
+}
+
+function listenNext() {
+    if (!listenFilteredList.length) return;
+    clearTimeout(continuousTimer);
+    window._ttsAudioPlayer.pause();
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    listenIndex = (listenIndex + 1) % listenFilteredList.length;
+    renderListenCard();
+    if (isContinuousPlaying) playListenSequence();
+}
+
+function listenPrev() {
+    if (!listenFilteredList.length) return;
+    clearTimeout(continuousTimer);
+    window._ttsAudioPlayer.pause();
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    listenIndex = (listenIndex - 1 + listenFilteredList.length) % listenFilteredList.length;
+    renderListenCard();
+    if (isContinuousPlaying) playListenSequence();
+}
+
+function playListenSequence() {
+    if (!isContinuousPlaying || !listenFilteredList.length) return;
+    renderListenCard();
+    const item = listenFilteredList[listenIndex];
+    updateMediaSessionMetadata(item);
+    const readPlural = document.getElementById('chkSpeakPlural').checked;
+    const readArabic = document.getElementById('chkSpeakArabic').checked;
+
+    // Étape 1 : Mot Allemand (ex: das Land)
+    setActiveListenStep('step-de');
+    playGermanAudio(item.de, () => {
+        if (!isContinuousPlaying) return;
+
+        const secondGermanForm = item.partizip2 || item.pl;
+        const hasGermanPlural = readPlural && secondGermanForm && secondGermanForm !== '-' &&
+            (Boolean(item.partizip2) || secondGermanForm.startsWith('die ') || secondGermanForm.startsWith('der ') || secondGermanForm.startsWith('das '));
+
+        const afterPluralStep = () => {
+            if (!isContinuousPlaying) return;
+            if (readArabic && item.ar) {
+                // Étape 3 : Traduction en Arabe après le mot et le pluriel
+                continuousTimer = setTimeout(() => {
+                    if (!isContinuousPlaying) return;
+                    setActiveListenStep('step-ar');
+                    playArabicAudio(item.ar, () => {
+                        scheduleNextListenItem(2400);
+                    });
+                }, 900);
+            } else {
+                scheduleNextListenItem(2200);
+            }
+        };
+
+        if (hasGermanPlural) {
+            // Étape 2 : Pluriel Allemand (ex: die Länder)
+            continuousTimer = setTimeout(() => {
+                if (!isContinuousPlaying) return;
+                setActiveListenStep('step-pl');
+                playGermanAudio(secondGermanForm, afterPluralStep);
+            }, 900);
+        } else {
+            afterPluralStep();
+        }
+    });
+}
+
+function scheduleNextListenItem(delayMs) {
+    if (!isContinuousPlaying) return;
+    continuousTimer = setTimeout(() => {
+        if (!isContinuousPlaying) return;
+        setActiveListenStep(null);
+        listenIndex = (listenIndex + 1) % listenFilteredList.length;
+        playListenSequence();
+    }, delayMs);
+}
+
+// ============================================================================
+// 9. MOTEURS AUDIO UNIVERSELS (ALLEMAND tl=de & ARABE tl=ar SUR PC & MOBILE)
+// ============================================================================
+function isStrictGermanVoice(v) {
+    if (!v) return false;
+    const lang = String(v.lang || '').toLowerCase().replace('_', '-');
+    const name = String(v.name || '').toLowerCase();
+    if (lang.startsWith('fr') || name.includes('french') || name.includes('français') || name.includes('hortense') || name.includes('paul') || name.includes('julie')) {
+        return false;
+    }
+    return lang.startsWith('de') || name.includes('deutsch') || name.includes('german') || name.includes('katja') || name.includes('conrad');
+}
+
+function findBestGermanVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    const deVoices = (window.speechSynthesis.getVoices() || []).filter(isStrictGermanVoice);
+    if (!deVoices.length) return null;
+    return deVoices.find(v => /google\s*deutsch/i.test(v.name)) || deVoices.find(v => /natural|neural/i.test(v.name)) || deVoices.find(v => String(v.lang || '').toLowerCase() === 'de-de') || deVoices[0];
+}
+
+function findBestArabicVoice() {
+    if (!('speechSynthesis' in window)) return null;
+    const voices = window.speechSynthesis.getVoices() || [];
+    return voices.find(v => String(v.lang || '').toLowerCase().startsWith('ar')) || null;
+}
+
+if ('speechSynthesis' in window) {
+    cachedGermanVoice = findBestGermanVoice();
+    cachedArabicVoice = findBestArabicVoice();
+    if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+        window.speechSynthesis.onvoiceschanged = () => {
+            cachedGermanVoice = findBestGermanVoice();
+            cachedArabicVoice = findBestArabicVoice();
+        };
+    }
+}
+
+function getPlaybackRate() {
+    const sel = document.getElementById('listenSpeedSelect');
+    return sel ? parseFloat(sel.value) || 1.0 : 1.0;
+}
+
+function playGermanAudio(rawWord, onEndedCallback) {
+    const cleanWord = String(rawWord || '').split('/')[0].replace(/\(.*?\)/g, '').trim();
+    if (!cleanWord) {
+        if (onEndedCallback) onEndedCallback();
+        return;
+    }
+
+    const encoded = encodeURIComponent(cleanWord);
+    const urls = [
+        `https://translate.googleapis.com/translate_tts?ie=UTF-8&tl=de&client=gtx&q=${encoded}`,
+        `https://translate.googleapis.com/translate_tts?ie=UTF-8&tl=de&client=tw-ob&q=${encoded}`
+    ];
+
+    let urlIdx = 0;
+    const player = window._ttsAudioPlayer;
+    const rate = getPlaybackRate();
+
+    const fallbackLocalGerman = () => {
+        const deVoice = findBestGermanVoice() || cachedGermanVoice;
+        if (deVoice && 'speechSynthesis' in window) {
+            const u = new SpeechSynthesisUtterance(cleanWord);
+            u.voice = deVoice;
+            u.lang = deVoice.lang || 'de-DE';
+            u.rate = rate;
+            u.onend = () => { if (onEndedCallback) onEndedCallback(); };
+            u.onerror = () => { if (onEndedCallback) onEndedCallback(); };
+            window.speechSynthesis.speak(u);
+        } else if (onEndedCallback) {
+            setTimeout(onEndedCallback, 1100);
+        }
+    };
+
+    const tryNext = () => {
+        if (urlIdx >= urls.length) {
+            fallbackLocalGerman();
+            return;
+        }
+        player.pause();
+        player.src = urls[urlIdx++];
+        player.playbackRate = rate;
+        player.onended = () => { if (onEndedCallback) onEndedCallback(); };
+        player.onerror = () => tryNext();
+        player.play().catch(() => tryNext());
+    };
+    tryNext();
+}
+
+function playArabicAudio(rawArabic, onEndedCallback) {
+    const cleanAr = String(rawArabic || '')
+        .split('؛')[0]
+        .split('/')[0]
+        .replace(/\(.*?\)/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+
+    if (!cleanAr) {
+        if (onEndedCallback) onEndedCallback();
+        return;
+    }
+
+    const encoded = encodeURIComponent(cleanAr);
+    const urls = [
+        `https://translate.googleapis.com/translate_tts?ie=UTF-8&tl=ar&client=tw-ob&q=${encoded}`,
+        `https://translate.googleapis.com/translate_tts?ie=UTF-8&tl=ar&client=gtx&q=${encoded}`
+    ];
+
+    let urlIdx = 0;
+    const player = window._ttsAudioPlayer;
+    const rate = getPlaybackRate();
+
+    const fallbackLocalArabic = () => {
+        const arVoice = findBestArabicVoice() || cachedArabicVoice;
+        if ('speechSynthesis' in window) {
+            const u = new SpeechSynthesisUtterance(cleanAr);
+            if (arVoice) u.voice = arVoice;
+            u.lang = 'ar-SA';
+            u.rate = rate;
+            u.onend = () => { if (onEndedCallback) onEndedCallback(); };
+            u.onerror = () => { if (onEndedCallback) onEndedCallback(); };
+            window.speechSynthesis.speak(u);
+        } else if (onEndedCallback) {
+            setTimeout(onEndedCallback, 1200);
+        }
+    };
+
+    const tryNext = () => {
+        if (urlIdx >= urls.length) {
+            fallbackLocalArabic();
+            return;
+        }
+        player.pause();
+        player.src = urls[urlIdx++];
+        player.playbackRate = rate;
+        player.onended = () => { if (onEndedCallback) onEndedCallback(); };
+        player.onerror = () => tryNext();
+        player.play().catch(() => tryNext());
+    };
+    tryNext();
+}
+
+// ============================================================================
+// 10. AUTHENTIFICATION, SYNCHRONISATION & PANNEAU ADMIN (UTILISATEURS UNIQUEMENT)
+// ============================================================================
+async function directGithubRead(filePath) {
+    for (const br of ['main', 'master']) {
+        try {
+            const url = `https://api.github.com/repos/${DEFAULT_GH_OWNER}/${DEFAULT_GH_REPO}/contents/${filePath}?ref=${br}&_=${Date.now()}`;
+            const headers = { 'Accept': 'application/vnd.github+json' };
+            if (localGhToken) headers['Authorization'] = `Bearer ${localGhToken}`;
+            const res = await fetch(url, { headers, cache: 'no-store' });
+            if (res.ok) {
+                const meta = await res.json();
+                if (meta && meta.content) {
+                    return { data: JSON.parse(base64ToUtf8(meta.content)), sha: meta.sha, branch: br };
+                }
+            }
+        } catch (e) {}
+    }
+    const localRes = await fetch(`./${filePath}?_=${Date.now()}`, { cache: 'no-store' });
+    if (localRes.ok) {
+        return { data: await localRes.json(), sha: null, branch: 'main' };
+    }
+    throw new Error(`Impossible de charger ${filePath}`);
+}
+
+async function directGithubWrite(filePath, dataObj, commitMsg) {
+    if (!localGhToken) {
+        throw new Error("Configure GH_TOKEN dans Netlify pour enregistrer à distance.");
+    }
+    let sha = null;
+    let targetBranch = 'main';
+    for (const br of ['main', 'master']) {
+        const checkRes = await fetch(`https://api.github.com/repos/${DEFAULT_GH_OWNER}/${DEFAULT_GH_REPO}/contents/${filePath}?ref=${br}&_=${Date.now()}`, {
+            headers: { 'Authorization': `Bearer ${localGhToken}`, 'Accept': 'application/vnd.github+json' },
+            cache: 'no-store'
+        });
+        if (checkRes.ok) {
+            const meta = await checkRes.json();
+            sha = meta.sha;
+            targetBranch = br;
+            break;
+        }
+    }
+    const finalMsg = commitMsg.includes('[skip ci]') ? commitMsg : `${commitMsg} [skip ci]`;
+    const body = {
+        message: finalMsg,
+        content: utf8ToBase64(JSON.stringify(dataObj, null, 2)),
+        branch: targetBranch
+    };
+    if (sha) body.sha = sha;
+
+    const putRes = await fetch(`https://api.github.com/repos/${DEFAULT_GH_OWNER}/${DEFAULT_GH_REPO}/contents/${filePath}`, {
+        method: 'PUT',
+        headers: { 'Authorization': `Bearer ${localGhToken}`, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' },
+        body: JSON.stringify(body)
+    });
+    if (!putRes.ok) throw new Error('Erreur GitHub HTTP ' + putRes.status);
+    return true;
+}
+
+async function loginWithCode(autoCode) {
+    const code = (autoCode || document.getElementById('accessCodeInput').value || '').trim();
+    const errBox = document.getElementById('authErrorBox');
+    errBox.style.display = 'none';
+
+    if (!code) {
+        showToast('⚠️ Entre ton mot de passe.');
+        return;
+    }
+
+    try {
+        const headers = {
+            'x-access-code': code,
+            'x-device-id': CURRENT_DEVICE_ID,
+            'x-device-info': CURRENT_DEVICE_INFO
+        };
+        if (localGhToken) headers['x-gh-token'] = localGhToken;
+
+        const res = await fetch('/api/vocab?_=' + Date.now(), { method: 'GET', headers });
+        const contentType = res.headers.get('content-type') || '';
+
+        if (contentType.includes('application/json')) {
+            const data = await res.json().catch(() => ({}));
+
+            if (res.ok && Array.isArray(data.vocabulary)) {
+                serverAvailable = true;
+                completeUnlock(code, data.role === 'admin', data.vocabulary, data.users);
+                return;
+            }
+
+            if (res.status === 401 || res.status === 403) {
+                sessionStorage.removeItem('vocab_access_code');
+                errBox.textContent = data.error || '❌ Mot de passe incorrect.';
+                errBox.style.display = 'block';
+                showToast(data.error || '❌ Accès refusé.');
+                return;
+            }
+        }
+
+        await fallbackClientAuth(code);
+    } catch (err) {
+        await fallbackClientAuth(code);
+    }
+}
+
+async function fallbackClientAuth(code) {
+    const errBox = document.getElementById('authErrorBox');
+    serverAvailable = false;
+
+    const inputHash = await sha256Hex(code);
+    const isAdminCode = (inputHash === ADMIN_SHA256_HASH);
+
+    try {
+        const uLoaded = await directGithubRead('Users.json');
+        if (uLoaded.data && Array.isArray(uLoaded.data.users)) {
+            usersList = uLoaded.data.users;
+        }
+    } catch (e) {
+        try {
+            const cachedUsers = JSON.parse(localStorage.getItem('tarraf_users_cache_v2') || 'null');
+            if (Array.isArray(cachedUsers)) usersList = cachedUsers;
+        } catch (err2) {}
+    }
+
+    if (!isAdminCode) {
+        const matched = usersList.find(u => String(u.code || '').trim() === code && u.active !== false);
+        if (!matched) {
+            sessionStorage.removeItem('vocab_access_code');
+            errBox.textContent = '❌ Mot de passe incorrect.';
+            errBox.style.display = 'block';
+            showToast('❌ Mot de passe incorrect.');
+            return;
+        }
+        if (matched.deviceId && matched.deviceId !== CURRENT_DEVICE_ID) {
+            sessionStorage.removeItem('vocab_access_code');
+            errBox.textContent = '⛔ Ce mot de passe est personnel et déjà verrouillé sur un autre appareil.';
+            errBox.style.display = 'block';
+            showToast('⛔ Mot de passe déjà verrouillé sur un autre appareil.');
+            return;
+        }
+        if (!matched.deviceId) {
+            matched.deviceId = CURRENT_DEVICE_ID;
+            matched.deviceInfo = CURRENT_DEVICE_INFO;
+            matched.lockedAt = new Date().toISOString().slice(0, 16).replace('T', ' ');
+            try { localStorage.setItem('tarraf_users_cache_v2', JSON.stringify(usersList)); } catch (e) {}
+            if (localGhToken) {
+                directGithubWrite('Users.json', { users: usersList }, `Verrouillage appareil ${matched.label}`).catch(() => {});
+            }
+        }
+    }
+
+    try {
+        const vLoaded = await directGithubRead('Data.json');
+        const vocabArray = Array.isArray(vLoaded.data) ? vLoaded.data : [];
+        completeUnlock(code, isAdminCode, vocabArray, usersList);
+    } catch (e) {
+        errBox.textContent = '⚠️ Impossible de charger Data.json.';
+        errBox.style.display = 'block';
+    }
+}
+
+function completeUnlock(code, adminRole, vocabData, usersData) {
+    sessionCode = code;
+    sessionStorage.setItem('vocab_access_code', code);
+    isAdmin = adminRole;
+    vocabulary = (Array.isArray(vocabData) ? vocabData : [])
+        .map(normalizeWordItem)
+        .filter(w => w.de && w.ar);
+
+    if (Array.isArray(usersData)) {
+        usersList = usersData;
+        try { localStorage.setItem('tarraf_users_cache_v2', JSON.stringify(usersList)); } catch (e) {}
+    }
+
+    document.getElementById('authScreen').style.display = 'none';
+    document.getElementById('appRoot').classList.add('unlocked');
+
+    const navBar = document.getElementById('mainNavBar');
+    if (isAdmin) {
+        document.getElementById('tab-admin').style.display = 'flex';
+        navBar.classList.add('has-admin');
+        document.getElementById('syncBadge').textContent = '👑 Mode Administrateur';
+        renderUsersAdminList();
+    } else {
+        document.getElementById('tab-admin').style.display = 'none';
+        navBar.classList.remove('has-admin');
+        document.getElementById('syncBadge').textContent = '🔒 Appareil Vérifié';
+    }
+
+    syncCategoriesFromData();
+    applyStudyFilters();
+    rebuildTestPool();
+    applyListenFilters();
+    showToast('✅ Bienvenue !');
+}
+
+function logoutApp() {
+    stopContinuousListen();
+    sessionStorage.removeItem('vocab_access_code');
+    location.reload();
+}
+
+// Gestion Admin : Utilisateurs (1 mot de passe = 1 appareil)
+function renderUsersAdminList() {
+    const container = document.getElementById('usersListContainer');
+    if (!container) return;
+    container.replaceChildren();
+
+    if (!usersList.length) {
+        container.innerHTML = '<p style="font-size:0.85rem;color:#64748b;">Aucun utilisateur invité configuré.</p>';
+        return;
+    }
+
+    usersList.forEach((u, idx) => {
+        const row = document.createElement('div');
+        row.className = 'user-row';
+
+        const isLocked = Boolean(u.deviceId);
+        const lockHtml = isLocked
+            ? `<span class="user-lock-badge locked">🔒 Verrouillé sur : ${u.deviceInfo || '1 appareil'} (${u.lockedAt || ''})</span>`
+            : `<span class="user-lock-badge free">🟢 Libre (se verrouillera au 1er appareil connecté)</span>`;
+
+        const meta = document.createElement('div');
+        meta.className = 'user-meta';
+        meta.innerHTML = `<div><b>👤 ${u.label || 'Utilisateur'}</b> — Mot de passe : <code style="background:#e2e8f0;padding:2px 6px;border-radius:4px;font-weight:bold;">${u.code}</code></div>${lockHtml}`;
+
+        const actions = document.createElement('div');
+        actions.style.cssText = 'display:flex;gap:6px;flex-wrap:wrap;';
+
+        const editPwdBtn = document.createElement('button');
+        editPwdBtn.type = 'button';
+        editPwdBtn.className = 'small-btn';
+        editPwdBtn.style.background = '#2563eb';
+        editPwdBtn.textContent = '✏️ Modifier MDP';
+        editPwdBtn.onclick = () => changeUserPassword(idx);
+        actions.appendChild(editPwdBtn);
+
+        if (isLocked) {
+            const resetBtn = document.createElement('button');
+            resetBtn.type = 'button';
+            resetBtn.className = 'small-btn';
+            resetBtn.style.background = '#f59e0b';
+            resetBtn.textContent = '🔄 Changer appareil';
+            resetBtn.onclick = () => resetUserDeviceLock(idx);
+            actions.appendChild(resetBtn);
+        }
+
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'small-btn';
+        delBtn.style.background = '#ef4444';
+        delBtn.textContent = '🗑️ Bloquer';
+        delBtn.onclick = () => deleteUserAccess(idx);
+        actions.appendChild(delBtn);
+
+        row.append(meta, actions);
+        container.appendChild(row);
+    });
+}
+
+async function saveUsersListToServer(commitMsg) {
+    if (!isAdmin) return;
+    try { localStorage.setItem('tarraf_users_cache_v2', JSON.stringify(usersList)); } catch (e) {}
+    renderUsersAdminList();
+
+    try {
+        document.getElementById('syncBadge').textContent = '⏳ Mise à jour...';
+        if (serverAvailable) {
+            const headers = {
+                'Content-Type': 'application/json',
+                'x-access-code': sessionCode,
+                'x-device-id': CURRENT_DEVICE_ID
+            };
+            if (localGhToken) headers['x-gh-token'] = localGhToken;
+            const res = await fetch('/api/vocab', {
+                method: 'PUT',
+                headers,
+                body: JSON.stringify({ action: 'update_users', users: usersList, commitMsg })
+            });
+            if (res.ok) {
+                const data = await res.json();
+                usersList = data.users || usersList;
+                renderUsersAdminList();
+                document.getElementById('syncBadge').textContent = '✅ Accès mis à jour';
+                showToast('✅ ' + commitMsg);
+                return;
+            }
+        }
+        await directGithubWrite('Users.json', { users: usersList }, commitMsg);
+        document.getElementById('syncBadge').textContent = '✅ Accès mis à jour';
+        showToast('✅ ' + commitMsg);
+    } catch (e) {
+        document.getElementById('syncBadge').textContent = 'ℹ️ Enregistré localement';
+        showToast('ℹ️ ' + e.message);
+    }
+}
+
+async function createNewUserAccess() {
+    if (!isAdmin) return;
+    const label = document.getElementById('newUserName').value.trim() || 'Invité';
+    const code = document.getElementById('newUserCode').value.trim();
+    if (!code) {
+        showToast('⚠️ Choisis un mot de passe pour cette personne.');
+        return;
+    }
+    if (usersList.some(u => u.code.toLowerCase() === code.toLowerCase())) {
+        showToast('⚠️ Ce mot de passe existe déjà.');
+        return;
+    }
+    usersList.push({
+        code: code,
+        label: label,
+        deviceId: null,
+        deviceInfo: null,
+        lockedAt: null,
+        active: true
+    });
+    document.getElementById('newUserName').value = '';
+    document.getElementById('newUserCode').value = '';
+    await saveUsersListToServer(`Ajout accès personnel pour ${label}`);
+}
+
+async function changeUserPassword(idx) {
+    if (!isAdmin || !usersList[idx]) return;
+    const target = usersList[idx];
+    const newCode = prompt(`Nouveau mot de passe pour ${target.label} :`, target.code);
+    if (newCode === null) return;
+    const trimmed = newCode.trim();
+    if (!trimmed) {
+        showToast('⚠️ Le mot de passe ne peut pas être vide.');
+        return;
+    }
+    if (usersList.some((u, i) => i !== idx && u.code.toLowerCase() === trimmed.toLowerCase())) {
+        showToast('⚠️ Ce mot de passe est déjà utilisé par un autre compte.');
+        return;
+    }
+    target.code = trimmed;
+    await saveUsersListToServer(`Modification mot de passe pour ${target.label}`);
+}
+
+async function resetUserDeviceLock(idx) {
+    if (!isAdmin || !usersList[idx]) return;
+    usersList[idx].deviceId = null;
+    usersList[idx].deviceInfo = null;
+    usersList[idx].lockedAt = null;
+    await saveUsersListToServer(`Réinitialisation appareil pour ${usersList[idx].label}`);
+}
+
+async function deleteUserAccess(idx) {
+    if (!isAdmin || !usersList[idx]) return;
+    const removed = usersList.splice(idx, 1)[0];
+    await saveUsersListToServer(`Révocation accès de ${removed.label}`);
+}
+
+if (sessionCode) {
+    loginWithCode(sessionCode);
+}
+
+// ============================================================================
+// 11. ERGONOMIE MOBILE : GESTES SWIPE TACTILES & EFFACEMENT RAPIDE RECHERCHE
+// ============================================================================
+function clearStudySearch() {
+    const inp = document.getElementById('studySearchInput');
+    if (inp) {
+        inp.value = '';
+        inp.focus();
+        applyStudyFilters();
+    }
+}
+
+(function initMobileTouchGestures() {
+    function attachHorizontalSwipe(el, onSwipeLeft, onSwipeRight) {
+        if (!el) return;
+        let startX = 0;
+        let startY = 0;
+        el.addEventListener('touchstart', (e) => {
+            if (!e.touches || e.touches.length !== 1) return;
+            startX = e.touches[0].clientX;
+            startY = e.touches[0].clientY;
+        }, { passive: true });
+
+        el.addEventListener('touchend', (e) => {
+            if (!e.changedTouches || e.changedTouches.length !== 1) return;
+            const dx = e.changedTouches[0].clientX - startX;
+            const dy = e.changedTouches[0].clientY - startY;
+            if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+                if (dx < 0) onSwipeLeft();
+                else onSwipeRight();
+            }
+        }, { passive: true });
+    }
+
+    attachHorizontalSwipe(document.getElementById('mainCard'), goNext, goPrev);
+    attachHorizontalSwipe(document.getElementById('listenCard'), listenNext, listenPrev);
+})();
+
+// ============================================================================
+// 12. SÉLECTEUR MINI DE CATÉGORIES (POPOVER COMPACT NON PLEIN ÉCRAN) & TAILLE PHRASES LONGUES
+// ============================================================================
+function applyAdaptivePhraseSize(el, text) {
+    if (!el) return;
+    el.classList.remove('phrase-long', 'phrase-xlong');
+    const len = String(text || '').trim().length;
+    if (len > 42) {
+        el.classList.add('phrase-xlong');
+    } else if (len > 22) {
+        el.classList.add('phrase-long');
+    }
+}
+
+function toggleMiniCatMenu(menuId, event) {
+    if (event) event.stopPropagation();
+    const targetMenu = document.getElementById(menuId);
+    if (!targetMenu) return;
+    const isCurrentlyOpen = targetMenu.classList.contains('open');
+    closeAllMiniCatMenus();
+    if (!isCurrentlyOpen) {
+        targetMenu.classList.add('open');
+    }
+}
+
+function closeAllMiniCatMenus() {
+    document.querySelectorAll('.mini-cat-menu.open').forEach(m => m.classList.remove('open'));
+}
+
+document.addEventListener('click', (e) => {
+    if (!e.target.closest('.mini-cat-dropdown')) {
+        closeAllMiniCatMenus();
+    }
+});
+
+function buildSingleMiniCatMenu(selectId, btnLabelId, menuId, shortAllLabel) {
+    const sel = document.getElementById(selectId);
+    const lbl = document.getElementById(btnLabelId);
+    const menu = document.getElementById(menuId);
+    if (!sel || !lbl || !menu) return;
+
+    const currentVal = sel.value;
+    const selectedOpt = Array.from(sel.options).find(o => o.value === currentVal) || sel.options[0];
+    if (selectedOpt) {
+        lbl.textContent = currentVal === 'all' ? shortAllLabel : currentVal;
+    }
+
+    menu.replaceChildren();
+    Array.from(sel.options).forEach(opt => {
+        const itemBtn = document.createElement('button');
+        itemBtn.type = 'button';
+        itemBtn.className = 'mini-cat-option' + (opt.value === currentVal ? ' selected' : '');
+        itemBtn.textContent = opt.textContent;
+        itemBtn.onclick = (e) => {
+            e.stopPropagation();
+            sel.value = opt.value;
+            closeAllMiniCatMenus();
+            sel.dispatchEvent(new Event('change'));
+            refreshAllMiniCategoryDropdowns();
+        };
+        menu.appendChild(itemBtn);
+    });
+}
+
+function refreshAllMiniCategoryDropdowns() {
+    buildSingleMiniCatMenu('studyCategorySelect', 'studyCatBtnText', 'studyCatMenu', 'Toutes les catégories');
+    buildSingleMiniCatMenu('testCategorySelect', 'testCatBtnText', 'testCatMenu', 'Toutes (100 % Aléatoire)');
+    buildSingleMiniCatMenu('listenCategorySelect', 'listenCatBtnText', 'listenCatMenu', 'Toutes les catégories');
+    buildSingleMiniCatMenu('listenTypeSelect', 'listenTypeBtnText', 'listenTypeMenu', 'Tous les types');
+}
+
+setupMediaSessionControls();
+
+document.addEventListener('visibilitychange', () => {
+    // Ne pas réveiller l'écran : l'utilisateur souhaite pouvoir le verrouiller.
+    if (isContinuousPlaying) updateMediaSessionState('playing');
+});
+</script>
+</body>
+</html>
