@@ -1,5 +1,349 @@
 [
   {
+    "de": "schmecken",
+    "ar": "يكون طعمه ... / يروق له (الطعام)",
+    "pl": "Verbe (فعل)",
+    "syn": "gut schmecken",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Schmeckt euch die Suppe?",
+    "ar": "هل أعجبكم طعم الحساء / الشوربة؟",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Schmeckt dir das Steak? – Ja, es schmeckt mir gut",
+    "ar": "هل يعجبك طعم الستيك؟ – نعم، طعمه لذيذ بالنسبة لي",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "das Schnitzel",
+    "ar": "شريحة لحم مقلية (شنيتسل)",
+    "pl": "die Schnitzel",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Schmeckt ihm das Schnitzel? – Ja, es schmeckt ihm",
+    "ar": "هل يعجبه طعم الشنيتسل؟ – نعم، يعجبه",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "der Kuchen",
+    "ar": "الكعك / الكيك",
+    "pl": "die Kuchen",
+    "syn": "die Torte",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Schmeckt ihr der Kuchen?",
+    "ar": "هل يعجبها طعم الكعك؟",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Maria zeigt mir den Fehler",
+    "ar": "ماريا تُريني الخطأ",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "zurückgeben",
+    "ar": "يُرجِع / يردّ شيئاً",
+    "pl": "Verbe (فعل)",
+    "syn": "rückgeben / zurückbringen",
+    "ant": "behalten",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Wir geben ihm den ...",
+    "ar": "نحن نُرجِع له الـ ...",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Peter gibt seiner Tante den Weg an",
+    "ar": "بيتر يوضّح لعمته / خالته الطريق",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "der Sekt",
+    "ar": "النبيذ الفوار / الشمبانيا",
+    "pl": "die Sekte",
+    "syn": "der Schaumwein",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "das Eis",
+    "ar": "المثلجات / الآيس كريم / الجليد",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "das Speiseeis",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "zeigen",
+    "ar": "يُظهر / يعرض / يشير إلى",
+    "pl": "Verbe (فعل)",
+    "syn": "vorführen / weisen",
+    "ant": "verstecken",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "der Vorschlag",
+    "ar": "الاقتراح",
+    "pl": "die Vorschläge",
+    "syn": "die Idee / die Anregung",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "vorschlagen",
+    "ar": "يقترح",
+    "pl": "Verbe (فعل)",
+    "syn": "anregen / anbieten",
+    "ant": "ablehnen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "anbieten",
+    "ar": "يعرض / يقدّم عرضاً",
+    "pl": "Verbe (فعل)",
+    "syn": "offerieren",
+    "ant": "ablehnen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "das Angebot",
+    "ar": "العرض",
+    "pl": "die Angebote",
+    "syn": "der Vorschlag",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "Der Freund bietet mir Hilfe an",
+    "ar": "الصديق يعرض عليّ المساعدة",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "die Geschichte",
+    "ar": "القصة / التاريخ",
+    "pl": "die Geschichten",
+    "syn": "die Erzählung",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "das Gerät",
+    "ar": "الجهاز / الأداة",
+    "pl": "die Geräte",
+    "syn": "der Apparat / die Maschine",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "der Apparat",
+    "ar": "الجهاز / الآلة",
+    "pl": "die Apparate",
+    "syn": "das Gerät",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "stehlen",
+    "ar": "يسرق",
+    "pl": "Verbe (فعل)",
+    "syn": "klauen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "überreichen",
+    "ar": "يسلّم / يقدّم (هدية أو وثيقة)",
+    "pl": "Verbe (فعل)",
+    "syn": "übergeben / geben",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "empfehlen",
+    "ar": "ينصح بـ / يوصي بـ",
+    "pl": "Verbe (فعل)",
+    "syn": "raten / vorschlagen",
+    "ant": "abraten",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "rennen",
+    "ar": "يركض / يعدو بسرعة",
+    "pl": "Verbe (فعل)",
+    "syn": "laufen / sprinten",
+    "ant": "gehen",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "die Verabredung",
+    "ar": "الموعد / الاتفاق على لقاء",
+    "pl": "die Verabredungen",
+    "syn": "der Termin / das Treffen",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "doch",
+    "ar": "بلى / ولكن / مع ذلك",
+    "pl": "Particule / Adverbe",
+    "syn": "aber / trotzdem",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "gehören",
+    "ar": "ينتمي إلى / يخصّ",
+    "pl": "Verbe (فعل)",
+    "syn": "besitzen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "vertraut",
+    "ar": "مألوف / موثوق / حميم",
+    "pl": "Adjectif (صفة)",
+    "syn": "bekannt / eng",
+    "ant": "fremd / unbekannt",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "das Vertrauen",
+    "ar": "الثقة",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "die Zuversicht",
+    "ant": "das Misstrauen",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "fallen",
+    "ar": "يسقط / يقع",
+    "pl": "Verbe (فعل)",
+    "syn": "stürzen",
+    "ant": "steigen / aufstehen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "gefallen",
+    "ar": "يعجب (بشخص أو شيء)",
+    "pl": "Verbe (فعل)",
+    "syn": "mögen / zusagen",
+    "ant": "missfallen",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die CDs",
+    "ar": "الأقراص المدمجة",
+    "pl": "die CDs (Pluriel)",
+    "syn": "die Compact Discs",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "das Steak",
+    "ar": "شريحة لحم (ستيك)",
+    "pl": "die Steaks",
+    "syn": "das Fleischstück",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "putzen",
+    "ar": "ينظّف / يلمّع",
+    "pl": "Verbe (فعل)",
+    "syn": "reinigen / säubern",
+    "ant": "verschmutzen",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "der Euro",
+    "ar": "اليورو (العملة الأوروبية)",
+    "pl": "die Euros",
+    "syn": "die Währung",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "der Fehler",
+    "ar": "الخطأ",
+    "pl": "die Fehler",
+    "syn": "der Irrtum / der Mangel",
+    "ant": "die Richtigkeit",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "hören",
+    "ar": "يسمع",
+    "pl": "Verbe (فعل)",
+    "syn": "lauschen / zuhören",
+    "ant": "überhören",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "zuhören",
+    "ar": "يستمع / يصغي",
+    "pl": "Verbe (فعل)",
+    "syn": "lauschen / hinhören",
+    "ant": "überhören",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "Ich höre dich",
+    "ar": "أنا أسمعك",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "Ich höre dir zu",
+    "ar": "أنا أستمع إليك / أصغي إليك",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "der Großvater",
+    "ar": "الجد",
+    "pl": "die Großväter",
+    "syn": "der Opa",
+    "ant": "die Großmutter",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
     "de": "der Sekt",
     "ar": "النبيذ الفوار / الشمبانيا",
     "pl": "die Sekte",
