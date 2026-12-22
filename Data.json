@@ -41,7 +41,7 @@
   },
   {
     "de": "der Kuchen",
-    "ar": "الكعك / الكيك",
+    "ar": "الكعكة (طورطة / كيك)",
     "pl": "die Kuchen",
     "syn": "die Torte",
     "ant": "-",
@@ -99,7 +99,7 @@
     "de": "das Eis",
     "ar": "المثلجات / الآيس كريم / الجليد",
     "pl": "Sans pluriel (لا جمع له)",
-    "syn": "das Speiseeis",
+    "syn": "das Speiseeis / die Speiseeis",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -131,15 +131,15 @@
     "de": "anbieten",
     "ar": "يعرض / يقدّم عرضاً",
     "pl": "Verbe (فعل)",
-    "syn": "offerieren",
+    "syn": "offerieren / vorschlagen / servieren",
     "ant": "ablehnen",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
     "de": "das Angebot",
-    "ar": "العرض",
+    "ar": "العرض / التخفيض",
     "pl": "die Angebote",
-    "syn": "der Vorschlag",
+    "syn": "der Vorschlag / die Offerte",
     "ant": "-",
     "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
   },
@@ -161,7 +161,7 @@
   },
   {
     "de": "das Gerät",
-    "ar": "الجهاز / الأداة",
+    "ar": "الجهاز / الآلة / الأداة",
     "pl": "die Geräte",
     "syn": "der Apparat / die Maschine",
     "ant": "-",
@@ -211,14 +211,14 @@
     "de": "die Verabredung",
     "ar": "الموعد / الاتفاق على لقاء",
     "pl": "die Verabredungen",
-    "syn": "der Termin / das Treffen",
+    "syn": "der Termin / das Treffen / treffen / die Besprechung",
     "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
     "de": "doch",
-    "ar": "بلى / ولكن / مع ذلك",
-    "pl": "Particule / Adverbe",
+    "ar": "بلى (للرد على سؤال منفي) / لكن",
+    "pl": "Particule / Conjonction",
     "syn": "aber / trotzdem",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
@@ -243,7 +243,7 @@
     "de": "das Vertrauen",
     "ar": "الثقة",
     "pl": "Sans pluriel (لا جمع له)",
-    "syn": "die Zuversicht",
+    "syn": "die Zuversicht / das Zuversicht",
     "ant": "das Misstrauen",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
@@ -251,7 +251,7 @@
     "de": "fallen",
     "ar": "يسقط / يقع",
     "pl": "Verbe (فعل)",
-    "syn": "stürzen",
+    "syn": "stürzen / hinfallen",
     "ant": "steigen / aufstehen",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -300,12 +300,12 @@
     "ar": "الخطأ",
     "pl": "die Fehler",
     "syn": "der Irrtum / der Mangel",
-    "ant": "die Richtigkeit",
+    "ant": "die Richtigkeit / der Treffer",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
     "de": "hören",
-    "ar": "يسمع",
+    "ar": "يسمع / يستمع إلى",
     "pl": "Verbe (فعل)",
     "syn": "lauschen / zuhören",
     "ant": "überhören",
@@ -339,89 +339,9 @@
     "de": "der Großvater",
     "ar": "الجد",
     "pl": "die Großväter",
-    "syn": "der Opa",
-    "ant": "die Großmutter",
+    "syn": "der Opa / die Großeltern",
+    "ant": "die Großmutter / der Enkel / die Enkelin",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
-  },
-  {
-    "de": "der Sekt",
-    "ar": "النبيذ الفوار / الشمبانيا",
-    "pl": "die Sekte",
-    "syn": "der Schaumwein",
-    "ant": "-",
-    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
-  },
-  {
-    "de": "das Eis",
-    "ar": "المثلجات / الآيس كريم / الجليد",
-    "pl": "Sans pluriel (لا جمع له)",
-    "syn": "die Speiseeis",
-    "ant": "-",
-    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
-  },
-  {
-    "de": "zeigen",
-    "ar": "يُظهر / يعرض / يشير إلى",
-    "pl": "Verbe (فعل)",
-    "syn": "vorführen / weisen",
-    "ant": "verstecken",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "der Vorschlag",
-    "ar": "الاقتراح",
-    "pl": "die Vorschläge",
-    "syn": "die Idee / die Anregung",
-    "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "vorschlagen",
-    "ar": "يقترح",
-    "pl": "Verbe (فعل)",
-    "syn": "anregen / anbieten",
-    "ant": "ablehnen",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "das Gerät",
-    "ar": "الجهاز / الأداة",
-    "pl": "die Geräte",
-    "syn": "der Apparat / die Maschine",
-    "ant": "-",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
-  },
-  {
-    "de": "der Apparat",
-    "ar": "الجهاز / الآلة",
-    "pl": "die Apparate",
-    "syn": "das Gerät",
-    "ant": "-",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
-  },
-  {
-    "de": "stehlen",
-    "ar": "يسرق",
-    "pl": "Verbe (فعل)",
-    "syn": "klauen",
-    "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "überreichen",
-    "ar": "يسلّم / يقدّم (هدية أو وثيقة)",
-    "pl": "Verbe (فعل)",
-    "syn": "übergeben / geben",
-    "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "empfehlen",
-    "ar": "ينصح بـ / يوصي بـ",
-    "pl": "Verbe (فعل)",
-    "syn": "raten / vorschlagen",
-    "ant": "abraten",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
     "de": "nennen",
@@ -448,116 +368,12 @@
     "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
   },
   {
-    "de": "doch",
-    "ar": "بلى / ولكن / مع ذلك",
-    "pl": "Particule / Adverbe",
-    "syn": "aber / trotzdem",
-    "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "gehören",
-    "ar": "ينتمي إلى / يخصّ",
-    "pl": "Verbe (فعل)",
-    "syn": "besitzen",
-    "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "vertraut",
-    "ar": "مألوف / موثوق / حميم",
-    "pl": "Adjectif (صفة)",
-    "syn": "bekannt / eng",
-    "ant": "fremd / unbekannt",
-    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
-  },
-  {
-    "de": "das Vertrauen",
-    "ar": "الثقة",
-    "pl": "Sans pluriel (لا جمع له)",
-    "syn": "das Zuversicht",
-    "ant": "das Misstrauen",
-    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
-  },
-  {
-    "de": "fallen",
-    "ar": "يسقط / يقع",
-    "pl": "Verbe (فعل)",
-    "syn": "stürzen",
-    "ant": "steigen / aufstehen",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "gefallen",
-    "ar": "يعجب (بشخص أو شيء)",
-    "pl": "Verbe (فعل)",
-    "syn": "mögen / zusagen",
-    "ant": "missfallen",
-    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
-  },
-  {
-    "de": "putzen",
-    "ar": "ينظّف / يلمّع",
-    "pl": "Verbe (فعل)",
-    "syn": "reinigen / säubern",
-    "ant": "verschmutzen",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
-  },
-  {
-    "de": "der Fehler",
-    "ar": "الخطأ",
-    "pl": "die Fehler",
-    "syn": "der Irrtum / der Mangel",
-    "ant": "die Richtigkeit / der Treffer",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "die CDs",
-    "ar": "الأقراص المدمجة",
-    "pl": "die CDs (Pluriel)",
-    "syn": "die Compact Discs",
-    "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
-  },
-  {
-    "de": "das Steak",
-    "ar": "شريحة لحم (ستيك)",
-    "pl": "die Steaks",
-    "syn": "das Fleischstück",
-    "ant": "-",
-    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
-  },
-  {
-    "de": "zuhören",
-    "ar": "يستمع / يصغي",
-    "pl": "Verbe (فعل)",
-    "syn": "lauschen / hinhören",
-    "ant": "überhören",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
-  },
-  {
-    "de": "Ich höre dich",
-    "ar": "أنا أسمعك",
-    "pl": "Expression (تعبير)",
-    "syn": "-",
-    "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
-  },
-  {
     "de": "Ich bau den zu",
     "ar": "أنا أغلق ذلك / أغلقه",
     "pl": "Expression (تعبير)",
     "syn": "zumachen / schließen",
     "ant": "aufmachen",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
-    "de": "der Großvater",
-    "ar": "الجد",
-    "pl": "die Großväter",
-    "syn": "der Opa",
-    "ant": "die Großmutter",
-    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
     "de": "tanken",
@@ -968,14 +784,6 @@
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
   {
-    "de": "zuhören",
-    "ar": "يستمع / يصغي",
-    "pl": "Verbe (فعل)",
-    "syn": "-",
-    "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
-  },
-  {
     "de": "die Beruhigung",
     "ar": "التهدئة / الاطمئنان",
     "pl": "die Beruhigungen",
@@ -1281,7 +1089,7 @@
   },
   {
     "de": "spülen",
-    "ar": "يغسل الصحون / يشطف",
+    "ar": "يغسل / يشطف (الأواني)",
     "pl": "Verbe (فعل)",
     "syn": "waschen",
     "ant": "-",
@@ -1950,22 +1758,6 @@
     "syn": "köstlich / lecker",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
-  },
-  {
-    "de": "anbieten",
-    "ar": "يعرض / يقدم",
-    "pl": "Verbe (فعل)",
-    "syn": "vorschlagen / servieren",
-    "ant": "-",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
-  },
-  {
-    "de": "das Angebot",
-    "ar": "العرض / التخفيض",
-    "pl": "die Angebote",
-    "syn": "die Offerte",
-    "ant": "-",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
   },
   {
     "de": "zäh",
@@ -2824,14 +2616,6 @@
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
   {
-    "de": "der Kuchen",
-    "ar": "الكعكة (طورطة / كيك)",
-    "pl": "die Kuchen",
-    "syn": "-",
-    "ant": "-",
-    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
-  },
-  {
     "de": "der Käsekuchen",
     "ar": "كعكة الجبن (تشيز كيك)",
     "pl": "die Käsekuchen",
@@ -3277,14 +3061,6 @@
     "pl": "die Großeltern",
     "syn": "die Großeltern",
     "ant": "-",
-    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
-  },
-  {
-    "de": "der Großvater",
-    "ar": "الجد",
-    "pl": "die Großväter",
-    "syn": "die Großeltern",
-    "ant": "der Enkel / die Enkelin",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
@@ -4692,14 +4468,6 @@
     "ar": "يحكي / يروي / يقص",
     "pl": "Verbe (فعل)",
     "syn": "berichten / sagen / sprechen",
-    "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
-  },
-  {
-    "de": "hören",
-    "ar": "يسمع / يستمع إلى",
-    "pl": "Verbe (فعل)",
-    "syn": "zuhören",
     "ant": "-",
     "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
   },
@@ -6920,14 +6688,6 @@
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "doch",
-    "ar": "بلى (للرد على سؤال منفي) / لكن",
-    "pl": "Particule / Conjonction",
-    "syn": "aber",
-    "ant": "-",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
-  },
-  {
     "de": "oder",
     "ar": "أو / أم",
     "pl": "Conjonction (أداة ربط)",
@@ -7216,14 +6976,6 @@
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
-    "de": "die Verabredung",
-    "ar": "الموعد / اللقاء",
-    "pl": "die Verabredungen",
-    "syn": "das Treffen / treffen / die Besprechung",
-    "ant": "-",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
-  },
-  {
     "de": "fixieren",
     "ar": "يثبت / يحدد (موعداً)",
     "pl": "Verbe (فعل)",
@@ -7414,14 +7166,6 @@
     "syn": "Sie räumt das Kinderzimmer auf.",
     "ant": "der Müll",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
-  },
-  {
-    "de": "fallen",
-    "ar": "يسقط / يقع",
-    "pl": "Verbe (فعل)",
-    "syn": "stürzen / hinfallen",
-    "ant": "aufstehen",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
     "de": "plötzlich",
@@ -7712,14 +7456,6 @@
     "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
   },
   {
-    "de": "das Gerät",
-    "ar": "الجهاز / الآلة / الأداة",
-    "pl": "die Geräte",
-    "syn": "-",
-    "ant": "-",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
-  },
-  {
     "de": "aufgehört",
     "ar": "توقف (الماضي من aufhören)",
     "pl": "Partizip II (تصريف ثالث)",
@@ -7742,5 +7478,333 @@
     "syn": "aufhören",
     "ant": "-",
     "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "klettern",
+    "ar": "يتسلّق",
+    "pl": "Verbe (فعل)",
+    "syn": "hinaufklettern",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "jagen",
+    "ar": "يصطاد / يطارد",
+    "pl": "Verbe (فعل)",
+    "syn": "verfolgen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "leiten",
+    "ar": "يدير / يقود",
+    "pl": "Verbe (فعل)",
+    "syn": "führen / verwalten",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "trommeln",
+    "ar": "يقرع الطبل / يعزف على الطبول",
+    "pl": "Verbe (فعل)",
+    "syn": "auf die Trommel schlagen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "saugen",
+    "ar": "يمتصّ / ينظّف بالمكنسة الكهربائية",
+    "pl": "Verbe (فعل)",
+    "syn": "staubsaugen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "teilnehmen",
+    "ar": "يشارك في (an + Dativ)",
+    "pl": "Verbe (فعل)",
+    "syn": "mitmachen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "basteln",
+    "ar": "يصنع أشغالاً يدوية",
+    "pl": "Verbe (فعل)",
+    "syn": "werkeln",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "dampfen",
+    "ar": "يُطلق بخاراً / يتصاعد منه البخار",
+    "pl": "Verbe (فعل)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "dämpfen",
+    "ar": "يطهو على البخار / يخفّف",
+    "pl": "Verbe (فعل)",
+    "syn": "garen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "kennenlernen",
+    "ar": "يتعرّف على",
+    "pl": "Verbe (فعل)",
+    "syn": "bekannt werden mit",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "ersetzen",
+    "ar": "يستبدل / يعوّض",
+    "pl": "Verbe (فعل)",
+    "syn": "austauschen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "aufbleiben",
+    "ar": "يبقى مستيقظاً / يسهر",
+    "pl": "Verbe (فعل)",
+    "syn": "wach bleiben",
+    "ant": "früh schlafen gehen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "sich anstrengen",
+    "ar": "يبذل جهداً / يجتهد",
+    "pl": "Verbe (فعل)",
+    "syn": "sich bemühen",
+    "ant": "sich schonen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "ausstellen",
+    "ar": "يعرض / يقيم معرضاً",
+    "pl": "Verbe (فعل)",
+    "syn": "präsentieren / zeigen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "legen",
+    "ar": "يضع (بشكل أفقي)",
+    "pl": "Verbe (فعل)",
+    "syn": "hinlegen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "liegen",
+    "ar": "يقع / يكون مستلقياً",
+    "pl": "Verbe (فعل)",
+    "syn": "sich befinden",
+    "ant": "stehen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "stellen",
+    "ar": "يضع (بشكل عمودي)",
+    "pl": "Verbe (فعل)",
+    "syn": "hinstellen / platzieren",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "sich ausruhen",
+    "ar": "يستريح",
+    "pl": "Verbe (فعل)",
+    "syn": "sich erholen",
+    "ant": "sich anstrengen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Wo kommen Sie her?",
+    "ar": "من أين حضرت؟ / من أين أتيت؟",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Wo fahren Sie hin?",
+    "ar": "إلى أين تذهبون؟ / إلى أين تسافرون؟",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Der Jäger jagt den Wolf.",
+    "ar": "الصياد يطارد الذئب.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Der Journalist berichtet über den Krieg in Palästina.",
+    "ar": "الصحفي يقدّم تقريراً عن الحرب في فلسطين.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Etwas unternehmen",
+    "ar": "يقوم بشيء / يخطط لنشاط ما.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Er nimmt am Fest teil.",
+    "ar": "هو يشارك في الحفل.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Fleisch dämpfen",
+    "ar": "طهي اللحم على البخار.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Ich lerne Max in Berlin kennen.",
+    "ar": "أتعرف على ماكس في برلين.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Die Eltern haben eine große Bedeutung im Leben.",
+    "ar": "للوالدين أهمية كبيرة في الحياة.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Gesundheit bedeutet das Leben.",
+    "ar": "الصحة تعني الحياة.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Die Gesundheit hat eine wichtige Bedeutung.",
+    "ar": "للصحة أهمية كبيرة.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Niemand ersetzt die Eltern.",
+    "ar": "لا أحد يعوّض الوالدين.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Der Maler stellt seine Gemälde im Rathaus aus.",
+    "ar": "يعرض الرسّام لوحاته في مبنى البلدية.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Schlange stehen",
+    "ar": "يقف في طابور / ينتظر في صف.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Ich stehe Schlange.",
+    "ar": "أنا أقف في طابور.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "geben",
+    "ar": "يعطي / يمنح",
+    "pl": "Verbe (فعل)",
+    "syn": "überreichen / schenken",
+    "ant": "nehmen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "gelten",
+    "ar": "يُعتبر / يسري / ينطبق",
+    "pl": "Verbe (فعل)",
+    "syn": "als ... angesehen werden",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "stammen",
+    "ar": "ينحدر من / أصله من",
+    "pl": "Verbe (فعل)",
+    "syn": "herkommen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "erledigen",
+    "ar": "ينجز / يُتمّ / يقضي (مهمة)",
+    "pl": "Verbe (فعل)",
+    "syn": "ausführen / abschließen",
+    "ant": "aufschieben",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "herkommen",
+    "ar": "يأتي من / ينحدر من",
+    "pl": "Trennbares Verb (فعل قابل للانفصال)",
+    "syn": "kommen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "hinfahren",
+    "ar": "يذهب / يسافر إلى مكان بواسطة وسيلة نقل",
+    "pl": "Trennbares Verb (فعل قابل للانفصال)",
+    "syn": "fahren",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Mein Freund stammt aus der Sahara.",
+    "ar": "صديقي ينحدر من الصحراء",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Der bayerische König hat den Auftrag zum Bau des Schlosses gegeben.",
+    "ar": "أصدر الملك البافاري أمراً ببناء القصر",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   }
 ]
