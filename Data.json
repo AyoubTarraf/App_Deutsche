@@ -1,5 +1,541 @@
 [
   {
+    "de": "verwenden",
+    "ar": "يستعمل / يستخدم",
+    "pl": "Verbe (فعل)",
+    "syn": "benutzen / einsetzen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "anmelden",
+    "ar": "يسجّل / يبلّغ عن وصول",
+    "pl": "Verbe (فعل)",
+    "syn": "registrieren",
+    "ant": "abmelden",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "die Auskunft",
+    "ar": "المعلومة / الاستعلام",
+    "pl": "die Auskünfte",
+    "syn": "die Information",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "öffnen",
+    "ar": "يفتح",
+    "pl": "Verbe (فعل)",
+    "syn": "aufmachen",
+    "ant": "schließen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "aufmachen",
+    "ar": "يفتح (عامي)",
+    "pl": "Verbe (فعل)",
+    "syn": "öffnen",
+    "ant": "zumachen / schließen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "schließen",
+    "ar": "يغلق",
+    "pl": "Verbe (فعل)",
+    "syn": "zumachen",
+    "ant": "öffnen / aufmachen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "der Erwachsene",
+    "ar": "البالغ / الراشد",
+    "pl": "die Erwachsenen",
+    "syn": "-",
+    "ant": "das Kind",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "der Eintritt",
+    "ar": "الدخول / تذكرة الدخول",
+    "pl": "die Eintritte",
+    "syn": "der Eingang",
+    "ant": "der Ausgang",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "das Parkhaus",
+    "ar": "مرآب سيارات متعدد الطوابق",
+    "pl": "die Parkhäuser",
+    "syn": "die Garage",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "der Parkplatz",
+    "ar": "موقف السيارات",
+    "pl": "die Parkplätze",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "der Aschenbecher",
+    "ar": "منفضة السجائر",
+    "pl": "die Aschenbecher",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "das Bücherregal",
+    "ar": "رف الكتب / مكتبة صغيرة",
+    "pl": "die Bücherregale",
+    "syn": "das Regal",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "das Kuchenregal",
+    "ar": "رف الكعك / حامل الحلويات",
+    "pl": "die Kuchenregale",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "die Kleider",
+    "ar": "الملابس",
+    "pl": "die Kleider (Pluriel)",
+    "syn": "die Kleidung",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "der Kleiderschrank",
+    "ar": "خزانة الملابس",
+    "pl": "die Kleiderschränke",
+    "syn": "der Schrank",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "der Boden",
+    "ar": "الأرضية / القاع",
+    "pl": "die Böden",
+    "syn": "der Fußboden",
+    "ant": "die Decke",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "das Gesicht",
+    "ar": "الوجه",
+    "pl": "die Gesichter",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+  },
+  {
+    "de": "die Nase",
+    "ar": "الأنف",
+    "pl": "die Nasen",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+  },
+  {
+    "de": "das Sofa",
+    "ar": "الأريكة / الكنبة",
+    "pl": "die Sofas",
+    "syn": "die Couch",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "der Sessel",
+    "ar": "الكرسي بذراعين",
+    "pl": "die Sessel",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "die Toilette",
+    "ar": "المرحاض / الحمام",
+    "pl": "die Toiletten",
+    "syn": "das WC",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "hoffen",
+    "ar": "يأمل / يتمنى",
+    "pl": "Verbe (فعل)",
+    "syn": "erwarten",
+    "ant": "verzweifeln",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Hoffnung",
+    "ar": "الأمل / الرجاء",
+    "pl": "die Hoffnungen",
+    "syn": "die Zuversicht",
+    "ant": "die Hoffnungslosigkeit",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "hoffnungsvoll",
+    "ar": "متفائل / مليء بالأمل",
+    "pl": "Adjectif (صفة)",
+    "syn": "optimistisch",
+    "ant": "hoffnungslos",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "hoffnungslos",
+    "ar": "يائس / بلا أمل",
+    "pl": "Adjectif (صفة)",
+    "syn": "aussichtslos",
+    "ant": "hoffnungsvoll",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Zukunft",
+    "ar": "المستقبل",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "-",
+    "ant": "die Vergangenheit",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "genug",
+    "ar": "كافٍ / يكفي",
+    "pl": "Adverbe / Particule",
+    "syn": "ausreichend",
+    "ant": "zu wenig",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "schuldig",
+    "ar": "مذنب / مدين",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "unschuldig",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "unschuldig",
+    "ar": "بريء",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "schuldig",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "schade",
+    "ar": "للأسف / خسارة",
+    "pl": "Adjectif / Expression",
+    "syn": "bedauerlich",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "das Unglück",
+    "ar": "المصيبة / سوء الحظ / الحادث",
+    "pl": "die Unglücke",
+    "syn": "der Unfall / das Pech",
+    "ant": "das Glück",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "der Unfall",
+    "ar": "الحادث",
+    "pl": "die Unfälle",
+    "syn": "das Unglück",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "sterben",
+    "ar": "يموت / يتوفى",
+    "pl": "Verbe (فعل)",
+    "syn": "versterben",
+    "ant": "leben / geboren werden",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "bestehen",
+    "ar": "ينجح (في امتحان) / يوجد / يتكون من",
+    "pl": "Verbe (فعل)",
+    "syn": "schaffen / existieren",
+    "ant": "durchfallen",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "sich freuen",
+    "ar": "يفرح / يسعد",
+    "pl": "Verbe (فعل)",
+    "syn": "froh sein",
+    "ant": "sich ärgern / traurig sein",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Freude",
+    "ar": "الفرح / السعادة",
+    "pl": "die Freuden",
+    "syn": "das Glück",
+    "ant": "die Trauer",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "ausreichend",
+    "ar": "كافٍ / وافٍ",
+    "pl": "Adjectif (صفة)",
+    "syn": "genug / genügend",
+    "ant": "unzureichend",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "erhalten",
+    "ar": "يحصل على / يتلقى / يحافظ على",
+    "pl": "Verbe (فعل)",
+    "syn": "bekommen / kriegen",
+    "ant": "verlieren / abgeben",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "bekommen",
+    "ar": "يحصل على / يتلقى",
+    "pl": "Verbe (فعل)",
+    "syn": "erhalten / kriegen",
+    "ant": "geben / abgeben",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "entschieden",
+    "ar": "حازم / قاطع / مصمّم",
+    "pl": "Adjectif (صفة)",
+    "syn": "klar / entschlossen",
+    "ant": "unsicher",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "sich beschweren",
+    "ar": "يشتكي / يتذمر",
+    "pl": "Verbe (فعل)",
+    "syn": "meckern / kritisieren",
+    "ant": "loben",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "schlimm",
+    "ar": "سيئ / خطير / مؤلم",
+    "pl": "Adjectif (صفة)",
+    "syn": "schlecht / furchtbar",
+    "ant": "gut / harmlos",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "verrückt",
+    "ar": "مجنون / غريب الأطوار",
+    "pl": "Adjectif (صفة)",
+    "syn": "wahnsinnig",
+    "ant": "vernünftig",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "sinnvoll",
+    "ar": "ذو معنى / مفيد / منطقي",
+    "pl": "Adjectif (صفة)",
+    "syn": "vernünftig / nützlich",
+    "ant": "sinnlos",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "sinnlos",
+    "ar": "بلا معنى / عبثي",
+    "pl": "Adjectif (صفة)",
+    "syn": "zwecklos",
+    "ant": "sinnvoll",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "der Sinn",
+    "ar": "المعنى / المغزى / الحاسة",
+    "pl": "die Sinne",
+    "syn": "die Bedeutung / der Zweck",
+    "ant": "der Unsinn",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "verlangen",
+    "ar": "يطالب بـ / يطلب",
+    "pl": "Verbe (فعل)",
+    "syn": "fordern / beanspruchen",
+    "ant": "anbieten",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "versprechen",
+    "ar": "يعد / يقطع وعداً",
+    "pl": "Verbe (فعل)",
+    "syn": "zusagen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "überzeugen",
+    "ar": "يقنع",
+    "pl": "Verbe (فعل)",
+    "syn": "überreden",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "die Überzeugung",
+    "ar": "القناعة / الإيمان بفكرة",
+    "pl": "die Überzeugungen",
+    "syn": "die Meinung / der Glaube",
+    "ant": "der Zweifel",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "traurig",
+    "ar": "حزين",
+    "pl": "Adjectif (صفة)",
+    "syn": "betrübt",
+    "ant": "fröhlich / glücklich",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "zufrieden",
+    "ar": "راضٍ / قانع",
+    "pl": "Adjectif (صفة)",
+    "syn": "glücklich",
+    "ant": "unzufrieden",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "hassen",
+    "ar": "يكره",
+    "pl": "Verbe (فعل)",
+    "syn": "verabscheuen",
+    "ant": "lieben",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "lieben",
+    "ar": "يحب / يعشق",
+    "pl": "Verbe (فعل)",
+    "syn": "gern haben",
+    "ant": "hassen",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "der Hass",
+    "ar": "الكراهية / الحقد",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "-",
+    "ant": "die Liebe",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die Liebe",
+    "ar": "الحب",
+    "pl": "die Lieben (selten)",
+    "syn": "-",
+    "ant": "der Hass",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "das Muttersöhnchen",
+    "ar": "مدلل أمه / مدلل ماما",
+    "pl": "die Muttersöhnchen",
+    "syn": "-",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "die Hälfte",
+    "ar": "النصف",
+    "pl": "die Hälften",
+    "syn": "-",
+    "ant": "das Ganze",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "beziehungsweise",
+    "ar": "أو بالأحرى / على التوالي",
+    "pl": "Conjonction / Adverbe",
+    "syn": "oder / beziehungsweise (bzw.)",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "loben",
+    "ar": "يمدح / يثني على",
+    "pl": "Verbe (فعل)",
+    "syn": "anerkennen",
+    "ant": "kritisieren / beschweren",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "mindestens",
+    "ar": "على الأقل",
+    "pl": "Adverbe",
+    "syn": "wenigstens",
+    "ant": "höchstens",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "wenigstens",
+    "ar": "على الأقل",
+    "pl": "Adverbe",
+    "syn": "mindestens",
+    "ant": "höchstens",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "höchstens",
+    "ar": "على الأكثر / بحد أقصى",
+    "pl": "Adverbe",
+    "syn": "maximal",
+    "ant": "mindestens",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "aufwachen",
+    "ar": "يستيقظ",
+    "pl": "Verbe (فعل)",
+    "syn": "erwachen",
+    "ant": "einschlafen",
+    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
+  },
+  {
+    "de": "die Herkunft",
+    "ar": "الأصل / المنشأ",
+    "pl": "die Herkünfte",
+    "syn": "die Abstammung",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "die Abstammung",
+    "ar": "النسب / السلالة / الأصل",
+    "pl": "die Abstammungen",
+    "syn": "die Herkunft",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "der / die / das Fünfte",
+    "ar": "الخامس / الخامسة",
+    "pl": "die Fünften",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
     "de": "schmecken",
     "ar": "يكون طعمه ... / يروق له (الطعام)",
     "pl": "Verbe (فعل)",
