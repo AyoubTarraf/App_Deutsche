@@ -1,5 +1,61 @@
 [
   {
+    "de": "weinend",
+    "ar": "باكٍ / يبكي",
+    "pl": "Adjektiv / Partizip I",
+    "syn": "traurig / weinend",
+    "ant": "lachend",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "die USA",
+    "ar": "الولايات المتحدة الأمريكية",
+    "pl": "Pluraletantum (جمع فقط)",
+    "syn": "die Vereinigten Staaten von Amerika",
+    "ant": "-",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "die Vereinigten Staaten von Amerika",
+    "ar": "الولايات المتحدة الأمريكية",
+    "pl": "Pluraletantum (جمع فقط)",
+    "syn": "die USA",
+    "ant": "-",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "starten",
+    "ar": "يبدأ / ينطلق / يُشغّل",
+    "pl": "Verbe (فعل)",
+    "syn": "beginnen / loslegen",
+    "ant": "stoppen / beenden",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "ständig",
+    "ar": "باستمرار / دائماً",
+    "pl": "Adjektiv / Adverbe",
+    "syn": "dauernd / immer",
+    "ant": "selten / einmalig",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "brennen",
+    "ar": "يحترق / يشتعل",
+    "pl": "Verbe (فعل)",
+    "syn": "lodern / glühen",
+    "ant": "löschen / ausgehen",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "der Müll",
+    "ar": "القمامة / النفايات",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "der Abfall",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
     "de": "verwenden",
     "ar": "يستعمل / يستخدم",
     "pl": "Verbe (فعل)",
