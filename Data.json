@@ -1,5 +1,277 @@
 [
   {
+    "de": "rechnen",
+    "ar": "يحسب / يجري عملية حسابية",
+    "pl": "Verbe (فعل)",
+    "syn": "kalkulieren",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "kalkulieren",
+    "ar": "يحسب / يقدّر التكلفة",
+    "pl": "Verbe (فعل)",
+    "syn": "rechnen / berechnen",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "tun",
+    "ar": "يفعل / يقوم بـ",
+    "pl": "Verbe (فعل)",
+    "syn": "machen",
+    "ant": "lassen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "verlieren",
+    "ar": "يخسر / يفقد",
+    "pl": "Verbe (فعل)",
+    "syn": "einbüßen",
+    "ant": "gewinnen",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "gewinnen",
+    "ar": "يربح / يفوز",
+    "pl": "Verbe (فعل)",
+    "syn": "siegen",
+    "ant": "verlieren",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "der Metzger",
+    "ar": "الجزار (في جنوب ألمانيا/النمسا/سويسرا)",
+    "pl": "die Metzger",
+    "syn": "der Fleischer",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "der Fleischer",
+    "ar": "الجزار (في شمال/شرق ألمانيا)",
+    "pl": "die Fleischer",
+    "syn": "der Metzger",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "die Metzgerei",
+    "ar": "المجزرة / محل الجزارة",
+    "pl": "die Metzgereien",
+    "syn": "die Fleischerei",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "die Fleischerei",
+    "ar": "المجزرة / محل الجزارة",
+    "pl": "die Fleischereien",
+    "syn": "die Metzgerei",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "hatten",
+    "ar": "كان لديهم / ملكوا (ماضٍ بسيط)",
+    "pl": "Präteritum / Verbe",
+    "syn": "besaßen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Was darf es sein?",
+    "ar": "ماذا تحبون / بماذا يمكنني خدمتكم؟",
+    "pl": "Expression (تعبير)",
+    "syn": "Was möchten Sie? / Was hätten Sie?",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Was möchten Sie?",
+    "ar": "ماذا تريدون / ماذا تطلبون؟",
+    "pl": "Expression (تعبير)",
+    "syn": "Was darf es sein?",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Was hätten Sie?",
+    "ar": "ماذا تودّون أن تأخذوا؟",
+    "pl": "Expression (تعبير)",
+    "syn": "Was möchten Sie?",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "mager",
+    "ar": "قليل الدهون / نحيف",
+    "pl": "Adjectif (صفة)",
+    "syn": "fettarm / schlank",
+    "ant": "fett / dick",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "ohne Fell",
+    "ar": "بدون فرو / بدون جلد",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "mit Fell",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "ungarische Salami",
+    "ar": "سلامي مجري",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "die Scheibe",
+    "ar": "شريحة / لوح",
+    "pl": "die Scheiben",
+    "syn": "die Schnittfläche",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "die Fensterscheibe",
+    "ar": "زجاج النافذة",
+    "pl": "die Fensterscheiben",
+    "syn": "das Fenster",
+    "ant": "-",
+    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
+  },
+  {
+    "de": "die Fleischscheibe",
+    "ar": "شريحة لحم",
+    "pl": "die Fleischscheiben",
+    "syn": "die Scheibe Fleisch",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Kommt noch was dazu?",
+    "ar": "هل هناك شيء آخر يُضاف؟",
+    "pl": "Expression (تعبير)",
+    "syn": "Sonst noch etwas? / Möchten Sie noch etwas?",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Sonst noch etwas?",
+    "ar": "هل هناك أي شيء آخر؟",
+    "pl": "Expression (تعبير)",
+    "syn": "Möchten Sie noch etwas?",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "Möchten Sie noch etwas?",
+    "ar": "هل ترغبون في شيء آخر؟",
+    "pl": "Expression (تعبير)",
+    "syn": "Sonst noch etwas?",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "die Menge",
+    "ar": "الكمية",
+    "pl": "die Mengen",
+    "syn": "die Quantität / die Anzahl",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "die Quantität",
+    "ar": "الكمية / الكَمّ",
+    "pl": "die Quantitäten",
+    "syn": "die Menge",
+    "ant": "die Qualität",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "reif",
+    "ar": "ناضج",
+    "pl": "Adjectif (صفة)",
+    "syn": "fertig",
+    "ant": "unreif",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "unreif",
+    "ar": "غير ناضج / فجّ",
+    "pl": "Adjectif (صفة)",
+    "syn": "-",
+    "ant": "reif",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "In der Wahl ist eine Qual",
+    "ar": "في الاختيار عذاب / حيرة شديدة",
+    "pl": "Expression (تعبير)",
+    "syn": "Die Qual der Wahl",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "das Hackfleisch",
+    "ar": "اللحم المفروم",
+    "pl": "Sans pluriel (لا جمع له)",
+    "syn": "das Hack",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "selbstverständlich",
+    "ar": "بطبيعة الحال / بكل تأكيد",
+    "pl": "Adjectif / Adverbe",
+    "syn": "natürlich / klar",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "der Stempel",
+    "ar": "الختم / الطابع",
+    "pl": "die Stempel",
+    "syn": "der Siegel",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "das Pfund",
+    "ar": "الرطل (حوالي 500 غرام في ألمانيا)",
+    "pl": "die Pfunde",
+    "syn": "500 Gramm",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "Keine Ahnung",
+    "ar": "لا فكرة لديّ / ما عندي علم",
+    "pl": "Expression (تعبير)",
+    "syn": "Keine Idee",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Keine Idee",
+    "ar": "لا فكرة لديّ",
+    "pl": "Expression (تعبير)",
+    "syn": "Keine Ahnung",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "fettarm",
+    "ar": "قليل الدسم / قليل الدهون",
+    "pl": "Adjectif (صفة)",
+    "syn": "mager",
+    "ant": "fettreich",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
     "de": "weinend",
     "ar": "باكٍ / يبكي",
     "pl": "Adjektiv / Partizip I",
