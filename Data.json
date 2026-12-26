@@ -1,5 +1,421 @@
 [
   {
+    "de": "Das Kind schreitet langsam",
+    "ar": "الطفل يمشي بخطى بطيئة",
+    "pl": "Expression (تعبير)",
+    "syn": "geht langsam",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "Worum geht es im Text?",
+    "ar": "حول ماذا يدور النص؟",
+    "pl": "Expression (تعبير)",
+    "syn": "Wovon handelt der Text?",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "Es geht im Text um einen Koch",
+    "ar": "يدور النص حول طباخ",
+    "pl": "Expression (تعبير)",
+    "syn": "Es handelt sich um einen Koch",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "sich handeln um",
+    "ar": "يتعلق بـ / يدور حول",
+    "pl": "Verbe (فعل)",
+    "syn": "gehen um",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Es handelt sich um ...",
+    "ar": "الأمر يتعلق بـ ...",
+    "pl": "Expression (تعبير)",
+    "syn": "Es geht um ...",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "zusehen",
+    "ar": "يشاهد / يراقب",
+    "pl": "Verbe (فعل)",
+    "syn": "beobachten",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "zuhören",
+    "ar": "يستمع / يصغي",
+    "pl": "Verbe (فعل)",
+    "syn": "lauschen / hinhören",
+    "ant": "überhören",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "übersehen",
+    "ar": "يتغاضى عن / لا ينتبه إلى",
+    "pl": "Verbe (فعل)",
+    "syn": "nicht bemerken",
+    "ant": "sehen / bemerken",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "überhören",
+    "ar": "لا يسمع / يتجاهل سماع",
+    "pl": "Verbe (فعل)",
+    "syn": "nicht hören",
+    "ant": "hören / zuhören",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "sehen",
+    "ar": "يرى / يشاهد",
+    "pl": "Verbe (فعل)",
+    "syn": "blicken / schauen",
+    "ant": "übersehen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "hören",
+    "ar": "يسمع / يستمع إلى",
+    "pl": "Verbe (فعل)",
+    "syn": "vernehmen / lauschen",
+    "ant": "überhören",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "Er übersieht mich auf dem Fest.",
+    "ar": "هو لا ينتبه إليّ في الحفل",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
+  },
+  {
+    "de": "Er überhört den Freund",
+    "ar": "هو لا يسمع الصديق / يتجاهل كلامه",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "der Rechtsanwalt",
+    "ar": "المحامي",
+    "pl": "die Rechtsanwälte",
+    "syn": "der Anwalt",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "der Staatsanwalt",
+    "ar": "المدعي العام / وكيل الملك",
+    "pl": "die Staatsanwälte",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "5 Sterne",
+    "ar": "5 نجوم",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
+  },
+  {
+    "de": "mitteilen",
+    "ar": "يُبلّغ / يُخبر",
+    "pl": "Verbe (فعل)",
+    "syn": "informieren / sagen",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "informieren",
+    "ar": "يُعلِم / يزوّد بالمعلومات",
+    "pl": "Verbe (فعل)",
+    "syn": "mitteilen",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "die Mitteilung",
+    "ar": "الإبلاغ / الإشعار / الرسالة",
+    "pl": "die Mitteilungen",
+    "syn": "die Nachricht / die Information",
+    "ant": "-",
+    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
+  },
+  {
+    "de": "Ali teilt mir mit, dass er nach Fes reist",
+    "ar": "علي يخبرني أنه مسافر إلى فاس",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "gehören zu",
+    "ar": "ينتمي إلى / يُعدّ من",
+    "pl": "Verbe (فعل)",
+    "syn": "zählen zu",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "zählen zu",
+    "ar": "يُعدّ ضمن / يُصنّف من",
+    "pl": "Verbe (فعل)",
+    "syn": "gehören zu",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Marokko gehört / zählt zu den schönsten Ländern",
+    "ar": "المغرب يُعدّ من أجمل البلدان",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "die Umgebung",
+    "ar": "المحيط / البيئة المجاورة",
+    "pl": "die Umgebungen",
+    "syn": "die Gegend",
+    "ant": "-",
+    "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
+  },
+  {
+    "de": "umgeben",
+    "ar": "يُحيط بـ",
+    "pl": "Verbe (فعل)",
+    "syn": "einschließen",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Die Polizei umgibt den Täter.",
+    "ar": "الشرطة تطوّق الجاني.",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "das Verbrechen",
+    "ar": "الجريمة",
+    "pl": "die Verbrechen",
+    "syn": "die Straftat",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "kürzlich",
+    "ar": "مؤخراً / منذ قريب",
+    "pl": "Adverbe",
+    "syn": "neulich / vor Kurzem",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "das Ehepaar",
+    "ar": "الزوجان",
+    "pl": "die Ehepaare",
+    "syn": "das Paar",
+    "ant": "-",
+    "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
+  },
+  {
+    "de": "brechen",
+    "ar": "يكسر / ينكسر / يتقيأ",
+    "pl": "Verbe (فعل)",
+    "syn": "zerbrechen / kaputtmachen",
+    "ant": "reparieren",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "abbrechen",
+    "ar": "يقطع / يوقف / يُلغي",
+    "pl": "Verbe (فعل)",
+    "syn": "beenden / stoppen",
+    "ant": "fortsetzen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "der Lehrling",
+    "ar": "المتدرّب / التلميذ المهني",
+    "pl": "die Lehrlinge",
+    "syn": "der Azubi",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "einige",
+    "ar": "بعض / بضعة",
+    "pl": "Indefinitpronomen",
+    "syn": "etliche / mehrere",
+    "ant": "alle / keine",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "eigen",
+    "ar": "خاص / ملكه أو ملكها",
+    "pl": "Adjectif (صفة)",
+    "syn": "persönlich",
+    "ant": "fremd",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "persönlich",
+    "ar": "شخصي",
+    "pl": "Adjectif / Adverbe",
+    "syn": "privat / eigen",
+    "ant": "öffentlich",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "Das ist mein eigenes Auto",
+    "ar": "هذه سيارتي الخاصة",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
+  },
+  {
+    "de": "zumachen",
+    "ar": "يغلق (تعبير شائع وغير رسمي)",
+    "pl": "Verbe (فعل)",
+    "syn": "schließen",
+    "ant": "aufmachen / öffnen",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "eröffnen",
+    "ar": "يفتتح / يفتح (حساباً أو مشروعاً)",
+    "pl": "Verbe (فعل)",
+    "syn": "beginnen / starten",
+    "ant": "schließen",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "eng",
+    "ar": "ضيّق",
+    "pl": "Adjectif (صفة)",
+    "syn": "schmal",
+    "ant": "weit / breit",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "breit",
+    "ar": "عريض / واسع",
+    "pl": "Adjectif (صفة)",
+    "syn": "weit",
+    "ant": "schmal / eng",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "schließlich",
+    "ar": "أخيراً / في النهاية",
+    "pl": "Adverbe",
+    "syn": "endlich / am Ende",
+    "ant": "anfangs",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "endlich",
+    "ar": "أخيراً",
+    "pl": "Adverbe",
+    "syn": "schließlich",
+    "ant": "-",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "am Ende",
+    "ar": "في النهاية",
+    "pl": "Expression (تعبير)",
+    "syn": "schließlich",
+    "ant": "am Anfang / von Anfang an",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "realisieren",
+    "ar": "يحقّق / ينفّذ",
+    "pl": "Verbe (فعل)",
+    "syn": "verwirklichen / umsetzen",
+    "ant": "-",
+    "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
+  },
+  {
+    "de": "verwirklichen",
+    "ar": "يحقّق (حلماً أو هدفاً)",
+    "pl": "Verbe (فعل)",
+    "syn": "realisieren",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "der Schritt",
+    "ar": "الخطوة",
+    "pl": "die Schritte",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "schreiten",
+    "ar": "يسير بخطى ثابتة / يخطو",
+    "pl": "Verbe (فعل)",
+    "syn": "gehen / marschieren",
+    "ant": "-",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "Er hat seinen Traum verwirklicht",
+    "ar": "لقد حقّق حلمه",
+    "pl": "Expression (تعبير)",
+    "syn": "-",
+    "ant": "-",
+    "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
+  },
+  {
+    "de": "verbessern",
+    "ar": "يحسّن / يطوّر",
+    "pl": "Verbe (فعل)",
+    "syn": "optimieren",
+    "ant": "verschlechtern",
+    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
+  },
+  {
+    "de": "der Kochwettbewerb",
+    "ar": "مسابقة الطبخ",
+    "pl": "die Kochwettbewerbe",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
+    "de": "von Anfang an",
+    "ar": "منذ البداية",
+    "pl": "Expression (تعبير)",
+    "syn": "ab Beginn",
+    "ant": "am Ende",
+    "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
+  },
+  {
+    "de": "das Gewürz",
+    "ar": "التابل / البهار",
+    "pl": "die Gewürze",
+    "syn": "-",
+    "ant": "-",
+    "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
+  },
+  {
     "de": "rechnen",
     "ar": "يحسب / يجري عملية حسابية",
     "pl": "Verbe (فعل)",
@@ -131,7 +547,7 @@
     "de": "die Scheibe",
     "ar": "شريحة / لوح",
     "pl": "die Scheiben",
-    "syn": "die Schnittfläche",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -188,7 +604,7 @@
     "ar": "الكمية / الكَمّ",
     "pl": "die Quantitäten",
     "syn": "die Menge",
-    "ant": "die Qualität",
+    "ant": "-",
     "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
   },
   {
@@ -387,7 +803,7 @@
     "de": "der Eintritt",
     "ar": "الدخول / تذكرة الدخول",
     "pl": "die Eintritte",
-    "syn": "der Eingang",
+    "syn": "-",
     "ant": "der Ausgang",
     "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
   },
@@ -395,7 +811,7 @@
     "de": "das Parkhaus",
     "ar": "مرآب سيارات متعدد الطوابق",
     "pl": "die Parkhäuser",
-    "syn": "die Garage",
+    "syn": "-",
     "ant": "-",
     "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
   },
@@ -538,7 +954,7 @@
   {
     "de": "genug",
     "ar": "كافٍ / يكفي",
-    "pl": "Adverbe / Particule",
+    "pl": "Adverbe / Adjectif",
     "syn": "ausreichend",
     "ant": "zu wenig",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
@@ -618,7 +1034,7 @@
   {
     "de": "ausreichend",
     "ar": "كافٍ / وافٍ",
-    "pl": "Adjectif (صفة)",
+    "pl": "Adjectif / Adverbe",
     "syn": "genug / genügend",
     "ant": "unzureichend",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
@@ -700,7 +1116,7 @@
     "ar": "يطالب بـ / يطلب",
     "pl": "Verbe (فعل)",
     "syn": "fordern / beanspruchen",
-    "ant": "anbieten",
+    "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
@@ -715,7 +1131,7 @@
     "de": "überzeugen",
     "ar": "يقنع",
     "pl": "Verbe (فعل)",
-    "syn": "überreden",
+    "syn": "-",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -770,7 +1186,7 @@
   {
     "de": "die Liebe",
     "ar": "الحب",
-    "pl": "die Lieben (selten)",
+    "pl": "meist ohne Plural; „die Lieben“ bezeichnet geliebte Personen",
     "syn": "-",
     "ant": "der Hass",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
@@ -954,7 +1370,7 @@
   {
     "de": "der Sekt",
     "ar": "النبيذ الفوار / الشمبانيا",
-    "pl": "die Sekte",
+    "pl": "meist ohne Plural (في الاستعمال المعتاد)",
     "syn": "der Schaumwein",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
@@ -1168,22 +1584,6 @@
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "hören",
-    "ar": "يسمع / يستمع إلى",
-    "pl": "Verbe (فعل)",
-    "syn": "lauschen / zuhören",
-    "ant": "überhören",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
-  },
-  {
-    "de": "zuhören",
-    "ar": "يستمع / يصغي",
-    "pl": "Verbe (فعل)",
-    "syn": "lauschen / hinhören",
-    "ant": "überhören",
-    "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
-  },
-  {
     "de": "Ich höre dich",
     "ar": "أنا أسمعك",
     "pl": "Expression (تعبير)",
@@ -1233,7 +1633,7 @@
   },
   {
     "de": "Ich mache den zu.",
-    "ar": "أنا أغلقه / أنا أقفله",
+    "ar": "أنا أغلقه / أقفله (ضمير يعود على اسم مذكر)",
     "pl": "Expression (تعبير)",
     "syn": "zumachen / schließen",
     "ant": "aufmachen",
@@ -1520,10 +1920,10 @@
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
-    "de": "das Deutschsprachinstitut",
+    "de": "das Deutschinstitut",
     "ar": "معهد اللغة الألمانية",
-    "pl": "die Deutschsprachinstitute",
-    "syn": "der Sprachkurs",
+    "pl": "die Deutschinstitute",
+    "syn": "-",
     "ant": "-",
     "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
   },
@@ -1561,7 +1961,7 @@
   },
   {
     "de": "die Magisterarbeit",
-    "ar": "رسالة الماجستير / أطروحة الماستر",
+    "ar": "رسالة الماجستير / بحث الماجستير",
     "pl": "die Magisterarbeiten",
     "syn": "die Masterarbeit",
     "ant": "-",
@@ -1800,7 +2200,7 @@
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
-    "de": "Im Hammam ziehe ich die Kleidung aus",
+    "de": "Im Hamam ziehe ich mich aus.",
     "ar": "في الحمام أخلع ملابسي",
     "pl": "Expression (تعبير)",
     "syn": "-",
@@ -2130,7 +2530,7 @@
   {
     "de": "der Rat",
     "ar": "النصيحة / المشورة",
-    "pl": "Sans pluriel (بمعنى النصيحة؛ die Räte = أعضاء المجالس)",
+    "pl": "meist ohne Plural (die Räte = Mitglieder eines Rates)",
     "syn": "-",
     "ant": "-",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
@@ -2296,7 +2696,7 @@
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
-    "de": "von neuem",
+    "de": "von Neuem",
     "ar": "من جديد / مجدداً",
     "pl": "Expression (تعبير)",
     "syn": "wieder / noch einmal",
@@ -2481,7 +2881,7 @@
   },
   {
     "de": "laut",
-    "ar": "صاخب / بصوت عالي",
+    "ar": "صاخب / بصوت عالٍ",
     "pl": "Adjectif / Adverbe",
     "syn": "stark",
     "ant": "leise / ruhig",
@@ -2593,7 +2993,7 @@
   },
   {
     "de": "fein schmecken",
-    "ar": "مذاقه طيب / لذيذ",
+    "ar": "يكون مذاقه لذيذاً / طعمه طيب",
     "pl": "Expression (تعبير)",
     "syn": "köstlich / lecker",
     "ant": "-",
@@ -2616,8 +3016,8 @@
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
   {
-    "de": "halbgekocht",
-    "ar": "نصف مطهو / نصف استواء",
+    "de": "halb gar",
+    "ar": "نصف ناضج / غير مطهو تماماً",
     "pl": "Adjectif (صفة)",
     "syn": "-",
     "ant": "nicht gut gekocht",
@@ -2659,7 +3059,7 @@
     "de": "Ich möchte bitte",
     "ar": "أريد من فضلك (لطلب شيء)",
     "pl": "Expression (تعبير)",
-    "syn": "Ich hätte gern / möchten",
+    "syn": "Ich hätte gern",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -2667,7 +3067,7 @@
     "de": "Ich hätte gern",
     "ar": "كنت أودّ / أودّ الحصول على",
     "pl": "Expression (تعبير)",
-    "syn": "Ich möchte bitte / möchten",
+    "syn": "Ich möchte bitte",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -2761,7 +3161,7 @@
   },
   {
     "de": "angeln",
-    "ar": "صيد السمك",
+    "ar": "يصطاد السمك",
     "pl": "Verbe (فعل)",
     "syn": "-",
     "ant": "-",
@@ -2826,7 +3226,7 @@
   {
     "de": "das Getreide",
     "ar": "الحبوب / الغلال",
-    "pl": "meist ohne Plural; die Getreide (verschiedene Arten, selten)",
+    "pl": "meist ohne Plural; für Sorten: die Getreidearten",
     "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
@@ -2986,7 +3386,7 @@
   {
     "de": "das Gemüse",
     "ar": "الخضار / الخضروات",
-    "pl": "meist ohne Plural; die Gemüse (verschiedene Sorten, selten)",
+    "pl": "meist ohne Plural; für Sorten: die Gemüsearten",
     "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
@@ -3108,7 +3508,7 @@
     "ar": "هادئ",
     "pl": "Adjectif (صفة)",
     "syn": "leise",
-    "ant": "laut / nervös / schreien",
+    "ant": "laut / unruhig",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
   {
@@ -3116,7 +3516,7 @@
     "ar": "الهدوء",
     "pl": "Sans pluriel (لا جمع له)",
     "syn": "-",
-    "ant": "nervös",
+    "ant": "die Unruhe",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
   {
@@ -3138,7 +3538,7 @@
   {
     "de": "das Gewissen",
     "ar": "الضمير",
-    "pl": "die Gewissen",
+    "pl": "meist ohne Plural (جمعه نادر الاستعمال)",
     "syn": "-",
     "ant": "-",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
@@ -3176,7 +3576,7 @@
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
-    "de": "von - bis",
+    "de": "von ... bis ...",
     "ar": "من - إلى (للتعبير عن الفترة الزمنية أو المكانية)",
     "pl": "Expression (تعبير)",
     "syn": "-",
@@ -3187,15 +3587,15 @@
     "de": "die Freizeit",
     "ar": "وقت الفراغ",
     "pl": "Sans pluriel (لا جمع له)",
-    "syn": "das Hobby / das Wochenende",
-    "ant": "der Beruf / die Arbeit",
+    "syn": "-",
+    "ant": "die Arbeit / der Beruf",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
   {
     "de": "fernsehen",
     "ar": "يشاهد التلفاز",
     "pl": "Verbe (فعل)",
-    "syn": "sehen",
+    "syn": "-",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -3203,7 +3603,7 @@
     "de": "verbringen",
     "ar": "يقضي (وقتاً)",
     "pl": "Verbe (فعل)",
-    "syn": "übernachten",
+    "syn": "-",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -3219,8 +3619,8 @@
     "de": "dringend",
     "ar": "عاجل / ضروري جداً",
     "pl": "Adjectif / Adverbe",
-    "syn": "schnell / wichtig",
-    "ant": "unwichtig",
+    "syn": "eilig",
+    "ant": "nicht dringend",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
   {
@@ -3248,18 +3648,18 @@
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
   {
-    "de": "es ist",
+    "de": "Es ist",
     "ar": "إنه / هو يكون",
     "pl": "Expression (تعبير)",
-    "syn": "sein",
+    "syn": "-",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "es isst",
+    "de": "Es isst",
     "ar": "هو يأكل",
     "pl": "Expression (تعبير)",
-    "syn": "essen / satt essen",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3275,7 +3675,7 @@
     "de": "Ich esse",
     "ar": "أنا أكل",
     "pl": "Expression (تعبير)",
-    "syn": "essen / satt essen",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3283,7 +3683,7 @@
     "de": "essen",
     "ar": "يأكل",
     "pl": "Verbe (فعل)",
-    "syn": "Ich esse / es isst / satt essen",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3323,7 +3723,7 @@
     "de": "kochen",
     "ar": "يطبخ / يطهو / يغلي",
     "pl": "Verbe (فعل)",
-    "syn": "braten / grillen",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3332,7 +3732,7 @@
     "ar": "الطباخ / الشيف",
     "pl": "die Köche",
     "syn": "-",
-    "ant": "die Köchin",
+    "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
   {
@@ -3340,7 +3740,7 @@
     "ar": "الطباخة",
     "pl": "die Köchinnen",
     "syn": "-",
-    "ant": "der Koch",
+    "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
   {
@@ -3393,7 +3793,7 @@
   },
   {
     "de": "die Birne",
-    "ar": "الإجاص (الكمثرى) / المصباح",
+    "ar": "الإجاص (الكمثرى) / المصباح الكهربائي (عاميةً: Birne)",
     "pl": "die Birnen",
     "syn": "die Glühbirne",
     "ant": "-",
@@ -3403,7 +3803,7 @@
     "de": "das Fleisch",
     "ar": "اللحم",
     "pl": "Sans pluriel (لا جمع له)",
-    "syn": "das Schweinefleisch",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3411,7 +3811,7 @@
     "de": "das Schweinefleisch",
     "ar": "لحم الخنزير",
     "pl": "Sans pluriel (لا جمع له)",
-    "syn": "das Fleisch",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3419,7 +3819,7 @@
     "de": "das Schwein",
     "ar": "الخنزير",
     "pl": "die Schweine",
-    "syn": "die Sau",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3491,7 +3891,7 @@
     "de": "die Wasserflasche",
     "ar": "قنينة ماء",
     "pl": "die Wasserflaschen",
-    "syn": "die Flasche",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3499,7 +3899,7 @@
     "de": "die Flasche",
     "ar": "القنينة / الزجاجة",
     "pl": "die Flaschen",
-    "syn": "die Wasserflasche",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3515,7 +3915,7 @@
     "de": "der Kaffee",
     "ar": "القهوة",
     "pl": "die Kaffees",
-    "syn": "der Espresso",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3571,7 +3971,7 @@
     "de": "die Gaststätte",
     "ar": "المطعم / الحانة / مقهى",
     "pl": "die Gaststätten",
-    "syn": "die Bar / die Kneipe",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3579,7 +3979,7 @@
     "de": "die Bar",
     "ar": "البار / الحانة",
     "pl": "die Bars",
-    "syn": "die Gaststätte / die Kneipe",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3587,7 +3987,7 @@
     "de": "die Kneipe",
     "ar": "الحانة / المقهى الشعبي",
     "pl": "die Kneipen",
-    "syn": "die Bar / die Gaststätte",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3595,7 +3995,7 @@
     "de": "bestellen",
     "ar": "يطلب (في مطعم أو عبر الإنترنت)",
     "pl": "Verbe (فعل)",
-    "syn": "reservieren",
+    "syn": "-",
     "ant": "abbestellen / stornieren",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3603,7 +4003,7 @@
     "de": "bedienen",
     "ar": "يخدم (الزبائن) / يشغّل (آلة)",
     "pl": "Verbe (فعل)",
-    "syn": "servieren / helfen",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3612,14 +4012,14 @@
     "ar": "النادل / الجرسون",
     "pl": "die Kellner",
     "syn": "-",
-    "ant": "der Gast / der Kunde",
+    "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
   {
     "de": "der Gast",
     "ar": "الضيف / الزبون",
     "pl": "die Gäste",
-    "syn": "der Kunde / der Käufer",
+    "syn": "-",
     "ant": "der Kellner",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3627,7 +4027,7 @@
     "de": "der Kunde",
     "ar": "الزبون / العميل",
     "pl": "die Kunden",
-    "syn": "der Gast / der Käufer",
+    "syn": "-",
     "ant": "der Kellner",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -3651,7 +4051,7 @@
     "de": "der Mensch",
     "ar": "الإنسان / الشخص",
     "pl": "die Menschen",
-    "syn": "die Leute / die Person",
+    "syn": "die Person",
     "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3659,7 +4059,7 @@
     "de": "die Person",
     "ar": "شخص",
     "pl": "die Personen",
-    "syn": "der Mensch / die Leute",
+    "syn": "der Mensch",
     "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3667,7 +4067,7 @@
     "de": "die Leute",
     "ar": "الناس",
     "pl": "die Leute (Pluriel)",
-    "syn": "der Mensch / die Person",
+    "syn": "-",
     "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3771,31 +4171,31 @@
     "de": "die Eltern",
     "ar": "الوالدان / الوالدين",
     "pl": "die Eltern (Pluriel)",
-    "syn": "der Vater / die Mutter",
-    "ant": "das Kind",
+    "syn": "-",
+    "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
     "de": "der Vater",
     "ar": "الأب",
     "pl": "die Väter",
-    "syn": "die Eltern",
-    "ant": "die Mutter",
+    "syn": "-",
+    "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
     "de": "die Mutter",
     "ar": "الأم",
     "pl": "die Mütter",
-    "syn": "die Eltern",
-    "ant": "der Vater",
+    "syn": "-",
+    "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
     "de": "das Kind",
     "ar": "الطفل",
     "pl": "die Kinder",
-    "syn": "das Mädchen / der Enkel / der Junge / die Enkelin",
+    "syn": "-",
     "ant": "die Eltern",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3803,7 +4203,7 @@
     "de": "der Junge",
     "ar": "الفتى / الشاب / الولد",
     "pl": "die Jungen / die Jungs",
-    "syn": "das Kind",
+    "syn": "-",
     "ant": "das Mädchen",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3811,7 +4211,7 @@
     "de": "das Mädchen",
     "ar": "الفتاة / البنت",
     "pl": "die Mädchen",
-    "syn": "das Kind",
+    "syn": "-",
     "ant": "der Junge",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3867,7 +4267,7 @@
     "de": "die Geschwister",
     "ar": "الإخوة",
     "pl": "die Geschwister (Pluriel)",
-    "syn": "der Bruder / die Schwester",
+    "syn": "-",
     "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3875,7 +4275,7 @@
     "de": "der Bruder",
     "ar": "أخ",
     "pl": "die Brüder",
-    "syn": "die Geschwister",
+    "syn": "-",
     "ant": "die Schwester",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3883,7 +4283,7 @@
     "de": "die Schwester",
     "ar": "أخت",
     "pl": "die Schwestern",
-    "syn": "die Geschwister",
+    "syn": "-",
     "ant": "der Bruder",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3891,8 +4291,8 @@
     "de": "die Großeltern",
     "ar": "الأجداد",
     "pl": "die Großeltern (Pluriel)",
-    "syn": "Opa und Oma / der Großvater",
-    "ant": "der Enkel / die Enkelin",
+    "syn": "Oma und Opa",
+    "ant": "die Enkel / die Enkelinnen",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
@@ -3947,7 +4347,7 @@
     "de": "der Bekannte",
     "ar": "المعرفة (شخص تعرفه)",
     "pl": "die Bekannten",
-    "syn": "der Vertraute",
+    "syn": "-",
     "ant": "der Fremde",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
@@ -3955,7 +4355,7 @@
     "de": "wohnen",
     "ar": "يسكن / يقيم / يقطن",
     "pl": "Verbe (فعل)",
-    "syn": "leben",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -3963,7 +4363,7 @@
     "de": "leben",
     "ar": "يعيش / يحيا / يقيم",
     "pl": "Verbe (فعل)",
-    "syn": "wohnen",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -3971,7 +4371,7 @@
     "de": "der Wohnort",
     "ar": "مكان السكن / محل الإقامة",
     "pl": "die Wohnorte",
-    "syn": "der Ort / die Adresse / die Anschrift",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -3979,7 +4379,7 @@
     "de": "die Adresse",
     "ar": "العنوان",
     "pl": "die Adressen",
-    "syn": "der Wohnort / die Anschrift",
+    "syn": "die Anschrift",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -3987,7 +4387,7 @@
     "de": "die Anschrift",
     "ar": "العنوان البريدي",
     "pl": "die Anschriften",
-    "syn": "der Wohnort / die Adresse",
+    "syn": "die Adresse",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -3995,7 +4395,7 @@
     "de": "die Postleitzahl",
     "ar": "الرمز البريدي",
     "pl": "die Postleitzahlen",
-    "syn": "die Zahl",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -4003,7 +4403,7 @@
     "de": "das Zimmer",
     "ar": "الغرفة / الحجرة",
     "pl": "die Zimmer",
-    "syn": "das Arbeitszimmer / das Gästezimmer / das Kinderzimmer / das Schlafzimmer",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -4011,7 +4411,7 @@
     "de": "das Schlafzimmer",
     "ar": "غرفة النوم",
     "pl": "die Schlafzimmer",
-    "syn": "das Zimmer",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -4019,7 +4419,7 @@
     "de": "das Kinderzimmer",
     "ar": "غرفة الأطفال",
     "pl": "die Kinderzimmer",
-    "syn": "das Zimmer",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -4027,7 +4427,7 @@
     "de": "das Gästezimmer",
     "ar": "غرفة الضيوف",
     "pl": "die Gästezimmer",
-    "syn": "das Zimmer",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -4035,7 +4435,7 @@
     "de": "das Arbeitszimmer",
     "ar": "غرفة العمل / المكتب",
     "pl": "die Arbeitszimmer",
-    "syn": "das Büro / das Zimmer",
+    "syn": "das Büro",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -4043,7 +4443,7 @@
     "de": "das Büro",
     "ar": "المكتب / مقر العمل",
     "pl": "die Büros",
-    "syn": "das Arbeitszimmer",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -4067,7 +4467,7 @@
     "de": "übernachten",
     "ar": "يقضي الليلة / يبيت",
     "pl": "Verbe (فعل)",
-    "syn": "verbringen",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -4092,22 +4492,22 @@
     "ar": "الطاولة / المائدة",
     "pl": "die Tische",
     "syn": "-",
-    "ant": "der Stuhl",
+    "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
   {
     "de": "der Stuhl",
     "ar": "الكرسي / المقعد",
     "pl": "die Stühle",
-    "syn": "die Bank (Bänke)",
-    "ant": "der Tisch",
+    "syn": "-",
+    "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
   {
     "de": "die Bank (Sitzbank)",
     "ar": "المقعد (طويل للجلوس)",
     "pl": "die Bänke",
-    "syn": "der Stuhl",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -4176,14 +4576,6 @@
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
   {
-    "de": "zumachen",
-    "ar": "يغلق",
-    "pl": "Verbe (فعل)",
-    "syn": "schließen",
-    "ant": "aufmachen",
-    "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
-  },
-  {
     "de": "die Reise",
     "ar": "الرحلة / السفر",
     "pl": "die Reisen",
@@ -4212,22 +4604,22 @@
     "ar": "الإقامة / المكوث / التوقف (في محطة)",
     "pl": "die Aufenthalte",
     "syn": "-",
-    "ant": "die Abreise / die Reise / das Reisen",
+    "ant": "die Abreise",
     "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
   },
   {
     "de": "fahren",
     "ar": "يسافر / يقود (مركبة) / يركب",
     "pl": "Verbe (فعل)",
-    "syn": "gehen / mitfahren",
-    "ant": "parken",
+    "syn": "-",
+    "ant": "-",
     "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
   },
   {
     "de": "mitfahren",
     "ar": "يسافر مع / يركب مع",
     "pl": "Verbe (فعل)",
-    "syn": "fahren",
+    "syn": "-",
     "ant": "-",
     "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
   },
@@ -4235,7 +4627,7 @@
     "de": "ankommen",
     "ar": "يصل",
     "pl": "Verbe (فعل)",
-    "syn": "eintreffen / landen",
+    "syn": "eintreffen",
     "ant": "abfahren",
     "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
   },
@@ -4259,7 +4651,7 @@
     "de": "warten",
     "ar": "ينتظر / يترقب",
     "pl": "Verbe (فعل)",
-    "syn": "Warten Sie bitte!",
+    "syn": "-",
     "ant": "-",
     "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
   },
@@ -4267,7 +4659,7 @@
     "de": "Warten Sie bitte!",
     "ar": "انتظر من فضلك!",
     "pl": "Expression (تعبير)",
-    "syn": "warten",
+    "syn": "-",
     "ant": "-",
     "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
   },
@@ -4562,7 +4954,7 @@
   {
     "de": "Wien",
     "ar": "فيينا (عاصمة النمسا)",
-    "pl": "Ville (اسم مدينة)",
+    "pl": "Stadtname (اسم مدينة)",
     "syn": "-",
     "ant": "-",
     "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
@@ -4579,7 +4971,7 @@
     "de": "der Ort",
     "ar": "المكان / البلدة",
     "pl": "die Orte",
-    "syn": "der Geburtsort / der Platz / der Wohnort / die Stadt / die Stelle",
+    "syn": "der Platz / die Stelle",
     "ant": "-",
     "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
   },
@@ -4595,7 +4987,7 @@
     "de": "das Zentrum",
     "ar": "المركز / الوسط",
     "pl": "die Zentren",
-    "syn": "das Finanzzentrum / das Stadtzentrum / die Mitte / die Stadtmitte",
+    "syn": "die Mitte / die Stadtmitte",
     "ant": "-",
     "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
   },
@@ -4643,7 +5035,7 @@
     "de": "der Platz",
     "ar": "المكان / المقعد / الساحة (في مدينة) / الملعب",
     "pl": "die Plätze",
-    "syn": "der Ort / der Parkplatz / der Strand / der Treffpunkt / die Stelle",
+    "syn": "der Ort / die Stelle / der Treffpunkt",
     "ant": "-",
     "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
   },
@@ -4737,10 +5129,10 @@
   },
   {
     "de": "die Arbeit",
-    "ar": "العمل / الشغل / الوظيفة",
+    "ar": "العمل / الوظيفة / الأعمال",
     "pl": "die Arbeiten",
-    "syn": "Ich arbeite / der Beruf",
-    "ant": "das Hobby / die Freizeit / die Kaffeepause",
+    "syn": "der Beruf",
+    "ant": "die Freizeit",
     "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
   },
   {
@@ -4785,7 +5177,7 @@
   },
   {
     "de": "berufstätig",
-    "ar": "نشيط في عمل / موظف",
+    "ar": "يعمل / يمارس مهنة",
     "pl": "Adjectif (صفة)",
     "syn": "arbeitstätig / beschäftigt",
     "ant": "arbeitslos",
@@ -4873,14 +5265,14 @@
   },
   {
     "de": "das Abitur / das Abi",
-    "ar": "البكالوريا",
+    "ar": "شهادة الثانوية العامة الألمانية (Abitur؛ وتُسمّى اختصاراً Abi)",
     "pl": "die Abiture (Plural selten) / die Abis (umgangssprachlich)",
     "syn": "-",
     "ant": "-",
     "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
   },
   {
-    "de": "Jura (das Jurastudium)",
+    "de": "Jura / das Jurastudium",
     "ar": "دراسة القانون / الحقوق",
     "pl": "Sans pluriel (لا جمع له)",
     "syn": "-",
@@ -5064,16 +5456,16 @@
     "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
   },
   {
-    "de": "Text auf / Buch auf",
-    "ar": "فتح النص / فتح الكتاب",
+    "de": "Mach das Buch auf!",
+    "ar": "افتح الكتاب!",
     "pl": "Expression (تعبير)",
     "syn": "-",
     "ant": "-",
     "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
   },
   {
-    "de": "Text zu / Buch zu",
-    "ar": "إغلاق النص / إغلاق الكتاب",
+    "de": "Mach das Buch zu!",
+    "ar": "أغلق الكتاب!",
     "pl": "Expression (تعبير)",
     "syn": "-",
     "ant": "-",
@@ -5209,7 +5601,7 @@
   },
   {
     "de": "die Besprechung",
-    "ar": "الاجتماع / النقاش",
+    "ar": "الاجتماع / جلسة النقاش",
     "pl": "die Besprechungen",
     "syn": "das Treffen / treffen / die Sitzung / die Verabredung",
     "ant": "-",
@@ -5329,7 +5721,7 @@
   },
   {
     "de": "bejahen",
-    "ar": "يؤكد / يوافق",
+    "ar": "يجيب بنعم / يوافق",
     "pl": "Verbe (فعل)",
     "syn": "zustimmen / bestätigen",
     "ant": "verneinen",
@@ -5498,7 +5890,7 @@
   {
     "de": "das Geld",
     "ar": "المال / النقود (Gelder: أموال أو مبالغ في سياقات خاصة)",
-    "pl": "die Gelder (لأموال أو مبالغ محددة)",
+    "pl": "die Gelder (für bestimmte Geldbeträge oder finanzielle Mittel)",
     "syn": "-",
     "ant": "-",
     "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
@@ -5661,14 +6053,6 @@
     "pl": "Pronom (ضمير)",
     "syn": "das Ding / die Sache / ein bisschen / ein wenig / wenig",
     "ant": "viel",
-    "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
-  },
-  {
-    "de": "einige",
-    "ar": "بعض / بضعة",
-    "pl": "Pronom (ضمير)",
-    "syn": "-",
-    "ant": "-",
     "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
   },
   {
@@ -5873,7 +6257,7 @@
   },
   {
     "de": "unmodisch",
-    "ar": "غير مواكب للموضة / قديمة",
+    "ar": "غير مواكب للموضة / غير عصري",
     "pl": "Adjectif (صفة)",
     "syn": "altmodisch",
     "ant": "-",
@@ -5881,7 +6265,7 @@
   },
   {
     "de": "altmodisch",
-    "ar": "قديم الطراز / عتيق / قديمة",
+    "ar": "قديم الطراز / عتيق / غير عصري",
     "pl": "Adjectif (صفة)",
     "syn": "unmodisch",
     "ant": "-",
@@ -5899,7 +6283,7 @@
     "de": "das Spiel",
     "ar": "اللعبة / المباراة / العزف",
     "pl": "die Spiele",
-    "syn": "das Fußballspiel",
+    "syn": "-",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -5907,7 +6291,7 @@
     "de": "das Fußballspiel",
     "ar": "مباراة كرة قدم",
     "pl": "die Fußballspiele",
-    "syn": "das Spiel",
+    "syn": "-",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -5971,7 +6355,7 @@
     "de": "malen",
     "ar": "يرسم / يلون",
     "pl": "Verbe (فعل)",
-    "syn": "zeichnen",
+    "syn": "-",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -5979,7 +6363,7 @@
     "de": "der Maler",
     "ar": "الرسام / الصباغ",
     "pl": "die Maler",
-    "syn": "der Künstler",
+    "syn": "-",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -5987,7 +6371,7 @@
     "de": "der Künstler",
     "ar": "الفنان / المبدع",
     "pl": "die Künstler",
-    "syn": "der Maler",
+    "syn": "-",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -5995,7 +6379,7 @@
     "de": "die Malerei",
     "ar": "فن الرسم / الصباغة",
     "pl": "die Malereien",
-    "syn": "das Gemälde",
+    "syn": "-",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -6003,7 +6387,7 @@
     "de": "das Gemälde",
     "ar": "اللوحة الفنية",
     "pl": "die Gemälde",
-    "syn": "das Bild / die Malerei",
+    "syn": "das Bild",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -6051,7 +6435,7 @@
     "de": "einladen",
     "ar": "يدعو / يعزم",
     "pl": "Verbe (فعل)",
-    "syn": "bitten",
+    "syn": "-",
     "ant": "-",
     "cat": "🎨 Freizeit, Kunst, Sport & Feiern (الهوايات والفن والرياضة والاحتفالات)"
   },
@@ -6083,7 +6467,7 @@
     "de": "die Zeit",
     "ar": "الوقت / الزمن",
     "pl": "die Zeiten",
-    "syn": "die Dauer / die Uhrzeit",
+    "syn": "-",
     "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6091,7 +6475,7 @@
     "de": "die Dauer",
     "ar": "المدة / الاستمرارية",
     "pl": "die Dauern",
-    "syn": "die Zeit",
+    "syn": "-",
     "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6112,7 +6496,7 @@
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
-    "de": "wie lange?",
+    "de": "Wie lange?",
     "ar": "كم المدة؟ / كم من الوقت؟",
     "pl": "Question (أداة استفهام)",
     "syn": "-",
@@ -6139,7 +6523,7 @@
     "de": "die Uhr",
     "ar": "الساعة (آلة الوقت) / تمام الساعة",
     "pl": "die Uhren",
-    "syn": "die Uhrzeit",
+    "syn": "-",
     "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6147,7 +6531,7 @@
     "de": "die Stunde",
     "ar": "ساعة زمنية (60 دقيقة) / حصة دراسية",
     "pl": "die Stunden",
-    "syn": "der Kurs / der Unterricht",
+    "syn": "-",
     "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6219,7 +6603,7 @@
     "de": "jährlich",
     "ar": "كل سنة / سنوياً",
     "pl": "Adverbe (ظرف)",
-    "syn": "im Jahr / jedes Jahr",
+    "syn": "jedes Jahr",
     "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6243,7 +6627,7 @@
     "de": "das Wochenende",
     "ar": "عطلة نهاية الأسبوع",
     "pl": "die Wochenenden",
-    "syn": "die Freizeit",
+    "syn": "-",
     "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6260,7 +6644,7 @@
     "ar": "غداً / في الغد",
     "pl": "Adverbe (ظرف زمان)",
     "syn": "-",
-    "ant": "heute",
+    "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
@@ -6276,7 +6660,7 @@
     "ar": "اليوم",
     "pl": "Adverbe (ظرف زمان)",
     "syn": "-",
-    "ant": "damals / früher / morgen",
+    "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
@@ -6284,14 +6668,14 @@
     "ar": "لاحقاً / فيما بعد",
     "pl": "Adverbe (ظرف زمان)",
     "syn": "-",
-    "ant": "früher / gerade / im Moment / jetzt / momentan / nun / sofort / zurzeit",
+    "ant": "früher",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
     "de": "jetzt",
     "ar": "الآن",
     "pl": "Adverbe (ظرف زمان)",
-    "syn": "die Gegenwart / gerade / im Moment / momentan / nun / sofort / zurzeit",
+    "syn": "gerade / im Moment / momentan / nun / zurzeit",
     "ant": "damals / früher / später / vergangen",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6315,7 +6699,7 @@
     "de": "im Moment",
     "ar": "في هذه اللحظة / حالياً",
     "pl": "Adverbe (ظرف زمان)",
-    "syn": "die Gegenwart / gerade / jetzt / momentan / nun / zurzeit",
+    "syn": "gerade / jetzt / momentan / nun / zurzeit",
     "ant": "damals / früher / später",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6339,7 +6723,7 @@
     "de": "sofort",
     "ar": "فوراً / حالاً",
     "pl": "Adverbe (ظرف)",
-    "syn": "gleich / jetzt",
+    "syn": "gleich",
     "ant": "später",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6356,7 +6740,7 @@
     "ar": "بالفعل / مسبقاً",
     "pl": "Adverbe (ظرف زمان)",
     "syn": "-",
-    "ant": "noch",
+    "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
@@ -6364,7 +6748,7 @@
     "ar": "لا زال / ما زال (noch nicht = ليس بعد)",
     "pl": "Adverbe (ظرف)",
     "syn": "-",
-    "ant": "schon",
+    "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
@@ -6387,23 +6771,23 @@
     "de": "früher",
     "ar": "سابقاً / في الماضي",
     "pl": "Adverbe (ظرف زمان)",
-    "syn": "damals / die Vergangenheit",
-    "ant": "heute / im Moment / jetzt / momentan / nun / später / zurzeit",
+    "syn": "damals",
+    "ant": "später",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
     "de": "damals",
     "ar": "آنذاك / في ذلك الوقت",
     "pl": "Adverbe (ظرف زمان)",
-    "syn": "die Vergangenheit / früher",
-    "ant": "heute / im Moment / jetzt / momentan / nun / zurzeit",
+    "syn": "früher",
+    "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
     "de": "immer",
     "ar": "دائماً / باستمرار",
     "pl": "Adverbe (ظرف)",
-    "syn": "meistens / oft / stets",
+    "syn": "stets",
     "ant": "ab und zu / hin und wieder / manchmal / nie / selten",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6411,15 +6795,15 @@
     "de": "oft",
     "ar": "غالباً / كثيراً ما",
     "pl": "Adverbe (ظرف)",
-    "syn": "immer / meistens / stets",
+    "syn": "-",
     "ant": "nie / selten",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
     "de": "regelmäßig",
     "ar": "بتكرار / بانتظام",
-    "pl": "Adjectif (صفة)",
-    "syn": "kontinuierlich",
+    "pl": "Adjectif / Adverbe",
+    "syn": "-",
     "ant": "selten",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6448,8 +6832,8 @@
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
-    "de": "einen Tag um den anderen",
-    "ar": "يوماً بعد يوم / يوماً تلو الآخر",
+    "de": "jeden zweiten Tag",
+    "ar": "كل يومين / يوماً بعد يوم",
     "pl": "Expression (تعبير)",
     "syn": "-",
     "ant": "-",
@@ -6459,7 +6843,7 @@
     "de": "selten",
     "ar": "نادراً",
     "pl": "Adverbe (ظرف)",
-    "syn": "kaum",
+    "syn": "-",
     "ant": "immer / meistens / oft / regelmäßig",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6523,7 +6907,7 @@
     "de": "aufhören",
     "ar": "يتوقف عن / يقلع عن",
     "pl": "Verbe (فعل)",
-    "syn": "Der Kurs hat um zehn aufgehört / aufgehört / enden",
+    "syn": "enden / stoppen",
     "ant": "anfangen / beginnen",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -6744,14 +7128,6 @@
     "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
   },
   {
-    "de": "sehen",
-    "ar": "يرى / يشاهد",
-    "pl": "Verbe (فعل)",
-    "syn": "fernsehen",
-    "ant": "-",
-    "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
-  },
-  {
     "de": "schwach",
     "ar": "ضعيف",
     "pl": "Adjectif (صفة)",
@@ -6875,7 +7251,7 @@
     "de": "toll",
     "ar": "رائع / ممتاز",
     "pl": "Adjectif (صفة)",
-    "syn": "Prima Idee! / perfekt / sehr gut / super",
+    "syn": "perfekt / super / sehr gut",
     "ant": "-",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
@@ -6883,7 +7259,7 @@
     "de": "super",
     "ar": "رائع جداً / ممتاز",
     "pl": "Adjectif (صفة)",
-    "syn": "Prima Idee! / perfekt / sehr gut / toll",
+    "syn": "perfekt / toll / sehr gut",
     "ant": "-",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
@@ -6891,7 +7267,7 @@
     "de": "perfekt",
     "ar": "ممتاز / مثالي / متقن",
     "pl": "Adjectif (صفة)",
-    "syn": "Prima Idee! / sehr gut / super / toll",
+    "syn": "toll / super / sehr gut",
     "ant": "-",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
@@ -6899,7 +7275,7 @@
     "de": "sehr gut",
     "ar": "جيد جداً",
     "pl": "Expression (تعبير)",
-    "syn": "Prima Idee! / perfekt / super / toll",
+    "syn": "toll / super / perfekt",
     "ant": "-",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
@@ -7065,9 +7441,9 @@
   },
   {
     "de": "der Liebesroman",
-    "ar": "رواية الحب",
+    "ar": "رواية عاطفية",
     "pl": "die Liebesromane",
-    "syn": "der Roman",
+    "syn": "-",
     "ant": "-",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
@@ -7291,7 +7667,7 @@
     "de": "wissen",
     "ar": "يعرف (معلومة)",
     "pl": "Verbe (فعل)",
-    "syn": "kennen",
+    "syn": "-",
     "ant": "missverstehen",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -7299,12 +7675,12 @@
     "de": "kennen",
     "ar": "يعرف (شخص أو مكان)",
     "pl": "Verbe (فعل)",
-    "syn": "wissen",
+    "syn": "-",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "ich weiß",
+    "de": "Ich weiß",
     "ar": "أنا أعرف",
     "pl": "Expression (تعبير)",
     "syn": "-",
@@ -7312,7 +7688,7 @@
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "ich glaube",
+    "de": "Ich glaube",
     "ar": "أعتقد / أظن",
     "pl": "Expression (تعبير)",
     "syn": "Ich denke / meinen",
@@ -7323,7 +7699,7 @@
     "de": "suchen",
     "ar": "يبحث عن / يفتش",
     "pl": "Verbe (فعل)",
-    "syn": "fahnden",
+    "syn": "-",
     "ant": "finden",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -7332,14 +7708,14 @@
     "ar": "يجد / يعثر على / يرى (يعتقد)",
     "pl": "Verbe (فعل)",
     "syn": "entdecken",
-    "ant": "suchen / verlieren",
+    "ant": "verlieren",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
     "de": "besuchen",
     "ar": "يزور / يحضر (درساً أو دورة)",
     "pl": "Verbe (فعل)",
-    "syn": "besichtigen",
+    "syn": "-",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -7396,7 +7772,7 @@
     "ar": "هو",
     "pl": "Pronom (ضمير)",
     "syn": "-",
-    "ant": "Sie / sie",
+    "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
@@ -7404,7 +7780,7 @@
     "ar": "حضرتك (Sie) / هي أو هم (sie)",
     "pl": "Pronom (ضمير)",
     "syn": "-",
-    "ant": "er",
+    "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
@@ -7428,7 +7804,7 @@
     "ar": "إلى أين",
     "pl": "Question / Adverbe (أداة استفهام / ظرف مكان)",
     "syn": "-",
-    "ant": "woher",
+    "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
@@ -7436,7 +7812,7 @@
     "ar": "من أين",
     "pl": "Question / Adverbe (أداة استفهام / ظرف مكان)",
     "syn": "-",
-    "ant": "wohin",
+    "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
@@ -7444,7 +7820,7 @@
     "ar": "لماذا",
     "pl": "Question (أداة استفهام)",
     "syn": "-",
-    "ant": "deshalb",
+    "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
@@ -7452,7 +7828,7 @@
     "ar": "لهذا السبب / لذلك",
     "pl": "Adverbe (ظرف)",
     "syn": "also",
-    "ant": "warum",
+    "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
@@ -7475,7 +7851,7 @@
     "de": "aber",
     "ar": "لكن / غير أن",
     "pl": "Conjonction (أداة ربط)",
-    "syn": "doch",
+    "syn": "-",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -7532,7 +7908,7 @@
     "ar": "من",
     "pl": "Préposition (حرف جر)",
     "syn": "-",
-    "ant": "bis / nach",
+    "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
@@ -7554,7 +7930,7 @@
   {
     "de": "willkommen",
     "ar": "مرحباً / أهلاً وسهلاً",
-    "pl": "Adjectif (صفة)",
+    "pl": "Adjectif / Expression",
     "syn": "herzlich willkommen",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
@@ -7587,7 +7963,7 @@
     "de": "die Entschuldigung",
     "ar": "عفواً / عذراً / الاعتذار",
     "pl": "die Entschuldigungen",
-    "syn": "Entschuldigen / Verzeihen / die Verzeihung",
+    "syn": "die Verzeihung",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -7603,7 +7979,7 @@
     "de": "die Verzeihung",
     "ar": "عفواً / المعذرة",
     "pl": "Sans pluriel (لا جمع له)",
-    "syn": "Entschuldigen / Verzeihen / die Entschuldigung",
+    "syn": "die Entschuldigung",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -7648,7 +8024,7 @@
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "es geht",
+    "de": "Es geht",
     "ar": "الحال ماشي / ليس سيئاً جداً",
     "pl": "Expression (تعبير)",
     "syn": "-",
@@ -7656,18 +8032,18 @@
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "es gibt",
+    "de": "Es gibt",
     "ar": "يوجد / هناك",
     "pl": "Expression (تعبير)",
-    "syn": "wir haben",
+    "syn": "-",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "wir haben",
+    "de": "Wir haben",
     "ar": "لدينا / عندنا",
     "pl": "Expression (تعبير)",
-    "syn": "es gibt",
+    "syn": "-",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -7744,7 +8120,7 @@
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
-    "de": "meine Uhr steht",
+    "de": "Meine Uhr steht",
     "ar": "ساعتي متوقفة",
     "pl": "Expression (تعبير)",
     "syn": "-",
@@ -7752,31 +8128,31 @@
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
-    "de": "meine Uhr geht vor",
+    "de": "Meine Uhr geht vor",
     "ar": "ساعتي متقدمة",
     "pl": "Expression (تعبير)",
     "syn": "-",
-    "ant": "meine Uhr geht nach",
+    "ant": "Meine Uhr geht nach",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
-    "de": "meine Uhr geht nach",
+    "de": "Meine Uhr geht nach",
     "ar": "ساعتي متأخرة",
     "pl": "Expression (تعبير)",
     "syn": "-",
-    "ant": "meine Uhr geht vor",
+    "ant": "Meine Uhr geht vor",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
     "de": "fixieren",
     "ar": "يثبت / يحدد (موعداً)",
     "pl": "Verbe (فعل)",
-    "syn": "-",
+    "syn": "festlegen / vereinbaren",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "es geht nicht",
+    "de": "Es geht nicht",
     "ar": "لا يصح / لا يمكن / لا ينفع",
     "pl": "Expression (تعبير)",
     "syn": "es ist unmöglich",
@@ -7784,7 +8160,7 @@
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "es ist unmöglich",
+    "de": "Es ist unmöglich",
     "ar": "إنه مستحيل / مستحيل",
     "pl": "Expression (تعبير)",
     "syn": "es geht nicht",
@@ -7795,7 +8171,7 @@
     "de": "meinen",
     "ar": "يعني / يقصد / يعتقد",
     "pl": "Verbe (فعل)",
-    "syn": "Ich denke / bedeuten / ich glaube",
+    "syn": "denken / glauben",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -7827,7 +8203,7 @@
     "de": "die Schachtel",
     "ar": "العلبة",
     "pl": "die Schachteln",
-    "syn": "das Paket",
+    "syn": "-",
     "ant": "-",
     "cat": "🍽️ Essen, Trinken & Restaurant (الأكل والشرب والمطعم)"
   },
@@ -7859,12 +8235,12 @@
     "de": "Ich arbeite",
     "ar": "أنا أعمل",
     "pl": "Expression (تعبير)",
-    "syn": "die Arbeit",
+    "syn": "-",
     "ant": "-",
     "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
   },
   {
-    "de": "ein Großvater und sein Enkel sitzen im Park",
+    "de": "Ein Großvater und sein Enkel sitzen im Park.",
     "ar": "جد وحفيده يجلسان في الحديقة",
     "pl": "Expression (تعبير)",
     "syn": "-",
@@ -7883,7 +8259,7 @@
     "de": "sich fühlen",
     "ar": "يشعر / يحسّ",
     "pl": "Verbe (فعل)",
-    "syn": "das Gefühl",
+    "syn": "-",
     "ant": "-",
     "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
   },
@@ -7891,7 +8267,7 @@
     "de": "das Gefühl",
     "ar": "الشعور / الإحساس",
     "pl": "die Gefühle",
-    "syn": "sich fühlen",
+    "syn": "-",
     "ant": "-",
     "cat": "💡 Eigenschaften, Gefühle & Gegenteile (الصفات والمشاعر والأضداد)"
   },
@@ -7931,7 +8307,7 @@
     "de": "der Weg",
     "ar": "الطريق / المسار / السبيل",
     "pl": "die Wege",
-    "syn": "die Straße",
+    "syn": "-",
     "ant": "-",
     "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
   },
@@ -7939,7 +8315,7 @@
     "de": "die Straße",
     "ar": "الشارع / الطريق",
     "pl": "die Straßen",
-    "syn": "der Weg",
+    "syn": "-",
     "ant": "-",
     "cat": "🏙️ Stadt, Orte & Länder (المدينة والأماكن والبلدان)"
   },
@@ -7955,8 +8331,8 @@
     "de": "aufräumen",
     "ar": "يرتب / ينظم / ينظف",
     "pl": "Verbe (فعل)",
-    "syn": "Sie räumt das Kinderzimmer auf.",
-    "ant": "der Müll",
+    "syn": "ordnen / in Ordnung bringen",
+    "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
   {
@@ -7972,14 +8348,14 @@
     "ar": "يؤلم / يوجع",
     "pl": "Verbe (فعل)",
     "syn": "schmerzen",
-    "ant": "gesund",
+    "ant": "-",
     "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
   },
   {
     "de": "gehen",
     "ar": "يذهب / يمشي / يسير",
     "pl": "Verbe (فعل)",
-    "syn": "fahren / laufen",
+    "syn": "laufen",
     "ant": "bleiben",
     "cat": "✈️ Reisen, Verkehr & Transport (السفر والمواصلات والتنقل)"
   },
@@ -8004,7 +8380,7 @@
     "ar": "يؤلم / يوجع",
     "pl": "Verbe (فعل)",
     "syn": "wehtun",
-    "ant": "gesund",
+    "ant": "-",
     "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
   },
   {
@@ -8019,32 +8395,24 @@
     "de": "schreien",
     "ar": "يصرخ / يصيح",
     "pl": "Verbe (فعل)",
-    "syn": "brüllen / rufen",
-    "ant": "leise / ruhig",
+    "syn": "brüllen",
+    "ant": "flüstern / schweigen",
     "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
-  },
-  {
-    "de": "brechen",
-    "ar": "يكسر / ينكسر / يتقيأ",
-    "pl": "Verbe (فعل)",
-    "syn": "zerbrechen / kaputtmachen",
-    "ant": "reparieren",
-    "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
     "de": "der Enkel",
     "ar": "الحفيد",
     "pl": "die Enkel",
-    "syn": "das Kind",
-    "ant": "der Großvater / die Großeltern",
+    "syn": "-",
+    "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
     "de": "die Enkelin",
     "ar": "الحفيدة",
     "pl": "die Enkelinnen",
-    "syn": "das Kind",
-    "ant": "der Großvater / die Großeltern",
+    "syn": "-",
+    "ant": "-",
     "cat": "👨‍👩‍👧‍👦 Familie, Menschen & Soziales (العائلة والأشخاص والحالة الاجتماعية)"
   },
   {
@@ -8060,14 +8428,14 @@
     "ar": "القمر",
     "pl": "die Monde",
     "syn": "-",
-    "ant": "die Sonne",
+    "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
     "de": "Sie räumt das Kinderzimmer auf.",
     "ar": "هي ترتب غرفة الأطفال",
     "pl": "Expression (تعبير)",
-    "syn": "aufräumen",
+    "syn": "-",
     "ant": "-",
     "cat": "🏠 Haus, Zimmer & Möbel (المنزل والغرف والأثاث)"
   },
@@ -8075,8 +8443,8 @@
     "de": "ausgeben",
     "ar": "ينفق (المال) / يصرف",
     "pl": "Verbe (فعل)",
-    "syn": "bezahlen / zahlen",
-    "ant": "Geld abheben",
+    "syn": "-",
+    "ant": "-",
     "cat": "💰 Geld, Einkaufen & Zahlen (المال والتسوق والأرقام)"
   },
   {
@@ -8091,7 +8459,7 @@
     "de": "baden",
     "ar": "يستحم (في حوض الاستحمام) / يسبح",
     "pl": "Verbe (فعل)",
-    "syn": "duschen",
+    "syn": "-",
     "ant": "-",
     "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
   },
@@ -8099,7 +8467,7 @@
     "de": "bedeuten",
     "ar": "يعني / يقصد / يدل على",
     "pl": "Verbe (فعل)",
-    "syn": "meinen",
+    "syn": "-",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -8107,7 +8475,7 @@
     "de": "duschen",
     "ar": "يستحم (بالدش)",
     "pl": "Verbe (فعل)",
-    "syn": "baden",
+    "syn": "-",
     "ant": "-",
     "cat": "🏥 Gesundheit, Körper & Schlaf (الصحة والجسم والنوم)"
   },
@@ -8147,7 +8515,7 @@
     "de": "die Vergangenheit",
     "ar": "الماضي",
     "pl": "Sans pluriel (لا جمع له)",
-    "syn": "damals / früher / vergangen",
+    "syn": "-",
     "ant": "die Gegenwart",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -8155,8 +8523,8 @@
     "de": "vergangen",
     "ar": "ماضٍ / فائت / منقضٍ",
     "pl": "Adjectif (صفة)",
-    "syn": "die Vergangenheit",
-    "ant": "jetzt",
+    "syn": "-",
+    "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
   {
@@ -8188,7 +8556,7 @@
     "ar": "يسيء استخدام / يستغل",
     "pl": "Verbe (فعل)",
     "syn": "-",
-    "ant": "benutzen / gebrauchen",
+    "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
@@ -8204,7 +8572,7 @@
     "ar": "يسيء الفهم",
     "pl": "Verbe (فعل)",
     "syn": "-",
-    "ant": "wissen",
+    "ant": "-",
     "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
   },
   {
@@ -8227,7 +8595,7 @@
     "de": "aufgehört",
     "ar": "توقف (الماضي من aufhören)",
     "pl": "Partizip II (تصريف ثالث)",
-    "syn": "aufhören",
+    "syn": "-",
     "ant": "-",
     "cat": "⏰ Zeit, Wetter & Natur (الوقت والطقس والطبيعة)"
   },
@@ -8235,15 +8603,15 @@
     "de": "Er hat zugehört",
     "ar": "لقد استمع / أصغى",
     "pl": "Expression (تعبير)",
-    "syn": "zuhören",
+    "syn": "-",
     "ant": "-",
     "cat": "📞 Kommunikation, Post & Medien (التواصل والبريد والإعلام)"
   },
   {
-    "de": "Der Kurs hat um zehn aufgehört",
+    "de": "Der Kurs hat um zehn Uhr aufgehört.",
     "ar": "انتهى الدرس على الساعة العاشرة",
     "pl": "Expression (تعبير)",
-    "syn": "aufhören",
+    "syn": "-",
     "ant": "-",
     "cat": "💼 Arbeit, Beruf & Studium (العمل والمهن والدراسة)"
   },
@@ -8283,7 +8651,7 @@
     "de": "saugen",
     "ar": "يمتصّ / ينظّف بالمكنسة الكهربائية",
     "pl": "Verbe (فعل)",
-    "syn": "staubsaugen",
+    "syn": "-",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -8323,7 +8691,7 @@
     "de": "kennenlernen",
     "ar": "يتعرّف على",
     "pl": "Verbe (فعل)",
-    "syn": "bekannt werden mit",
+    "syn": "mit jemandem Bekanntschaft schließen",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -8464,7 +8832,7 @@
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
   {
-    "de": "Gesundheit bedeutet das Leben.",
+    "de": "Gesundheit bedeutet Leben.",
     "ar": "الصحة تعني الحياة.",
     "pl": "Expression (تعبير)",
     "syn": "-",
@@ -8515,7 +8883,7 @@
     "de": "geben",
     "ar": "يعطي / يمنح",
     "pl": "Verbe (فعل)",
-    "syn": "überreichen / schenken",
+    "syn": "-",
     "ant": "nehmen",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
@@ -8547,7 +8915,7 @@
     "de": "herkommen",
     "ar": "يأتي من / ينحدر من",
     "pl": "Trennbares Verb (فعل قابل للانفصال)",
-    "syn": "kommen",
+    "syn": "stammen aus",
     "ant": "-",
     "cat": "🔧 Verben, Grammatik & Ausdrücke (الأفعال القاعدية والتعابير اليومية)"
   },
