@@ -1,5 +1,445 @@
 [
   {
+    "de": "sich melden",
+    "ar": "يتواصل / يبلّغ / يردّ",
+    "pl": "se manifester, donner signe de vie",
+    "level": "A2",
+    "forms": { "infinitiv": "sich melden", "preteritum": "meldete sich", "partizipII": "hat sich gemeldet" },
+    "syn": "sich ankündigen",
+    "ant": "sich nicht melden",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "sich anmelden",
+    "ar": "يسجّل / يبلّغ عن وصوله",
+    "pl": "s'inscrire, s'enregistrer",
+    "level": "A1",
+    "forms": { "infinitiv": "sich anmelden", "preteritum": "meldete sich an", "partizipII": "hat sich angemeldet" },
+    "syn": "sich registrieren",
+    "ant": "sich abmelden",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "sich einschreiben",
+    "ar": "يسجّل رسمياً (في جامعة أو سجل)",
+    "pl": "s'inscrire (université / registre)",
+    "level": "A2",
+    "forms": { "infinitiv": "sich einschreiben", "preteritum": "schrieb sich ein", "partizipII": "hat sich eingeschrieben" },
+    "syn": "sich immatrikulieren",
+    "ant": "sich exmatrikulieren",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "die Anmeldung",
+    "ar": "التسجيل / الإشعار بالوصول",
+    "pl": "l'inscription, l'enregistrement",
+    "level": "A1",
+    "forms": { "infinitiv": "die Anmeldung", "preteritum": "-", "partizipII": "-" },
+    "syn": "die Registrierung",
+    "ant": "die Abmeldung",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "die Einschreibung",
+    "ar": "القيد / التسجيل الرسمي",
+    "pl": "l'immatriculation, l'inscription officielle",
+    "level": "A2",
+    "forms": { "infinitiv": "die Einschreibung", "preteritum": "-", "partizipII": "-" },
+    "syn": "die Immatrikulation",
+    "ant": "die Exmatrikulation",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "melde dich",
+    "ar": "تواصل معي / أعطِ أخبارك",
+    "pl": "fais signe, donne de tes nouvelles",
+    "level": "A1",
+    "forms": { "infinitiv": "sich melden", "preteritum": "meldete sich", "partizipII": "hat sich gemeldet" },
+    "syn": "schreib mir",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "das war einmalig",
+    "ar": "كان ذلك فريداً من نوعه / استثنائياً",
+    "pl": "c'était unique / exceptionnel",
+    "level": "A2",
+    "forms": { "infinitiv": "einmalig sein", "preteritum": "war einmalig", "partizipII": "ist einmalig gewesen" },
+    "syn": "einzigartig",
+    "ant": "alltäglich",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "das war etwas Besonderes",
+    "ar": "كان ذلك شيئاً مميزاً",
+    "pl": "c'était quelque chose de spécial",
+    "level": "A2",
+    "forms": { "infinitiv": "etwas Besonderes sein", "preteritum": "war etwas Besonderes", "partizipII": "-" },
+    "syn": "außergewöhnlich",
+    "ant": "gewöhnlich",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "normalerweise",
+    "ar": "عادةً / في العادة",
+    "pl": "normalement, d'habitude",
+    "level": "A1",
+    "forms": { "infinitiv": "normalerweise", "preteritum": "-", "partizipII": "-" },
+    "syn": "gewöhnlich",
+    "ant": "ausnahmsweise",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "gewöhnlich",
+    "ar": "عادي / مألوف",
+    "pl": "habituel, ordinaire",
+    "level": "A2",
+    "forms": { "infinitiv": "gewöhnlich", "preteritum": "-", "partizipII": "-" },
+    "syn": "normal",
+    "ant": "ungewöhnlich",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "das Geschäft",
+    "ar": "المحل / التجارة / الصفقة",
+    "pl": "le commerce, la boutique, l'affaire",
+    "level": "A1",
+    "forms": { "infinitiv": "das Geschäft", "preteritum": "-", "partizipII": "-" },
+    "syn": "der Laden",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Laden",
+    "ar": "المتجر / الدكان",
+    "pl": "le magasin, la boutique",
+    "level": "A1",
+    "forms": { "infinitiv": "der Laden", "preteritum": "-", "partizipII": "-" },
+    "syn": "das Geschäft",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "niemand",
+    "ar": "لا أحد",
+    "pl": "personne",
+    "level": "A1",
+    "forms": { "infinitiv": "niemand", "preteritum": "-", "partizipII": "-" },
+    "syn": "keiner",
+    "ant": "jeder",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "entdecken",
+    "ar": "يكتشف",
+    "pl": "découvrir",
+    "level": "A2",
+    "forms": { "infinitiv": "entdecken", "preteritum": "entdeckte", "partizipII": "hat entdeckt" },
+    "syn": "finden",
+    "ant": "verstecken",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "erfinden",
+    "ar": "يخترع",
+    "pl": "inventer",
+    "level": "A2",
+    "forms": { "infinitiv": "erfinden", "preteritum": "erfand", "partizipII": "hat erfunden" },
+    "syn": "entwickeln",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "obligatorisch",
+    "ar": "إجباري / إلزامي",
+    "pl": "obligatoire",
+    "level": "A2",
+    "forms": { "infinitiv": "obligatorisch", "preteritum": "-", "partizipII": "-" },
+    "syn": "verpflichtend",
+    "ant": "freiwillig",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "gelten als",
+    "ar": "يُعتبر / يُعدّ",
+    "pl": "passer pour, être considéré comme",
+    "level": "A2",
+    "forms": { "infinitiv": "gelten als", "preteritum": "galt als", "partizipII": "hat als ... gegolten" },
+    "syn": "sein",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Genussmensch",
+    "ar": "محب المتعة / شخص يستمتع بالحياة",
+    "pl": "l'épicurien, amateur de plaisirs",
+    "level": "A2",
+    "forms": { "infinitiv": "der Genussmensch", "preteritum": "-", "partizipII": "-" },
+    "syn": "Lebenskünstler",
+    "ant": "Askese-Mensch",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "mühelos",
+    "ar": "بلا جهد / بسهولة",
+    "pl": "sans effort, aisément",
+    "level": "A2",
+    "forms": { "infinitiv": "mühelos", "preteritum": "-", "partizipII": "-" },
+    "syn": "leicht",
+    "ant": "mühsam",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "die Mühe",
+    "ar": "العناء / الجهد",
+    "pl": "la peine, l'effort",
+    "level": "A2",
+    "forms": { "infinitiv": "die Mühe", "preteritum": "-", "partizipII": "-" },
+    "syn": "die Anstrengung",
+    "ant": "die Leichtigkeit",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "müde",
+    "ar": "متعب / مرهَق",
+    "pl": "fatigué",
+    "level": "A1",
+    "forms": { "infinitiv": "müde", "preteritum": "-", "partizipII": "-" },
+    "syn": "erschöpft",
+    "ant": "wach",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Händler",
+    "ar": "التاجر",
+    "pl": "le commerçant, le négociant",
+    "level": "A2",
+    "forms": { "infinitiv": "der Händler", "preteritum": "-", "partizipII": "-" },
+    "syn": "der Kaufmann",
+    "ant": "der Kunde",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Verkäufer",
+    "ar": "البائع",
+    "pl": "le vendeur",
+    "level": "A1",
+    "forms": { "infinitiv": "der Verkäufer", "preteritum": "-", "partizipII": "-" },
+    "syn": "der Händler",
+    "ant": "der Käufer",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "das Fass",
+    "ar": "البرميل",
+    "pl": "le tonneau, le fût",
+    "level": "A2",
+    "forms": { "infinitiv": "das Fass", "preteritum": "-", "partizipII": "-" },
+    "syn": "die Tonne",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Kaiser",
+    "ar": "الإمبراطور",
+    "pl": "l'empereur",
+    "level": "A2",
+    "forms": { "infinitiv": "der Kaiser", "preteritum": "-", "partizipII": "-" },
+    "syn": "der Herrscher",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der König",
+    "ar": "الملك",
+    "pl": "le roi",
+    "level": "A1",
+    "forms": { "infinitiv": "der König", "preteritum": "-", "partizipII": "-" },
+    "syn": "der Monarch",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "die Herkunft",
+    "ar": "الأصل / المنشأ",
+    "pl": "l'origine, la provenance",
+    "level": "A2",
+    "forms": { "infinitiv": "die Herkunft", "preteritum": "-", "partizipII": "-" },
+    "syn": "der Ursprung",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "die Ankunft",
+    "ar": "الوصول",
+    "pl": "l'arrivée",
+    "level": "A1",
+    "forms": { "infinitiv": "die Ankunft", "preteritum": "-", "partizipII": "-" },
+    "syn": "das Eintreffen",
+    "ant": "die Abfahrt",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "die Zukunft",
+    "ar": "المستقبل",
+    "pl": "l'avenir, le futur",
+    "level": "A1",
+    "forms": { "infinitiv": "die Zukunft", "preteritum": "-", "partizipII": "-" },
+    "syn": "die kommenden Jahre",
+    "ant": "die Vergangenheit",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "vermutlich",
+    "ar": "على الأرجح / يُفترض",
+    "pl": "probablement, vraisemblablement",
+    "level": "A2",
+    "forms": { "infinitiv": "vermutlich", "preteritum": "-", "partizipII": "-" },
+    "syn": "wahrscheinlich",
+    "ant": "sicher",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "vielleicht",
+    "ar": "ربما",
+    "pl": "peut-être",
+    "level": "A1",
+    "forms": { "infinitiv": "vielleicht", "preteritum": "-", "partizipII": "-" },
+    "syn": "möglicherweise",
+    "ant": "bestimmt",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "aus diesem Grund",
+    "ar": "لهذا السبب",
+    "pl": "pour cette raison",
+    "level": "A2",
+    "forms": { "infinitiv": "aus diesem Grund", "preteritum": "-", "partizipII": "-" },
+    "syn": "deshalb",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "deshalb",
+    "ar": "لذلك / لهذا السبب",
+    "pl": "c'est pourquoi, pour cela",
+    "level": "A1",
+    "forms": { "infinitiv": "deshalb", "preteritum": "-", "partizipII": "-" },
+    "syn": "deswegen",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "dazugeben",
+    "ar": "يضيف (مكوّناً مثلاً)",
+    "pl": "ajouter (un ingrédient, etc.)",
+    "level": "A2",
+    "forms": { "infinitiv": "dazugeben", "preteritum": "gab dazu", "partizipII": "hat dazugegeben" },
+    "syn": "hinzufügen",
+    "ant": "wegnehmen",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "füllen",
+    "ar": "يملأ",
+    "pl": "remplir",
+    "level": "A2",
+    "forms": { "infinitiv": "füllen", "preteritum": "füllte", "partizipII": "hat gefüllt" },
+    "syn": "auffüllen",
+    "ant": "leeren",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Dichter",
+    "ar": "الشاعر",
+    "pl": "le poète",
+    "level": "A2",
+    "forms": { "infinitiv": "der Dichter", "preteritum": "-", "partizipII": "-" },
+    "syn": "der Poet",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "das Gedicht",
+    "ar": "القصيدة",
+    "pl": "le poème",
+    "level": "A2",
+    "forms": { "infinitiv": "das Gedicht", "preteritum": "-", "partizipII": "-" },
+    "syn": "das Versstück",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "tatsächlich",
+    "ar": "في الواقع / فعلاً",
+    "pl": "en réalité, effectivement",
+    "level": "A2",
+    "forms": { "infinitiv": "tatsächlich", "preteritum": "-", "partizipII": "-" },
+    "syn": "wirklich",
+    "ant": "angeblich",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "wirklich",
+    "ar": "حقيقي / حقاً",
+    "pl": "vraiment, réel",
+    "level": "A1",
+    "forms": { "infinitiv": "wirklich", "preteritum": "-", "partizipII": "-" },
+    "syn": "tatsächlich",
+    "ant": "unwirklich",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Tod",
+    "ar": "الموت",
+    "pl": "la mort",
+    "level": "A2",
+    "forms": { "infinitiv": "der Tod", "preteritum": "-", "partizipII": "-" },
+    "syn": "das Sterben",
+    "ant": "das Leben",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "töten",
+    "ar": "يقتل",
+    "pl": "tuer",
+    "level": "A2",
+    "forms": { "infinitiv": "töten", "preteritum": "tötete", "partizipII": "hat getötet" },
+    "syn": "umbringen",
+    "ant": "retten",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Tipp",
+    "ar": "نصيحة / فكرة مفيدة",
+    "pl": "le conseil, l'astuce",
+    "level": "A1",
+    "forms": { "infinitiv": "der Tipp", "preteritum": "-", "partizipII": "-" },
+    "syn": "der Hinweis",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Rat",
+    "ar": "المشورة / النصيحة",
+    "pl": "le conseil, l'avis",
+    "level": "A2",
+    "forms": { "infinitiv": "der Rat", "preteritum": "-", "partizipII": "-" },
+    "syn": "der Ratschlag",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
+    "de": "der Typ",
+    "ar": "شخص / نوع / طراز",
+    "pl": "le type, le gars / le modèle",
+    "level": "A2",
+    "forms": { "infinitiv": "der Typ", "preteritum": "-", "partizipII": "-" },
+    "syn": "die Sorte",
+    "ant": "",
+    "cat": "Vocabulaire manuscrit (A1/A2)"
+  },
+  {
     "de": "Das Kind schreitet langsam",
     "ar": "الطفل يمشي بخطى بطيئة",
     "pl": "Expression (تعبير)",
