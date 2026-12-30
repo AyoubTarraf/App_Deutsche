@@ -242,7 +242,7 @@
            ================================================================== */
         .main-nav {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(4, 1fr);
             gap: 6px;
             background: #f1f5f9;
             padding: 5px;
@@ -251,7 +251,7 @@
             border: 1px solid #e2e8f0;
         }
         .main-nav.has-admin {
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(5, 1fr);
         }
         .nav-tab {
             border: none;
@@ -277,6 +277,7 @@
         }
         .nav-tab.active.listen-tab { color: #6d28d9; }
         .nav-tab.active.test-tab { color: #0369a1; }
+        .nav-tab.active.reading-tab { color: #047857; }
 
         /* ==================================================================
            PANNEAU DE CONTRÔLE & SÉLECTEUR MINI DE CATÉGORIES (NON PLEIN ÉCRAN)
@@ -1004,7 +1005,7 @@
                 box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.08);
             }
             .main-nav.has-admin {
-                grid-template-columns: repeat(4, 1fr);
+                grid-template-columns: repeat(5, 1fr);
             }
             .nav-tab {
                 flex-direction: column;
@@ -1020,6 +1021,7 @@
             }
             .nav-tab.active.listen-tab { background: #f3e8ff; }
             .nav-tab.active.test-tab { background: #e0f2fe; }
+            .nav-tab.active.reading-tab { background: #d1fae5; }
 
             .admin-inputs-grid {
                 grid-template-columns: 1fr;
@@ -1041,6 +1043,169 @@
                 border-radius: 13px;
             }
         }
+    
+        /* ==================================================================
+           VUE 4 : PHRASES AUTOMATIQUES POUR CHAQUE MOT & MÉMORISATION
+           ================================================================== */
+        .reading-intro {
+            background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 65%, #f0fdf4 100%);
+            border: 1px solid #dbeafe;
+            border-radius: 18px;
+            padding: 17px;
+            margin-bottom: 12px;
+        }
+        .reading-kicker {
+            color: #1d4ed8;
+            font-size: .7rem;
+            font-weight: 900;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+        }
+        .reading-intro h2 { margin: 5px 0 6px; font-size: 1.28rem; color: #0f172a; }
+        .reading-intro p { margin: 0; color: #475569; font-size: .84rem; line-height: 1.5; }
+        .reading-stats {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 7px;
+            margin-top: 13px;
+        }
+        .reading-stat {
+            background: rgba(255,255,255,.85);
+            border: 1px solid #dbeafe;
+            border-radius: 12px;
+            padding: 9px 7px;
+            text-align: center;
+            min-width: 0;
+        }
+        .reading-stat strong { display: block; color: #1e3a8a; font-size: 1.08rem; font-weight: 900; }
+        .reading-stat span { display: block; color: #64748b; font-size: .67rem; font-weight: 700; margin-top: 2px; }
+        .reading-filters {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 7px;
+            margin: 10px 0 12px;
+        }
+        .reading-filters .search-input { grid-column: 1 / -1; }
+        .reading-day-line {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin: 8px 2px;
+            color: #64748b;
+            font-size: .75rem;
+            font-weight: 800;
+        }
+        .reading-card {
+            background: #fff;
+            border: 1px solid #dbe3ee;
+            border-top: 4px solid #2563eb;
+            border-radius: 18px;
+            padding: 16px;
+            box-shadow: 0 8px 24px rgba(15,23,42,.055);
+        }
+        .reading-card-top { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+        .reading-pill {
+            display:inline-flex;
+            align-items:center;
+            border-radius: 99px;
+            padding: 5px 9px;
+            font-size: .69rem;
+            font-weight: 900;
+            background:#eff6ff;
+            color:#1d4ed8;
+            border:1px solid #bfdbfe;
+        }
+        .reading-pill.level-b2 { background:#f5f3ff; color:#6d28d9; border-color:#ddd6fe; }
+        .reading-title { margin: 12px 0 4px; color:#64748b; text-align:center; font-size:.78rem; font-weight:800; }
+        .reading-title-ar { margin:0 0 8px; color:#64748b; text-align:center; direction:rtl; font-size:.78rem; }
+        .reading-sentence-row { display:flex; justify-content:center; align-items:flex-start; gap:8px; margin:8px 0 10px; }
+        .reading-sentence {
+            direction:ltr;
+            text-align:center;
+            font-size:clamp(1.13rem, 4.4vw, 1.55rem);
+            font-weight:850;
+            line-height:1.6;
+            color:#0f172a;
+            overflow-wrap:anywhere;
+            flex:1;
+        }
+        .reading-translation {
+            background:#f0fdf4;
+            border:1px solid #bbf7d0;
+            border-radius:13px;
+            padding:12px;
+            margin:10px 0;
+            direction:rtl;
+            text-align:right;
+            color:#14532d;
+            font-size:1rem;
+            line-height:1.8;
+            font-weight:750;
+        }
+        .reading-section-title { margin:15px 0 8px; display:flex; align-items:center; justify-content:space-between; gap:8px; color:#0f172a; font-size:.88rem; font-weight:900; }
+        .reading-vocab-list { display:grid; gap:7px; }
+        .reading-vocab-item {
+            display:grid;
+            grid-template-columns:minmax(0, 1fr) auto minmax(0, 1fr) auto;
+            align-items:center;
+            gap:7px;
+            border:1px solid #e2e8f0;
+            background:#f8fafc;
+            border-radius:11px;
+            padding:8px 9px;
+        }
+        .reading-vocab-de { direction:ltr; text-align:left; color:#1e3a8a; font-weight:850; font-size:.84rem; overflow-wrap:anywhere; }
+        .reading-vocab-ar { direction:rtl; text-align:right; color:#334155; font-weight:750; font-size:.82rem; overflow-wrap:anywhere; }
+        .reading-vocab-type { color:#64748b; background:#e2e8f0; border-radius:7px; padding:3px 5px; font-size:.62rem; font-weight:800; white-space:nowrap; }
+        .reading-mini-audio { width:29px; height:29px; border:1px solid #bfdbfe; background:#eff6ff; color:#1d4ed8; border-radius:8px; font-size:.85rem; }
+        .reading-grammar {
+            background:#fffbeb;
+            border:1px solid #fde68a;
+            border-radius:13px;
+            padding:11px 12px;
+            margin-top:13px;
+        }
+        .reading-grammar h4 { margin:0 0 6px; color:#92400e; font-size:.78rem; }
+        .reading-grammar-de { direction:ltr; text-align:left; color:#78350f; font-size:.82rem; line-height:1.55; font-weight:700; }
+        .reading-grammar-ar { direction:rtl; text-align:right; color:#78350f; font-size:.84rem; line-height:1.65; margin-top:6px; }
+        .reading-control-row { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:9px 0; }
+        .reading-outline-btn {
+            min-height:42px;
+            border:1px solid #cbd5e1;
+            background:#fff;
+            color:#334155;
+            border-radius:11px;
+            padding:8px;
+            font-size:.78rem;
+            font-weight:850;
+        }
+        .reading-outline-btn.is-active { background:#eff6ff; color:#1d4ed8; border-color:#93c5fd; }
+        .reading-empty { padding:22px 12px; text-align:center; color:#64748b; background:#f8fafc; border:1px dashed #cbd5e1; border-radius:14px; }
+        .reading-progress-line { height:7px; background:#e2e8f0; border-radius:99px; overflow:hidden; margin-top:8px; }
+        .reading-progress-fill { height:100%; width:0; background:linear-gradient(90deg,#2563eb,#16a34a); transition:width .2s ease; }
+        .reading-card .reading-title { margin-top: 14px; letter-spacing: .04em; }
+        .reading-card #readingTitleDe { direction:ltr; text-align:center; color:#1e3a8a; font-weight:900; overflow-wrap:anywhere; }
+        .reading-card #readingTitleAr { font-size:.95rem; color:#334155; font-weight:800; }
+        .reading-card #readingSentenceDe { text-align:left; }
+        .reading-vocab-item .reading-vocab-ar:empty { display:none; }
+        .reading-vocab-item .reading-vocab-de { line-height:1.45; }
+        .reading-vocab-item .reading-vocab-type { white-space:normal; text-align:center; }
+        @media (max-width:430px) {
+            .reading-filters { grid-template-columns:1fr 1fr; }
+            .reading-filters .search-input { grid-column:1 / -1; }
+        }
+        @media (max-width: 430px) {
+            .reading-vocab-item { grid-template-columns:minmax(0,1fr) auto; }
+            .reading-vocab-ar { grid-column:1; grid-row:2; }
+            .reading-vocab-type { grid-column:2; grid-row:1; }
+            .reading-mini-audio { grid-column:2; grid-row:2; }
+            .reading-intro { padding:14px; }
+            .reading-stats { gap:5px; }
+            .reading-stat { padding:8px 4px; }
+            .reading-stat span { font-size:.61rem; }
+        }
+
     </style>
 </head>
 <body>
@@ -1099,11 +1264,15 @@
         </button>
         <button type="button" class="nav-tab test-tab" id="tab-test" onclick="switchView('test')">
             <span class="tab-ico">🎮</span>
-            <span class="tab-lbl">Test des connaissances</span>
+            <span class="tab-lbl">Test</span>
         </button>
         <button type="button" class="nav-tab listen-tab" id="tab-listen" onclick="switchView('listen')">
             <span class="tab-ico">🎧</span>
             <span class="tab-lbl">Écoute</span>
+        </button>
+        <button type="button" class="nav-tab reading-tab" id="tab-reading" onclick="switchView('reading')" title="Phrases générées à partir de chaque mot">
+            <span class="tab-ico">💬</span>
+            <span class="tab-lbl">Phrases</span>
         </button>
         <button type="button" class="nav-tab" id="tab-admin" style="display:none;" onclick="switchView('admin')">
             <span class="tab-ico">🛠️</span>
@@ -1334,7 +1503,86 @@
     </div>
 
     <!-- ===================================================================== -->
-    <!-- VUE 4 : ADMIN (UNIQUEMENT 1. ACCÈS UTILISATEURS - DEVICE LOCK)        -->
+    <!-- VUE 4 : PHRASES AUTOMATIQUES POUR CHAQUE MOT DE DATA.JSON             -->
+    <!-- ===================================================================== -->
+    <div id="view-reading" style="display:none;">
+        <div class="reading-intro">
+            <div class="reading-kicker">Deutsch · جملة لكل كلمة</div>
+            <h2>Phrases pour apprendre chaque mot</h2>
+            <p>Chaque mot de Data.json devient une phrase allemande à lire, écouter et mémoriser. Ajoute de nouveaux mots dans Data.json : ils apparaîtront automatiquement ici, sans modifier index.html.</p>
+            <div class="reading-stats">
+                <div class="reading-stat"><strong id="readingTotalCount">0</strong><span>Mots disponibles</span></div>
+                <div class="reading-stat"><strong id="readingLearnedCount">0</strong><span>Mémorisés</span></div>
+                <div class="reading-stat"><strong id="readingFavoriteCount">0</strong><span>À réviser</span></div>
+            </div>
+            <div class="reading-progress-line"><div class="reading-progress-fill" id="readingProgressFill"></div></div>
+        </div>
+
+        <div class="reading-filters">
+            <select id="readingLevelFilter" class="select-input" onchange="applyReadingFilters()" aria-label="Filtrer par type grammatical">
+                <option value="all">Tous les types</option>
+                <option value="verbe">Verbes · الأفعال</option>
+                <option value="nom">Noms · الأسماء</option>
+                <option value="adjectif">Adjectifs · الصفات</option>
+                <option value="adverbe">Adverbes · الظروف</option>
+                <option value="expression">Expressions · التعابير</option>
+                <option value="autre">Autres · أخرى</option>
+            </select>
+            <select id="readingTopicFilter" class="select-input" onchange="applyReadingFilters()" aria-label="Filtrer par catégorie">
+                <option value="all">Toutes les catégories</option>
+            </select>
+            <input id="readingSearchInput" class="search-input" type="search" placeholder="🔍 Rechercher un mot, une traduction ou une phrase..." oninput="applyReadingFilters()">
+        </div>
+
+        <div class="reading-day-line">
+            <span id="readingDateLabel">Mot du jour</span>
+            <span id="readingCounterLabel">1 / 0</span>
+        </div>
+
+        <div class="reading-card" id="readingCard">
+            <div class="reading-card-top">
+                <span class="reading-pill" id="readingLevelBadge">Type</span>
+                <span class="reading-pill" id="readingTopicBadge">Catégorie</span>
+                <span class="reading-pill" id="readingStatusBadge">À apprendre</span>
+            </div>
+            <div class="reading-title">MOT ÉTUDIÉ · WORT DES TAGES</div>
+            <div class="reading-sentence" id="readingTitleDe" style="font-size:1.35rem;margin:5px 0;">Chargement...</div>
+            <div class="reading-title-ar" id="readingTitleAr">...</div>
+
+            <div class="reading-section-title"><span>💬 Phrase allemande</span><span style="color:#64748b;font-size:.7rem;">Lis à voix haute</span></div>
+            <div class="reading-sentence-row">
+                <div class="reading-sentence" id="readingSentenceDe">Chargement...</div>
+                <button type="button" class="audio-btn" onclick="speakReadingGerman()" title="Écouter la phrase allemande">🔊</button>
+            </div>
+            <button type="button" class="toggle-details-btn" id="readingTranslationToggle" onclick="toggleReadingTranslation()">👁️ Afficher la traduction arabe</button>
+            <div class="reading-translation" id="readingTranslationBox" style="display:none;"></div>
+
+            <div class="reading-section-title"><span>📚 Informations utiles sur le mot</span><span id="readingWordCount" style="color:#64748b;font-size:.7rem;"></span></div>
+            <div class="reading-vocab-list" id="readingVocabList"></div>
+
+            <div class="reading-grammar">
+                <h4>🧠 Conseil de mémorisation</h4>
+                <div class="reading-grammar-de" id="readingGrammarDe"></div>
+                <div class="reading-grammar-ar" id="readingGrammarAr"></div>
+            </div>
+        </div>
+
+        <div class="nav-grid" style="margin-top:10px;">
+            <button type="button" class="btn btn-nav" onclick="readingPrevious()">⬅️ Précédent</button>
+            <button type="button" class="btn btn-rand" onclick="goToDailyReading()">📅 Mot du jour</button>
+            <button type="button" class="btn btn-nav" onclick="readingNext()">Suivant ➡️</button>
+        </div>
+        <div class="reading-control-row">
+            <button type="button" class="reading-outline-btn" id="readingLearnedBtn" onclick="toggleReadingLearned()">✓ Marquer mémorisé</button>
+            <button type="button" class="reading-outline-btn" id="readingFavoriteBtn" onclick="toggleReadingFavorite()">☆ Ajouter aux révisions</button>
+        </div>
+        <div style="font-size:.72rem;color:#64748b;text-align:center;line-height:1.5;margin:6px 4px 2px;">
+            La progression est enregistrée automatiquement dans ce navigateur et sur cet appareil.
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- VUE 5 : ADMIN (UNIQUEMENT 1. ACCÈS UTILISATEURS - DEVICE LOCK)        -->
     <!-- ===================================================================== -->
     <div id="view-admin" style="display:none;">
         <div class="admin-section-box">
@@ -1483,6 +1731,8 @@ let listenIndex = 0;
 let isContinuousPlaying = false;
 let continuousTimer = null;
 
+// L’état des phrases est déclaré dans le moteur dynamique ci-dessous.
+
 // Moteurs Audio Allemand & Arabe
 let cachedGermanVoice = null;
 let cachedArabicVoice = null;
@@ -1510,7 +1760,7 @@ function normalizeWordItem(raw) {
     if (!rawCat) {
         rawCat = "Qualités, Temps & Expressions";
     }
-    return { de, ar, pl, syn, ant, cat: rawCat };
+    return { id: raw?.id ? String(raw.id) : '', de, ar, pl, syn, ant, cat: rawCat, example_de: String(raw?.example_de || '').trim(), example_ar: String(raw?.example_ar || '').trim() };
 }
 
 // Retire l'article allemand (der/die/das) uniquement pour comparer alphabétiquement
@@ -1680,6 +1930,434 @@ function getWordTypeMeta(item) {
     return { key, generalType, badge: label, shortLabel: label, color };
 }
 
+
+// ============================================================================
+// PHRASES : UNE PHRASE AUTOMATIQUE POUR CHAQUE ENTRÉE DE DATA.JSON
+// Les mots sont relus directement depuis vocabulary : tout nouvel ajout au JSON
+// apparaît donc automatiquement, sans liste de phrases maintenue séparément.
+// ============================================================================
+let readingPhraseItems = [];
+let readingFilteredList = [];
+let readingIndex = 0;
+let readingTranslationVisible = false;
+let readingProgress = { learned: [], favorites: [] };
+const READING_PROGRESS_KEY = 'tarraf_word_phrase_progress_v1';
+
+function getPhraseTypeMeta(item) {
+    const de = String(item?.de || '').trim();
+    const pl = String(item?.pl || '').toLowerCase();
+    // Les indications grammaticales explicites passent avant l’article :
+    // « das war einmalig » commence par das, mais reste une expression.
+    if ((pl.includes('verbe') && !pl.includes('adverbe')) || pl.includes('impératif') || pl.includes('participe')) {
+        return { key: 'verbe', label: 'Verbe · فعل', arabic: 'فعل', hintDe: 'Dans cette construction, le verbe reste à l’infinitif après « kann ».', hintAr: 'في هذا التركيب يأتي الفعل في صيغة المصدر بعد « kann ».' };
+    }
+    if (pl.includes('adjectif')) {
+        return { key: 'adjectif', label: 'Adjectif · صفة', arabic: 'صفة', hintDe: 'Après le verbe « sein », l’adjectif attribut ne prend pas de terminaison.', hintAr: 'بعد الفعل « sein » تأتي الصفة الخبرية دون إضافة نهاية إعرابية.' };
+    }
+    if (pl.includes('adverbe')) {
+        return { key: 'adverbe', label: 'Adverbe · ظرف', arabic: 'ظرف', hintDe: 'Observe comment l’adverbe précise le sens de la phrase.', hintAr: 'لاحظ كيف يضيف الظرف معنىً متعلقاً بالزمان أو الكيفية أو درجة الفعل.' };
+    }
+    if (pl.includes('expression') || pl.includes('préposition') || pl.includes('preposition') || pl.includes('pronom') || pl.includes('conjonction') || pl.includes('question') || pl.includes('interrogatif') || pl.includes('contraction')) {
+        return { key: 'expression', label: 'Expression · تعبير', arabic: 'تعبير', hintDe: 'Lis l’expression entière comme une seule unité de sens.', hintAr: 'اقرأ التعبير كاملاً كوحدة واحدة ذات معنى، ولا تحفظ كلماته منفصلة فقط.' };
+    }
+    if (/^(der|die|das)\s+/i.test(de) || /(?:^|\/\s*)(der|die|das)\s+/i.test(de) || /^(der|die|das)\s+/i.test(String(item?.pl || '').trim()) || pl.includes('pluraletantum') || pl.includes('nom de ville') || pl.includes('اسم')) {
+        return { key: 'nom', label: 'Nom · اسم', arabic: 'اسم', hintDe: 'Apprends toujours le nom allemand avec son article : der, die ou das.', hintAr: 'احفظ الاسم الألماني دائماً مع أداة التعريف الخاصة به: der أو die أو das.' };
+    }
+    return { key: 'autre', label: 'Autre · أخرى', arabic: 'أخرى', hintDe: 'Lis le mot dans son contexte et répète la phrase à voix haute.', hintAr: 'اقرأ الكلمة في سياقها وكرر الجملة بصوت مسموع.' };
+}
+
+const PHRASE_EXAMPLES = {
+    'sich melden': { de: 'Ich möchte mich morgen bei dir melden.', ar: 'أودّ أن أتواصل معك غداً.' },
+    'sich anmelden': { de: 'Ich möchte mich für den Deutschkurs anmelden.', ar: 'أريد التسجيل في دورة اللغة الألمانية.' },
+    'sich einschreiben': { de: 'Sie möchte sich an der Universität einschreiben.', ar: 'تريد التسجيل في الجامعة.' },
+    'gelten als': { de: 'Diese Regel gilt als besonders wichtig.', ar: 'تُعتبر هذه القاعدة مهمة بشكل خاص.' },
+    'gehören zu': { de: 'Dieses Buch gehört zu meiner Sammlung.', ar: 'ينتمي هذا الكتاب إلى مجموعتي.' },
+    'zählen zu': { de: 'Berlin zählt zu den größten Städten Deutschlands.', ar: 'تُعدّ برلين من أكبر المدن في ألمانيا.' },
+    'sich um etwas handeln': { de: 'Es handelt sich um ein wichtiges Thema.', ar: 'يتعلق الأمر بموضوع مهم.' },
+    'melde dich': { de: 'Melde dich bitte morgen bei mir.', ar: 'تواصل معي من فضلك غداً.' },
+    'dazugeben': { de: 'Ich möchte noch etwas Salz dazugeben.', ar: 'أريد إضافة قليل من الملح أيضاً.' },
+    'füllen': { de: 'Ich fülle die Flasche mit frischem Wasser.', ar: 'أملأ القارورة بالماء الطازج.' },
+    'umgeben': { de: 'Viele Bäume umgeben das alte Haus.', ar: 'تحيط أشجار كثيرة بالمنزل القديم.' },
+    'realisieren': { de: 'Wir möchten das Projekt dieses Jahr realisieren.', ar: 'نريد تنفيذ المشروع هذا العام.' },
+    'verwirklichen': { de: 'Er hat seinen langjährigen Traum verwirklicht.', ar: 'لقد حقق حلمه الذي راوده لسنوات.' },
+    'verbessern': { de: 'Ich möchte mein Deutsch jeden Tag verbessern.', ar: 'أريد تحسين لغتي الألمانية كل يوم.' },
+    'rechnen': { de: 'Bei dieser Aufgabe muss man genau rechnen.', ar: 'في هذا التمرين يجب على المرء أن يحسب بدقة.' },
+    'kalkulieren': { de: 'Wir müssen die Kosten sorgfältig kalkulieren.', ar: 'يجب أن نحسب التكاليف بعناية.' },
+    'verlieren': { de: 'Ich möchte meinen Schlüssel nicht verlieren.', ar: 'لا أريد أن أفقد مفتاحي.' },
+    'gewinnen': { de: 'Unsere Mannschaft möchte das Spiel gewinnen.', ar: 'يريد فريقنا الفوز بالمباراة.' },
+    'öffnen': { de: 'Kannst du bitte das Fenster öffnen?', ar: 'هل يمكنك فتح النافذة من فضلك؟' },
+    'schließen': { de: 'Bitte schließen Sie die Tür leise.', ar: 'يرجى إغلاق الباب بهدوء.' },
+    'hoffen': { de: 'Ich hoffe, dass du bald gesund wirst.', ar: 'آمل أن تستعيد عافيتك قريباً.' },
+    'verwenden': { de: 'Wir verwenden diese Methode bei der Arbeit.', ar: 'نستخدم هذه الطريقة في العمل.' },
+    'anmelden': { de: 'Ich muss mein Kind für den Kurs anmelden.', ar: 'يجب أن أسجل طفلي في الدورة.' },
+    'starten': { de: 'Wir starten morgen mit einem neuen Projekt.', ar: 'سنبدأ مشروعاً جديداً غداً.' },
+    'brechen': { de: 'Pass auf, dass du das Glas nicht brichst.', ar: 'انتبه كي لا تكسر الكأس.' },
+    'abbrechen': { de: 'Wir müssen das Gespräch kurz abbrechen.', ar: 'علينا إيقاف المحادثة لفترة قصيرة.' },
+    'zumachen': { de: 'Mach bitte die Tür zu, bevor du gehst.', ar: 'أغلق الباب من فضلك قبل أن تغادر.' },
+    'aufmachen': { de: 'Kannst du bitte die Tür aufmachen?', ar: 'هل يمكنك فتح الباب من فضلك؟' },
+    'eröffnen': { de: 'Sie möchte nächstes Jahr ein Geschäft eröffnen.', ar: 'تريد افتتاح متجر في العام المقبل.' },
+    'töten': { de: 'Das Gesetz verbietet es, geschützte Tiere zu töten.', ar: 'يمنع القانون قتل الحيوانات المحمية.' },
+    'tun': { de: 'Was kann ich für dich tun?', ar: 'ماذا يمكنني أن أفعل من أجلك؟' },
+    'sehen': { de: 'Vom Fenster aus kann ich den Garten sehen.', ar: 'أستطيع رؤية الحديقة من النافذة.' },
+    'hören': { de: 'Ich kann die Musik aus dem Nachbarzimmer hören.', ar: 'أستطيع سماع الموسيقى من الغرفة المجاورة.' },
+    'zuhören': { de: 'Bitte hör mir aufmerksam zu.', ar: 'من فضلك استمع إليّ بانتباه.' },
+    'mitteilen': { de: 'Bitte teilen Sie mir das Ergebnis schriftlich mit.', ar: 'يرجى إبلاغي بالنتيجة كتابياً.' },
+    'informieren': { de: 'Wir informieren unsere Kunden über die Änderung.', ar: 'نُطلع زبائننا على التغيير.' },
+    'entdecken': { de: 'Auf der Reise möchte ich neue Orte entdecken.', ar: 'أريد اكتشاف أماكن جديدة خلال الرحلة.' },
+    'erfinden': { de: 'Die Kinder erfinden eine spannende Geschichte.', ar: 'يخترع الأطفال قصة مشوقة.' },
+    'müde': { de: 'Nach einem langen Arbeitstag bin ich sehr müde.', ar: 'أكون متعباً جداً بعد يوم عمل طويل.' },
+    'mühelos': { de: 'Mit etwas Übung löst sie die Aufgabe mühelos.', ar: 'ببعض التدريب تحل التمرين بسهولة ودون جهد.' },
+    'obligatorisch': { de: 'Für alle Teilnehmer ist die Anmeldung obligatorisch.', ar: 'التسجيل إلزامي لجميع المشاركين.' },
+    'hoffnungsvoll': { de: 'Sie blickt hoffnungsvoll in die Zukunft.', ar: 'تنظر إلى المستقبل بتفاؤل وأمل.' },
+    'hoffnungslos': { de: 'Die Lage schien zunächst hoffnungslos.', ar: 'بدا الوضع في البداية ميؤوساً منه.' },
+    'eng': { de: 'Diese Straße ist für große LKW sehr eng.', ar: 'هذا الشارع ضيق جداً بالنسبة للشاحنات الكبيرة.' },
+    'breit': { de: 'Der neue Weg ist breit und gut beleuchtet.', ar: 'الطريق الجديد عريض ومضاء جيداً.' },
+    'mager': { de: 'Dieses Fleisch ist besonders mager.', ar: 'هذا اللحم قليل الدهون بشكل خاص.' },
+    'reif': { de: 'Die Äpfel sind schon reif.', ar: 'التفاح ناضج بالفعل.' },
+    'unreif': { de: 'Diese Früchte sind noch unreif.', ar: 'هذه الفواكه لم تنضج بعد.' },
+    'schuldig': { de: 'Er fühlt sich für den Fehler schuldig.', ar: 'يشعر بأنه مذنب بسبب الخطأ.' },
+    'unschuldig': { de: 'Der Mann wurde später für unschuldig erklärt.', ar: 'أُعلن لاحقاً أن الرجل بريء.' },
+    'normalerweise': { de: 'Normalerweise fahre ich mit dem Bus zur Arbeit.', ar: 'عادةً أذهب إلى العمل بالحافلة.' },
+    'vermutlich': { de: 'Vermutlich kommt der Zug heute etwas später.', ar: 'من المحتمل أن يصل القطار اليوم متأخراً قليلاً.' },
+    'vielleicht': { de: 'Vielleicht besuchen wir am Wochenende unsere Freunde.', ar: 'ربما نزور أصدقاءنا في عطلة نهاية الأسبوع.' },
+    'deshalb': { de: 'Ich bin müde, deshalb gehe ich heute früh schlafen.', ar: 'أنا متعب، لذلك سأذهب إلى النوم مبكراً اليوم.' },
+    'aus diesem grund': { de: 'Der Verkehr ist stark. Aus diesem Grund nehme ich die Bahn.', ar: 'حركة المرور مزدحمة، ولهذا السبب سأستقل القطار.' },
+    'kürzlich': { de: 'Ich habe kürzlich einen interessanten Artikel gelesen.', ar: 'قرأت مؤخراً مقالاً ممتعاً.' },
+    'schließlich': { de: 'Schließlich fanden wir eine gute Lösung.', ar: 'في النهاية وجدنا حلاً جيداً.' },
+    'endlich': { de: 'Endlich habe ich die Prüfung bestanden!', ar: 'أخيراً نجحت في الامتحان!' },
+    'am ende': { de: 'Am Ende des Tages bin ich zufrieden.', ar: 'في نهاية اليوم أشعر بالرضا.' },
+    'von anfang an': { de: 'Von Anfang an war das Ziel klar.', ar: 'كان الهدف واضحاً منذ البداية.' },
+    'ständig': { de: 'Er überprüft ständig seine Nachrichten.', ar: 'يتفقد رسائله باستمرار.' },
+    'genug': { de: 'Wir haben genug Zeit, um alles zu erledigen.', ar: 'لدينا وقت كافٍ لإنجاز كل شيء.' },
+    'tatsächlich': { de: 'Tatsächlich war die Lösung einfacher als gedacht.', ar: 'في الواقع كان الحل أسهل مما اعتقدنا.' },
+    'wirklich': { de: 'Das ist wirklich eine gute Idee.', ar: 'هذه فكرة جيدة حقاً.' },
+    'selbstverständlich': { de: 'Selbstverständlich helfe ich dir gern.', ar: 'بكل تأكيد سأساعدك بكل سرور.' },
+    'ohne fell': { de: 'Dieses Tier lebt ohne Fell.', ar: 'يعيش هذا الحيوان من دون فرو.' },
+    'das war einmalig': { de: 'Das war einmalig und wird mir lange in Erinnerung bleiben.', ar: 'كان ذلك فريداً من نوعه وسيبقى في ذاكرتي طويلاً.' },
+    'das war etwas besonderes': { de: 'Das war etwas Besonderes für unsere ganze Familie.', ar: 'كان ذلك شيئاً مميزاً لعائلتنا كلها.' }
+};
+
+function addGermanSentencePunctuation(value) {
+    const text = String(value || '').trim();
+    if (!text) return '';
+    return /[.!?…]$/.test(text) ? text : `${text}.`;
+}
+
+function looksLikeFullGermanSentence(item) {
+    const de = String(item?.de || '').trim();
+    if (/[.!?…]$/.test(de)) return true;
+    const wordCount = de.split(/\s+/).filter(Boolean).length;
+    const finiteVerb = /\b(ist|sind|war|waren|hat|haben|hatte|hatten|wird|werden|bin|bist|geht|gehen|gehe|handelt|gehört|zählt|schreitet|reist|reist|teilt|gibt|nimmt|macht|kommt|komme|bleibt|bleibe|scheint|findet|brennt|umgibt|übersieht|überhört|öffnet|öffne|schließt|schließe|lernt|lerne|arbeitet|arbeite|fährt|fahre|spielt|lebt|schmeckt|zeigen|zeigt|bietet|steige|steigt|steigen|höre|hört|stellt|stelle|stellen|zieht|ziehe|ziehen|probiere|probiert|brauche|braucht|tut|tue|fühlt|fühle|wurde|wirst)\b/i.test(de);
+    return /^[A-ZÄÖÜ]/.test(de) && wordCount >= 3 && finiteVerb;
+}
+
+function generatePhraseForWord(item) {
+    const customDe = String(item?.example_de || '').trim();
+    const customAr = String(item?.example_ar || '').trim();
+    if (customDe && customAr) return { de: addGermanSentencePunctuation(customDe), ar: customAr };
+
+    const original = String(item?.de || '').trim();
+    const key = original.toLocaleLowerCase('de');
+    if (PHRASE_EXAMPLES[key]) return PHRASE_EXAMPLES[key];
+
+    if (looksLikeFullGermanSentence(item)) {
+        return { de: addGermanSentencePunctuation(original), ar: String(item.ar || '').trim() };
+    }
+
+    const type = getPhraseTypeMeta(item);
+    const meaning = String(item?.ar || '').trim();
+    if (type.key === 'nom') {
+        return {
+            de: `Das Wort „${original}“ ist im Alltag sehr wichtig.`,
+            ar: `كلمة «${meaning}» مهمة جداً في الحياة اليومية.`
+        };
+    }
+    if (type.key === 'verbe') {
+        return {
+            de: `Ich lerne, wie man ${original} kann.`,
+            ar: `أتعلم كيف يمكن للمرء أن ${meaning}.`
+        };
+    }
+    if (type.key === 'adjectif') {
+        return {
+            de: `Die Situation ist ${original}.`,
+            ar: `الوضع ${meaning}.`
+        };
+    }
+    if (type.key === 'adverbe') {
+        return {
+            de: `Ich lerne ${original} Deutsch.`,
+            ar: `أتعلم الألمانية ${meaning}.`
+        };
+    }
+    return {
+        de: `Im Alltag benutze ich den Ausdruck „${original}“.`,
+        ar: `في الحياة اليومية أستخدم التعبير «${meaning}».`
+    };
+}
+
+function stablePhraseId(item) {
+    if (item?.id) return String(item.id);
+    const source = `${String(item?.de || '').toLocaleLowerCase('de')}|${String(item?.ar || '').toLocaleLowerCase()}`;
+    let hash = 2166136261;
+    for (let i = 0; i < source.length; i++) {
+        hash ^= source.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+    }
+    return `word-${(hash >>> 0).toString(36)}`;
+}
+
+function buildPhraseItems() {
+    readingPhraseItems = vocabulary.map((word) => {
+        const type = getPhraseTypeMeta(word);
+        return {
+            ...word,
+            id: stablePhraseId(word),
+            phraseType: type,
+            phrase: generatePhraseForWord(word)
+        };
+    });
+}
+
+function loadReadingProgress() {
+    try {
+        const stored = JSON.parse(localStorage.getItem(READING_PROGRESS_KEY) || '{}');
+        readingProgress = {
+            learned: Array.isArray(stored.learned) ? [...new Set(stored.learned.map(String))] : [],
+            favorites: Array.isArray(stored.favorites) ? [...new Set(stored.favorites.map(String))] : []
+        };
+    } catch (e) {
+        readingProgress = { learned: [], favorites: [] };
+    }
+}
+
+function saveReadingProgress() {
+    try {
+        localStorage.setItem(READING_PROGRESS_KEY, JSON.stringify(readingProgress));
+        updateReadingStats();
+        return true;
+    } catch (e) {
+        showToast('⚠️ Impossible d’enregistrer la progression sur cet appareil.');
+        return false;
+    }
+}
+
+function getDailyReadingId() {
+    if (!readingPhraseItems.length) return null;
+    const now = new Date();
+    const dayNumber = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+    const index = ((dayNumber % readingPhraseItems.length) + readingPhraseItems.length) % readingPhraseItems.length;
+    return readingPhraseItems[index].id;
+}
+
+function updateReadingStats() {
+    const total = readingPhraseItems.length;
+    const learned = readingProgress.learned.filter(id => readingPhraseItems.some(item => item.id === id)).length;
+    const favorites = readingProgress.favorites.filter(id => readingPhraseItems.some(item => item.id === id)).length;
+    const setText = (id, value) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = String(value);
+    };
+    setText('readingTotalCount', total);
+    setText('readingLearnedCount', learned);
+    setText('readingFavoriteCount', favorites);
+    const fill = document.getElementById('readingProgressFill');
+    if (fill) fill.style.width = total ? `${Math.round((learned / total) * 100)}%` : '0%';
+}
+
+function populateReadingTopicFilter() {
+    const select = document.getElementById('readingTopicFilter');
+    if (!select) return;
+    const previous = select.value || 'all';
+    const topics = [...new Set(readingPhraseItems.map(item => item.cat).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'de'));
+    select.replaceChildren();
+    const all = document.createElement('option');
+    all.value = 'all';
+    all.textContent = 'Toutes les catégories';
+    select.appendChild(all);
+    topics.forEach(topic => {
+        const option = document.createElement('option');
+        option.value = topic;
+        option.textContent = topic;
+        select.appendChild(option);
+    });
+    select.value = topics.includes(previous) ? previous : 'all';
+}
+
+function applyReadingFilters(preferredId) {
+    const type = document.getElementById('readingLevelFilter')?.value || 'all';
+    const topic = document.getElementById('readingTopicFilter')?.value || 'all';
+    const query = (document.getElementById('readingSearchInput')?.value || '').trim().toLocaleLowerCase();
+    const currentId = preferredId || readingFilteredList[readingIndex]?.id || getDailyReadingId();
+
+    readingFilteredList = readingPhraseItems.filter(item => {
+        if (type !== 'all' && item.phraseType.key !== type) return false;
+        if (topic !== 'all' && item.cat !== topic) return false;
+        if (query) {
+            const haystack = [item.de, item.ar, item.cat, item.pl, item.syn, item.ant,
+                item.phrase.de, item.phrase.ar, item.phraseType.label].join(' ').toLocaleLowerCase();
+            if (!haystack.includes(query)) return false;
+        }
+        return true;
+    });
+
+    const index = readingFilteredList.findIndex(item => item.id === currentId);
+    readingIndex = index >= 0 ? index : 0;
+    readingTranslationVisible = false;
+    renderReadingCard();
+}
+
+function renderReadingCard() {
+    const container = document.getElementById('readingCard');
+    if (!container) return;
+    const item = readingFilteredList[readingIndex];
+    if (!item) {
+        document.getElementById('readingTitleDe').textContent = 'Aucun mot trouvé';
+        document.getElementById('readingTitleAr').textContent = 'لا توجد كلمة مطابقة';
+        document.getElementById('readingSentenceDe').textContent = 'Modifie les filtres ou ajoute des mots dans Data.json.';
+        document.getElementById('readingTranslationBox').style.display = 'none';
+        document.getElementById('readingVocabList').replaceChildren();
+        document.getElementById('readingGrammarDe').textContent = '';
+        document.getElementById('readingGrammarAr').textContent = '';
+        document.getElementById('readingCounterLabel').textContent = '0 / 0';
+        document.getElementById('readingWordCount').textContent = '0 détail';
+        document.getElementById('readingStatusBadge').textContent = 'Aucun résultat';
+        document.getElementById('readingLearnedBtn').disabled = true;
+        document.getElementById('readingFavoriteBtn').disabled = true;
+        updateReadingStats();
+        return;
+    }
+
+    document.getElementById('readingTitleDe').textContent = item.de;
+    document.getElementById('readingTitleAr').textContent = item.ar;
+    document.getElementById('readingSentenceDe').textContent = item.phrase.de;
+    document.getElementById('readingLevelBadge').textContent = item.phraseType.label;
+    document.getElementById('readingLevelBadge').classList.toggle('level-b2', item.phraseType.key === 'adjectif' || item.phraseType.key === 'expression');
+    document.getElementById('readingTopicBadge').textContent = item.cat || 'Sans catégorie';
+    document.getElementById('readingCounterLabel').textContent = `${readingIndex + 1} / ${readingFilteredList.length}`;
+    document.getElementById('readingWordCount').textContent = `${item.syn && item.syn !== '-' ? 1 : 0} synonyme · ${item.ant && item.ant !== '-' ? 1 : 0} contraire`;
+    document.getElementById('readingDateLabel').textContent = item.id === getDailyReadingId()
+        ? `📅 Mot du jour · ${new Intl.DateTimeFormat('fr-FR', { dateStyle: 'full' }).format(new Date())}`
+        : '💬 Phrase de vocabulaire · Révision';
+
+    const learned = readingProgress.learned.includes(item.id);
+    const favorite = readingProgress.favorites.includes(item.id);
+    document.getElementById('readingStatusBadge').textContent = learned ? '✅ Mémorisé' : (favorite ? '⭐ À réviser' : 'À apprendre');
+    const learnedBtn = document.getElementById('readingLearnedBtn');
+    learnedBtn.disabled = false;
+    learnedBtn.textContent = learned ? '✓ Déjà mémorisé · Annuler' : '✓ Marquer mémorisé';
+    learnedBtn.classList.toggle('is-active', learned);
+    const favoriteBtn = document.getElementById('readingFavoriteBtn');
+    favoriteBtn.disabled = false;
+    favoriteBtn.textContent = favorite ? '★ Retirer des révisions' : '☆ Ajouter aux révisions';
+    favoriteBtn.classList.toggle('is-active', favorite);
+
+    const translation = document.getElementById('readingTranslationBox');
+    translation.textContent = item.phrase.ar;
+    translation.style.display = readingTranslationVisible ? 'block' : 'none';
+    document.getElementById('readingTranslationToggle').textContent = readingTranslationVisible
+        ? '🙈 Masquer la traduction arabe'
+        : '👁️ Afficher la traduction arabe';
+
+    const details = [];
+    if (item.phraseType.key === 'nom' && item.pl && item.pl !== '-') {
+        details.push({ de: item.pl, ar: 'صيغة الجمع / معلومات الجمع', type: 'Pluriel / note', audio: true });
+    }
+    if (item.syn && item.syn !== '-') details.push({ de: item.syn, ar: 'مرادف ألماني', type: 'Synonyme', audio: true });
+    if (item.ant && item.ant !== '-') details.push({ de: item.ant, ar: 'مضاد ألماني', type: 'Contraire', audio: true });
+    const vocabList = document.getElementById('readingVocabList');
+    vocabList.replaceChildren();
+    if (!details.length) {
+        const empty = document.createElement('div');
+        empty.className = 'reading-empty';
+        empty.textContent = 'Aucun pluriel, synonyme ou contraire renseigné pour cette entrée.';
+        vocabList.appendChild(empty);
+    }
+    details.forEach(detail => {
+        const row = document.createElement('div');
+        row.className = 'reading-vocab-item';
+        const de = document.createElement('span');
+        de.className = 'reading-vocab-de';
+        de.textContent = detail.de;
+        const type = document.createElement('span');
+        type.className = 'reading-vocab-type';
+        type.textContent = detail.type;
+        const ar = document.createElement('span');
+        ar.className = 'reading-vocab-ar';
+        ar.textContent = detail.ar;
+        const audio = document.createElement('button');
+        audio.type = 'button';
+        audio.className = 'reading-mini-audio';
+        audio.textContent = '🔊';
+        audio.title = `Écouter ${detail.de}`;
+        audio.setAttribute('aria-label', `Écouter ${detail.de}`);
+        audio.onclick = () => playGermanAudio(detail.de);
+        row.append(de, type, ar, audio);
+        vocabList.appendChild(row);
+    });
+
+    document.getElementById('readingGrammarDe').textContent = item.phraseType.hintDe;
+    document.getElementById('readingGrammarAr').textContent = item.phraseType.hintAr;
+    updateReadingStats();
+}
+
+function toggleReadingTranslation() {
+    if (!readingFilteredList.length) return;
+    readingTranslationVisible = !readingTranslationVisible;
+    renderReadingCard();
+}
+
+function speakReadingGerman() {
+    const item = readingFilteredList[readingIndex];
+    if (item) playGermanAudio(item.phrase.de);
+}
+
+function toggleReadingLearned() {
+    const item = readingFilteredList[readingIndex];
+    if (!item) return;
+    const index = readingProgress.learned.indexOf(item.id);
+    if (index >= 0) readingProgress.learned.splice(index, 1);
+    else readingProgress.learned.push(item.id);
+    saveReadingProgress();
+    renderReadingCard();
+    showToast(index >= 0 ? '↩️ Mot retiré des mots mémorisés.' : '✅ Mot marqué comme mémorisé.');
+}
+
+function toggleReadingFavorite() {
+    const item = readingFilteredList[readingIndex];
+    if (!item) return;
+    const index = readingProgress.favorites.indexOf(item.id);
+    if (index >= 0) readingProgress.favorites.splice(index, 1);
+    else readingProgress.favorites.push(item.id);
+    saveReadingProgress();
+    renderReadingCard();
+    showToast(index >= 0 ? 'Mot retiré des révisions.' : '⭐ Mot ajouté aux révisions.');
+}
+
+function readingNext() {
+    if (!readingFilteredList.length) return;
+    readingIndex = (readingIndex + 1) % readingFilteredList.length;
+    readingTranslationVisible = false;
+    renderReadingCard();
+}
+
+function readingPrevious() {
+    if (!readingFilteredList.length) return;
+    readingIndex = (readingIndex - 1 + readingFilteredList.length) % readingFilteredList.length;
+    readingTranslationVisible = false;
+    renderReadingCard();
+}
+
+function goToDailyReading() {
+    const type = document.getElementById('readingLevelFilter');
+    const topic = document.getElementById('readingTopicFilter');
+    const search = document.getElementById('readingSearchInput');
+    if (type) type.value = 'all';
+    if (topic) topic.value = 'all';
+    if (search) search.value = '';
+    applyReadingFilters(getDailyReadingId());
+}
+
 // ============================================================================
 // 5. NAVIGATION ENTRE LES VUES (ÉTUDE | TEST DES CONNAISSANCES | ÉCOUTE | ADMIN)
 // ============================================================================
@@ -1688,7 +2366,7 @@ function switchView(viewName) {
         stopContinuousListen();
     }
 
-    ['study', 'test', 'listen', 'admin'].forEach(v => {
+    ['study', 'test', 'listen', 'reading', 'admin'].forEach(v => {
         const sec = document.getElementById(`view-${v}`);
         const tab = document.getElementById(`tab-${v}`);
         if (sec) sec.style.display = (v === viewName) ? 'block' : 'none';
@@ -1700,6 +2378,9 @@ function switchView(viewName) {
     }
     if (viewName === 'listen') {
         applyListenFilters();
+    }
+    if (viewName === 'reading') {
+        renderReadingCard();
     }
 }
 
@@ -2554,9 +3235,12 @@ function completeUnlock(code, adminRole, vocabData, usersData) {
     sessionCode = code;
     sessionStorage.setItem('vocab_access_code', code);
     isAdmin = adminRole;
-    vocabulary = (Array.isArray(vocabData) ? vocabData : [])
+    const rawData = Array.isArray(vocabData) ? vocabData : [];
+    vocabulary = rawData
         .map(normalizeWordItem)
         .filter(w => w.de && w.ar);
+    buildPhraseItems();
+    loadReadingProgress();
 
     if (Array.isArray(usersData)) {
         usersList = usersData;
@@ -2582,6 +3266,8 @@ function completeUnlock(code, adminRole, vocabData, usersData) {
     applyStudyFilters();
     rebuildTestPool();
     applyListenFilters();
+    populateReadingTopicFilter();
+    applyReadingFilters(getDailyReadingId());
     showToast('✅ Bienvenue !');
 }
 
@@ -2783,6 +3469,7 @@ function clearStudySearch() {
 
     attachHorizontalSwipe(document.getElementById('mainCard'), goNext, goPrev);
     attachHorizontalSwipe(document.getElementById('listenCard'), listenNext, listenPrev);
+    attachHorizontalSwipe(document.getElementById('readingCard'), readingNext, readingPrevious);
 })();
 
 // ============================================================================
